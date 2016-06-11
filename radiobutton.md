@@ -1,4 +1,4 @@
-radiobutton <small>_Inherits from [`button`](api/button)_</small>
+radiobutton <small>_Inherits from [`button`](button)_</small>
 ===========
 
 Radio Button class
@@ -6,21 +6,21 @@ Radio Button class
 Constructor
 -----------
 
-* [`gui.radiobutton()`](api/gui.radiobutton)
+* [`gui.radiobutton()`](gui.radiobutton)
 
 Methods
 -------
 
-* [`radiobutton:draw()`](api/radiobutton.draw)
-* [`radiobutton:drawForeground()`](api/radiobutton.drawForeground)
-* [`radiobutton:drawLabel()`](api/radiobutton.drawLabel)
-* [`radiobutton:drawSelectionDot()`](api/radiobutton.drawSelectionDot)
-* [`radiobutton:getGroup()`](api/radiobutton.getGroup)
-* [`radiobutton:getValue()`](api/radiobutton.getValue)
-* [`radiobutton:isDisabled()`](api/radiobutton.isDisabled)
-* [`radiobutton:isSelected()`](api/radiobutton.isSelected)
-* [`radiobutton:mousereleased()`](api/radiobutton.mousereleased)
-* [`radiobutton:remove()`](api/radiobutton.remove)
-* [`radiobutton:setDefault()`](api/radiobutton.setDefault)
-* [`radiobutton:setSelected()`](api/radiobutton.setSelected)
-* [`radiobutton:setValue()`](api/radiobutton.setValue)
+* [`radiobutton:draw()`](radiobutton.draw)
+* [`radiobutton:drawForeground()`](radiobutton.drawForeground)
+* [`radiobutton:drawLabel()`](radiobutton.drawLabel)
+* [`radiobutton:drawSelectionDot()`](radiobutton.drawSelectionDot)
+* [`radiobutton:getGroup()`](radiobutton.getGroup)
+* [`radiobutton:getValue()`](radiobutton.getValue)
+* [`radiobutton:isDisabled()`](radiobutton.isDisabled)
+* [`radiobutton:isSelected()`](radiobutton.isSelected)
+* [`radiobutton:mousereleased()`](radiobutton.mousereleased)
+* [`radiobutton:remove()`](radiobutton.remove)
+* [`radiobutton:setDefault()`](radiobutton.setDefault)
+* [`radiobutton:setSelected()`](radiobutton.setSelected)
+* [`radiobutton:setValue()`](radiobutton.setValue)

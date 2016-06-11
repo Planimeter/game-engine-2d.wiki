@@ -6,16 +6,16 @@ Color class
 Constructor
 -----------
 
-* [`color()`](api/color.color)
+* [`color()`](color.color)
 
 Metamethods
 -----------
 
-* [`color:__eq()`](api/color.__eq)
-* [`color:__tostring()`](api/color.__tostring)
+* [`color:__eq()`](color.__eq)
+* [`color:__tostring()`](color.__tostring)
 
 Convenience Members
 -------------------
 
-* [`color.red`](api/color.red)
-* [`color.white`](api/color.white)
+* [`color.red`](color.red)
+* [`color.white`](color.white)

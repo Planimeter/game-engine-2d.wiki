@@ -1,4 +1,4 @@
-fullscreenframebuffer <small>_Inherits from [`framebuffer`](api/framebuffer)_</small>
+fullscreenframebuffer <small>_Inherits from [`framebuffer`](framebuffer)_</small>
 =====================
 
 A convenience class to create a framebuffer that covers the entire viewport
@@ -6,14 +6,14 @@ A convenience class to create a framebuffer that covers the entire viewport
 Constructor
 -----------
 
-* [`fullscreenframebuffer()`](api/fullscreenframebuffer.fullscreenframebuffer)
+* [`fullscreenframebuffer()`](fullscreenframebuffer.fullscreenframebuffer)
 
 Methods
 -------
 
-* [`fullscreenframebuffer:createFramebuffer()`](api/fullscreenframebuffer.createFramebuffer)
+* [`fullscreenframebuffer:createFramebuffer()`](fullscreenframebuffer.createFramebuffer)
 
 See Also
 --------
 
-* [`framebuffer`](api/framebuffer)
+* [`framebuffer`](framebuffer)

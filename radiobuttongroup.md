@@ -1,4 +1,4 @@
-radiobuttongroup <small>_Inherits from [`panel`](api/panel)_</small>
+radiobuttongroup <small>_Inherits from [`panel`](panel)_</small>
 ================
 
 Radio Button Group class
@@ -6,22 +6,22 @@ Radio Button Group class
 Constructor
 -----------
 
-* [`gui.radiobuttongroup()`](api/gui.radiobuttongroup)
+* [`gui.radiobuttongroup()`](gui.radiobuttongroup)
 
 Methods
 -------
 
-* [`radiobuttongroup:addItem()`](api/radiobuttongroup.addItem)
-* [`radiobuttongroup:removeItem()`](api/radiobuttongroup.removeItem)
-* [`radiobuttongroup:getItems()`](api/radiobuttongroup.getItems)
-* [`radiobuttongroup:getSelectedId()`](api/radiobuttongroup.getSelectedId)
-* [`radiobuttongroup:getSelectedItem()`](api/radiobuttongroup.getSelectedItem)
-* [`radiobuttongroup:getValue()`](api/radiobuttongroup.getValue)
-* [`radiobuttongroup:isDisabled()`](api/radiobuttongroup.isDisabled)
-* [`radiobuttongroup:setDisabled()`](api/radiobuttongroup.setDisabled)
-* [`radiobuttongroup:setSelectedId()`](api/radiobuttongroup.setSelectedId)
+* [`radiobuttongroup:addItem()`](radiobuttongroup.addItem)
+* [`radiobuttongroup:removeItem()`](radiobuttongroup.removeItem)
+* [`radiobuttongroup:getItems()`](radiobuttongroup.getItems)
+* [`radiobuttongroup:getSelectedId()`](radiobuttongroup.getSelectedId)
+* [`radiobuttongroup:getSelectedItem()`](radiobuttongroup.getSelectedItem)
+* [`radiobuttongroup:getValue()`](radiobuttongroup.getValue)
+* [`radiobuttongroup:isDisabled()`](radiobuttongroup.isDisabled)
+* [`radiobuttongroup:setDisabled()`](radiobuttongroup.setDisabled)
+* [`radiobuttongroup:setSelectedId()`](radiobuttongroup.setSelectedId)
 
 Callbacks
 ---------
 
-* [`radiobuttongroup:onValueChanged()`](api/radiobuttongroup.onValueChanged)
+* [`radiobuttongroup:onValueChanged()`](radiobuttongroup.onValueChanged)

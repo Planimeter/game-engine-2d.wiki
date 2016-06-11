@@ -6,14 +6,14 @@ Extended math library
 Methods
 -------
 
-* [`math.clamp()`](api/math.clamp)
-* [`math.gcd()`](api/math.gcd)
-* [`math.remap()`](api/math.remap)
-* [`math.round()`](api/math.round)
-* [`math.nearestPow2()`](api/math.nearestPow2)
-* [`math.pointInRectangle()`](api/math.pointInRectangle)
+* [`math.clamp()`](math.clamp)
+* [`math.gcd()`](math.gcd)
+* [`math.remap()`](math.remap)
+* [`math.round()`](math.round)
+* [`math.nearestPow2()`](math.nearestPow2)
+* [`math.pointInRectangle()`](math.pointInRectangle)
 
 Members
 -------
 
-* [`math.phi`](api/math.phi)
+* [`math.phi`](math.phi)

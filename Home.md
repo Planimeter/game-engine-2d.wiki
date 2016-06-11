@@ -9,9 +9,9 @@ published here.
 
 ### Engine Documentation Index
 
-* [Client–Server Initialization](api/Client–Server_Initialization)
-* [List of console commands](api/List_of_console_commands)
-* [List of console variables](api/List_of_console_variables)
+* [Client–Server Initialization](Client–Server_Initialization)
+* [List of console commands](List_of_console_commands)
+* [List of console variables](List_of_console_variables)
 
 ---
 

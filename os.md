@@ -6,5 +6,5 @@ Extended os library
 Methods
 -------
 
-* [`os.getClipboardText()`](api/os.getClipboardText)
-* [`os.setCursor()`](api/os.setCursor)
+* [`os.getClipboardText()`](os.getClipboardText)
+* [`os.setCursor()`](os.setCursor)

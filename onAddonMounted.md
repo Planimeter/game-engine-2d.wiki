@@ -2,7 +2,7 @@ onAddonMounted <small class="pull-right">*Shared*</small>
 ==============
 
 The **onAddonMounted** callback is ran when an addon is mounted during engine
-initialization or by using [`addon.mount()`](api/addon.mount).
+initialization or by using [`addon.mount()`](addon.mount).
 <br>
 <div class="panel panel-info">
   <div class="panel-heading">

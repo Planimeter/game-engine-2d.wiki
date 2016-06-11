@@ -53,10 +53,10 @@ concommand( "region", "Loads the specified region",
 Establishing a Connection
 -------------------------
 
-After making a call to either [engine.connect()](api/engine.connect) or
-[engine.connectToListenServer()](api/engine.connectToListenServer), Grid loads
+After making a call to either [engine.connect()](engine.connect) or
+[engine.connectToListenServer()](engine.connectToListenServer), Grid loads
 `engine.client.network` which then allows
-[network.connect()](api/network.connect) or [network.connectToListenServer()](api/network.connectToListenServer) to be
+[network.connect()](network.connect) or [network.connectToListenServer()](network.connectToListenServer) to be
 called.
 
 Depending on which method is called, the engine will either use
@@ -69,27 +69,27 @@ network procedures in-memory.
   * *Client* `game.client.gui.mainmenu`
   or
   * *Client* `engine.shared.region`
-2. *Client* [engine.connect()](api/engine.connect) or
-[engine.connectToListenServer()](api/engine.connectToListenServer)
+2. *Client* [engine.connect()](engine.connect) or
+[engine.connectToListenServer()](engine.connectToListenServer)
   * > Connecting to *address:port*...
-3. *Server* [engine.onConnect()](api/engine.onConnect)
+3. *Server* [engine.onConnect()](engine.onConnect)
   * > *peer* has connected.
-4. *Client* [engine.onConnect()](api/engine.onConnect)
+4. *Client* [engine.onConnect()](engine.onConnect)
   * > Connected to the server!
 5. *Client* `sendAuthTicket()`
 6. *Server*
   * > Received payload "authenticate" from *peer*
-7. *Server* [engine.onPlayerAuthenticate()](api/engine.onPlayerAuthenticate)
+7. *Server* [engine.onPlayerAuthenticate()](engine.onPlayerAuthenticate)
   * > Player *username* has joined the game.
-8. *Server* [engine.sendServerInfo()](api/engine.sendServerInfo)
+8. *Server* [engine.sendServerInfo()](engine.sendServerInfo)
   * *Client*
     * > Received payload "serverInfo"
-9. *Client* [engine.sendClientInfo()](api/engine.sendClientInfo)
+9. *Client* [engine.sendClientInfo()](engine.sendClientInfo)
   * *Server*
     * > Received payload "clientInfo" from *peer*
-10. *Shared* [player:initialSpawn()](api/player.initialSpawn)
+10. *Shared* [player:initialSpawn()](player.initialSpawn)
 
 See Also
 --------
 
-* [Game Loop](api/Game_Loop)
+* [Game Loop](Game_Loop)

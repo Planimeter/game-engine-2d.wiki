@@ -1,4 +1,4 @@
-closebutton <small>_Inherits from [`button`](api/button)_</small>
+closebutton <small>_Inherits from [`button`](button)_</small>
 ===========
 
 Close Button class
@@ -6,19 +6,19 @@ Close Button class
 Class Members
 -------------
 
-* [`closebutton.canFocus`](api/closebutton.canFocus)
+* [`closebutton.canFocus`](closebutton.canFocus)
 
 Constructor
 -----------
 
-* [`gui.closebutton()`](api/gui.closebutton)
+* [`gui.closebutton()`](gui.closebutton)
 
 Methods
 -------
 
-* [`closebutton:draw()`](api/closebutton.draw)
+* [`closebutton:draw()`](closebutton.draw)
 
 Callbacks
 ---------
 
-* [`closebutton:onClick()`](api/closebutton.onClick)
+* [`closebutton:onClick()`](closebutton.onClick)

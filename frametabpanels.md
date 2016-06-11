@@ -1,4 +1,4 @@
-frametabpanels <small>_Inherits from [`panel`](api/panel)_</small>
+frametabpanels <small>_Inherits from [`panel`](panel)_</small>
 ==============
 
 Frame Tab Panels class
@@ -6,10 +6,10 @@ Frame Tab Panels class
 Constructor
 -----------
 
-* [`gui.frametabpanels()`](api/gui.frametabpanels)
+* [`gui.frametabpanels()`](gui.frametabpanels)
 
 Methods
 -------
 
-* [`frametabpanels:addPanel()`](api/frametabpanels.addPanel)
-* [`frametabpanels:setSelectedChild()`](api/frametabpanels.setSelectedChild)
+* [`frametabpanels:addPanel()`](frametabpanels.addPanel)
+* [`frametabpanels:setSelectedChild()`](frametabpanels.setSelectedChild)

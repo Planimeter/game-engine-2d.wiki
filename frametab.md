@@ -1,4 +1,4 @@
-frametab <small>_Inherits from [`radiobutton`](api/radiobutton)_</small>
+frametab <small>_Inherits from [`radiobutton`](radiobutton)_</small>
 ========
 
 Frame Tab class
@@ -6,13 +6,13 @@ Frame Tab class
 Constructor
 -----------
 
-* [`gui.frametab()`](api/gui.frametab)
+* [`gui.frametab()`](gui.frametab)
 
 Methods
 -------
 
-* [`frametab:draw()`](api/frametab.draw)
-* [`frametab:drawBackground()`](api/frametab.drawBackground)
-* [`frametab:drawText()`](api/frametab.drawTitle)
-* [`frametab:mousepressed()`](api/frametab.mousepressed)
-* [`frametab:mousereleased()`](api/frametab.mousereleased)
+* [`frametab:draw()`](frametab.draw)
+* [`frametab:drawBackground()`](frametab.drawBackground)
+* [`frametab:drawText()`](frametab.drawTitle)
+* [`frametab:mousepressed()`](frametab.mousepressed)
+* [`frametab:mousereleased()`](frametab.mousereleased)

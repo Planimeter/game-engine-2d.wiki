@@ -36,4 +36,4 @@ concommand( "connect", "Connects to a server",
 See Also
 --------
 
-* [`concommand()`](api/concommand.concommand)
+* [`concommand()`](concommand.concommand)

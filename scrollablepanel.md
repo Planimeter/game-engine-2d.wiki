@@ -1,4 +1,4 @@
-scrollablepanel <small>_Inherits from [`panel`](api/panel)_</small>
+scrollablepanel <small>_Inherits from [`panel`](panel)_</small>
 ===============
 
 Scrollable Panel class
@@ -6,16 +6,16 @@ Scrollable Panel class
 Constructor
 -----------
 
-* [`gui.scrollablepanel()`](api/gui.scrollablepanel)
+* [`gui.scrollablepanel()`](gui.scrollablepanel)
 
 Methods
 -------
 
-* [`scrollablepanel:getInnerHeight()`](api/scrollablepanel.getInnerHeight)
-* [`scrollablepanel:getInnerPanel()`](api/scrollablepanel.getInnerPanel)
-* [`scrollablepanel:getScrollbar()`](api/scrollablepanel.getScrollbar)
-* [`scrollablepanel:keypressed()`](api/scrollablepanel.keypressed)
-* [`scrollablepanel:mousepressed()`](api/scrollablepanel.mousepressed)
-* [`scrollablepanel:setWidth()`](api/scrollablepanel.setWidth)
-* [`scrollablepanel:setHeight()`](api/scrollablepanel.setHeight)
-* [`scrollablepanel:setInnerHeight()`](api/scrollablepanel.setInnerHeight)
+* [`scrollablepanel:getInnerHeight()`](scrollablepanel.getInnerHeight)
+* [`scrollablepanel:getInnerPanel()`](scrollablepanel.getInnerPanel)
+* [`scrollablepanel:getScrollbar()`](scrollablepanel.getScrollbar)
+* [`scrollablepanel:keypressed()`](scrollablepanel.keypressed)
+* [`scrollablepanel:mousepressed()`](scrollablepanel.mousepressed)
+* [`scrollablepanel:setWidth()`](scrollablepanel.setWidth)
+* [`scrollablepanel:setHeight()`](scrollablepanel.setHeight)
+* [`scrollablepanel:setInnerHeight()`](scrollablepanel.setInnerHeight)

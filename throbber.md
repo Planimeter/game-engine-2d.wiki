@@ -1,4 +1,4 @@
-throbber <small>_Inherits from [`image`](api/image)_</small>
+throbber <small>_Inherits from [`image`](image)_</small>
 ========
 
 Throbber class
@@ -6,13 +6,13 @@ Throbber class
 Constructor
 -----------
 
-* [`gui.throbber()`](api/gui.throbber)
+* [`gui.throbber()`](gui.throbber)
 
 Methods
 -------
 
-* [`throbber:draw()`](api/throbber.draw)
-* [`throbber:enable()`](api/throbber.enable)
-* [`throbber:disable()`](api/throbber.disable)
-* [`throbber:isEnabled()`](api/throbber.isEnabled)
-* [`throbber:update()`](api/throbber.update)
+* [`throbber:draw()`](throbber.draw)
+* [`throbber:enable()`](throbber.enable)
+* [`throbber:disable()`](throbber.disable)
+* [`throbber:isEnabled()`](throbber.isEnabled)
+* [`throbber:update()`](throbber.update)

@@ -6,17 +6,17 @@ A color scheme for Grid's GUI
 Class Methods
 -------------
 
-* [`scheme.clear()`](api/scheme.clear)
-* [`scheme.getProperty()`](api/scheme.getProperty)
-* [`scheme.isLoaded()`](api/scheme.isLoaded)
-* [`scheme.load()`](api/scheme.load)
+* [`scheme.clear()`](scheme.clear)
+* [`scheme.getProperty()`](scheme.getProperty)
+* [`scheme.isLoaded()`](scheme.isLoaded)
+* [`scheme.load()`](scheme.load)
 
 Constructor
 -----------
 
-* [`scheme:scheme()`](api/scheme.scheme)
+* [`scheme:scheme()`](scheme.scheme)
 
 Metamethods
 -----------
 
-* [`scheme:__tostring()`](api/scheme.__tostring)
+* [`scheme:__tostring()`](scheme.__tostring)

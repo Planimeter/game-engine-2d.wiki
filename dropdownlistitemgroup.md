@@ -1,4 +1,4 @@
-dropdownlistitemgroup <small>_Inherits from [`radiobuttongroup`](api/radiobuttongroup)_</small>
+dropdownlistitemgroup <small>_Inherits from [`radiobuttongroup`](radiobuttongroup)_</small>
 =====================
 
 Drop-Down List Item Group class
@@ -6,19 +6,19 @@ Drop-Down List Item Group class
 Constructor
 -----------
 
-* [`gui.dropdownlistitemgroup()`](api/gui.dropdownlistitemgroup)
+* [`gui.dropdownlistitemgroup()`](gui.dropdownlistitemgroup)
 
 Methods
 -------
 
-* [`dropdownlistitemgroup:addItem()`](api/dropdownlistitemgroup.addItem)
-* [`dropdownlistitemgroup:draw()`](api/dropdownlistitemgroup.draw)
-* [`dropdownlistitemgroup:getDropDownList()`](api/dropdownlistitemgroup.getDropDownList)
-* [`dropdownlistitemgroup:isVisible()`](api/dropdownlistitemgroup.isVisible)
-* [`dropdownlistitemgroup:mousepressed()`](api/dropdownlistitemgroup.mousepressed)
-* [`dropdownlistitemgroup:updatePos()`](api/dropdownlistitemgroup.updatePos)
+* [`dropdownlistitemgroup:addItem()`](dropdownlistitemgroup.addItem)
+* [`dropdownlistitemgroup:draw()`](dropdownlistitemgroup.draw)
+* [`dropdownlistitemgroup:getDropDownList()`](dropdownlistitemgroup.getDropDownList)
+* [`dropdownlistitemgroup:isVisible()`](dropdownlistitemgroup.isVisible)
+* [`dropdownlistitemgroup:mousepressed()`](dropdownlistitemgroup.mousepressed)
+* [`dropdownlistitemgroup:updatePos()`](dropdownlistitemgroup.updatePos)
 
 Callbacks
 ---------
 
-* [`dropdownlistitemgroup:onValueChanged()`](api/dropdownlistitemgroup.onValueChanged)
+* [`dropdownlistitemgroup:onValueChanged()`](dropdownlistitemgroup.onValueChanged)

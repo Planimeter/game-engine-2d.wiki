@@ -1,4 +1,4 @@
-dropdownlist <small>_Inherits from [`button`](api/button)_</small>
+dropdownlist <small>_Inherits from [`button`](button)_</small>
 ============
 
 Drop-Down List class
@@ -6,28 +6,28 @@ Drop-Down List class
 Constructor
 -----------
 
-* [`gui.dropdownlist()`](api/gui.dropdownlist)
+* [`gui.dropdownlist()`](gui.dropdownlist)
 
 Methods
 -------
 
-* [`dropdownlist:addItem()`](api/dropdownlist.addItem)
-* [`dropdownlist:draw()`](api/dropdownlist.draw)
-* [`dropdownlist:drawBackground()`](api/dropdownlist.drawBackground)
-* [`dropdownlist:drawForeground()`](api/dropdownlist.drawForeground)
-* [`dropdownlist:drawIcon()`](api/dropdownlist.drawIcon)
-* [`dropdownlist:drawText()`](api/dropdownlist.drawText)
-* [`dropdownlist:getListItemGroup()`](api/dropdownlist.getListItemGroup)
-* [`dropdownlist:invalidate()`](api/dropdownlist.invalidate)
-* [`dropdownlist:invalidateLayout()`](api/dropdownlist.invalidateLayout)
-* [`dropdownlist:isActive()`](api/dropdownlist.isActive)
-* [`dropdownlist:isChildMousedOver()`](api/dropdownlist.isChildMousedOver)
-* [`dropdownlist:mousepressed()`](api/dropdownlist.mousepressed)
-* [`dropdownlist:mousereleased()`](api/dropdownlist.mousereleased)
-* [`dropdownlist:onLostFocus()`](api/dropdownlist.onLostFocus)
-* [`dropdownlist:setActive()`](api/dropdownlist.setActive)
+* [`dropdownlist:addItem()`](dropdownlist.addItem)
+* [`dropdownlist:draw()`](dropdownlist.draw)
+* [`dropdownlist:drawBackground()`](dropdownlist.drawBackground)
+* [`dropdownlist:drawForeground()`](dropdownlist.drawForeground)
+* [`dropdownlist:drawIcon()`](dropdownlist.drawIcon)
+* [`dropdownlist:drawText()`](dropdownlist.drawText)
+* [`dropdownlist:getListItemGroup()`](dropdownlist.getListItemGroup)
+* [`dropdownlist:invalidate()`](dropdownlist.invalidate)
+* [`dropdownlist:invalidateLayout()`](dropdownlist.invalidateLayout)
+* [`dropdownlist:isActive()`](dropdownlist.isActive)
+* [`dropdownlist:isChildMousedOver()`](dropdownlist.isChildMousedOver)
+* [`dropdownlist:mousepressed()`](dropdownlist.mousepressed)
+* [`dropdownlist:mousereleased()`](dropdownlist.mousereleased)
+* [`dropdownlist:onLostFocus()`](dropdownlist.onLostFocus)
+* [`dropdownlist:setActive()`](dropdownlist.setActive)
 
 Callbacks
 ---------
 
-* [`dropdownlist:onValueChanged()`](api/dropdownlist.onValueChanged)
+* [`dropdownlist:onValueChanged()`](dropdownlist.onValueChanged)

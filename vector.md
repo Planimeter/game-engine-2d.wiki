@@ -6,20 +6,20 @@ Vector class
 Class Methods
 -------------
 
-* [`vector.copy()`](api/vector.copy)
+* [`vector.copy()`](vector.copy)
 
 Constructor
 -----------
 
-* [`vector()`](api/vector.vector)
+* [`vector()`](vector.vector)
 
 Metamethods
 -----------
 
-* [`vector:__eq()`](api/vector.__eq)
-* [`vector:__tostring()`](api/vector.__tostring)
+* [`vector:__eq()`](vector.__eq)
+* [`vector:__tostring()`](vector.__tostring)
 
 Convenience Members
 -------------------
 
-* [`vector.origin`](api/vector.origin)
+* [`vector.origin`](vector.origin)

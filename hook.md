@@ -6,6 +6,6 @@ Hook interface
 Methods
 -------
 
-* [`hook.call()`](api/hook.call)
-* [`hook.set()`](api/hook.set)
-* [`hook.remove()`](api/hook.remove)
+* [`hook.call()`](hook.call)
+* [`hook.set()`](hook.set)
+* [`hook.remove()`](hook.remove)

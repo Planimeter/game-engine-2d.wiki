@@ -6,51 +6,51 @@ Region class
 Class Methods
 -------------
 
-* [`region.drawWorld()`](api/region.drawWorld)
-* [`region.exists()`](api/region.exists)
-* [`region.getAll()`](api/region.getAll)
-* [`region.getByName()`](api/region.getByName)
-* [`region.load()`](api/region.load)
-* [`region.unload()`](api/region.unload)
-* [`region.unloadAll()`](api/region.unloadAll)
+* [`region.drawWorld()`](region.drawWorld)
+* [`region.exists()`](region.exists)
+* [`region.getAll()`](region.getAll)
+* [`region.getByName()`](region.getByName)
+* [`region.load()`](region.load)
+* [`region.unload()`](region.unload)
+* [`region.unloadAll()`](region.unloadAll)
 
 Constructor
 -----------
 
-* [`region()`](api/region.region)
+* [`region()`](region.region)
 
 Methods
 -------
 
 | Universe  | Methods                                                    |
 | --------- | ---------------------------------------------------------- |
-| *Client*  | [`region:draw()`](api/region.draw)                         |
-|           | [`region:getEntities()`](api/region.getEntities)           |
-|           | [`region:getFilename()`](api/region.getFilename)           |
-|           | [`region:getFormatVersion()`](api/region.getFormatVersion) |
-|           | [`region:getLayers()`](api/region.getLayers)               |
-|           | [`region:getName()`](api/region.getName)                   |
-|           | [`region:getOrientation()`](api/region.getOrientation)     |
-|           | [`region:getProperties()`](api/region.getProperties)       |
-|           | [`region:getTilesets()`](api/region.getTilesets)           |
-|           | [`region:getTileWidth()`](api/region.getTileWidth)         |
-|           | [`region:getTileHeight()`](api/region.getTileHeight)       |
-|           | [`region:getWidth()`](api/region.getWidth)                 |
-|           | [`region:getHeight()`](api/region.getHeight)               |
-|           | [`region:loadTilesets()`](api/region.loadTilesets)         |
-|           | [`region:loadLayers()`](api/region.loadLayers)             |
-|           | [`region:parse()`](api/region.parse)                       |
-|           | [`region:setEntities()`](api/region.setEntities)           |
-|           | [`region:setFormatVersion()`](api/region.setFormatVersion) |
-|           | [`region:setName()`](api/region.setName)                   |
-|           | [`region:setOrientation()`](api/region.setOrientation)     |
-|           | [`region:setProperties()`](api/region.setProperties)       |
-|           | [`region:setTileWidth()`](api/region.setTileWidth)         |
-|           | [`region:setTileHeight()`](api/region.setTileHeight)       |
-|           | [`region:setWidth()`](api/region.setWidth)                 |
-|           | [`region:setHeight()`](api/region.setHeight)               |
+| *Client*  | [`region:draw()`](region.draw)                         |
+|           | [`region:getEntities()`](region.getEntities)           |
+|           | [`region:getFilename()`](region.getFilename)           |
+|           | [`region:getFormatVersion()`](region.getFormatVersion) |
+|           | [`region:getLayers()`](region.getLayers)               |
+|           | [`region:getName()`](region.getName)                   |
+|           | [`region:getOrientation()`](region.getOrientation)     |
+|           | [`region:getProperties()`](region.getProperties)       |
+|           | [`region:getTilesets()`](region.getTilesets)           |
+|           | [`region:getTileWidth()`](region.getTileWidth)         |
+|           | [`region:getTileHeight()`](region.getTileHeight)       |
+|           | [`region:getWidth()`](region.getWidth)                 |
+|           | [`region:getHeight()`](region.getHeight)               |
+|           | [`region:loadTilesets()`](region.loadTilesets)         |
+|           | [`region:loadLayers()`](region.loadLayers)             |
+|           | [`region:parse()`](region.parse)                       |
+|           | [`region:setEntities()`](region.setEntities)           |
+|           | [`region:setFormatVersion()`](region.setFormatVersion) |
+|           | [`region:setName()`](region.setName)                   |
+|           | [`region:setOrientation()`](region.setOrientation)     |
+|           | [`region:setProperties()`](region.setProperties)       |
+|           | [`region:setTileWidth()`](region.setTileWidth)         |
+|           | [`region:setTileHeight()`](region.setTileHeight)       |
+|           | [`region:setWidth()`](region.setWidth)                 |
+|           | [`region:setHeight()`](region.setHeight)               |
 
 Metamethods
 -----------
 
-* [`region:__tostring()`](api/region.__tostring)
+* [`region:__tostring()`](region.__tostring)

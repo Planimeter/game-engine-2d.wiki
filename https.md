@@ -6,9 +6,9 @@ Asynchronous HTTPS interface
 Methods
 -------
 
-* [`https.request()`](api/https.request)
+* [`https.request()`](https.request)
 
 See Also
 --------
 
-* [`http`](api/http)
+* [`http`](http)

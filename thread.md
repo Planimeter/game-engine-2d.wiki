@@ -6,9 +6,9 @@ Thread interface
 Methods
 -------
 
-* [`thread.getChannel()`](api/thread.getChannel)
-* [`thread.getThreadChannel()`](api/thread.getThreadChannel)
-* [`thread.handleError()`](api/thread.handleError)
-* [`thread.newThread()`](api/thread.newThread)
-* [`thread.newThreadedTask()`](api/thread.newThreadedTask)
-* [`thread.update()`](api/thread.update)
+* [`thread.getChannel()`](thread.getChannel)
+* [`thread.getThreadChannel()`](thread.getThreadChannel)
+* [`thread.handleError()`](thread.handleError)
+* [`thread.newThread()`](thread.newThread)
+* [`thread.newThreadedTask()`](thread.newThreadedTask)
+* [`thread.update()`](thread.update)

@@ -6,30 +6,30 @@ A console command
 Class Methods
 -------------
 
-* [`concommand.dispatch()`](api/concommand.dispatch)
-* [`concommand.getConcommand()`](api/concommand.getConcommand)
+* [`concommand.dispatch()`](concommand.dispatch)
+* [`concommand.getConcommand()`](concommand.getConcommand)
 
 Constructor
 -----------
 
-* [`concommand()`](api/concommand.concommand)
+* [`concommand()`](concommand.concommand)
 
 Callbacks
 ---------
 
-* [`concommand:callback()`](api/concommand.callback)
+* [`concommand:callback()`](concommand.callback)
 
 Methods
 -------
 
-* [`concommand:getCallback()`](api/concommand.getCallback)
-* [`concommand:getHelpString()`](api/concommand.getHelpString)
-* [`concommand:getName()`](api/concommand.getName)
-* [`concommand:remove()`](api/concommand.remove)
-* [`concommand:setCallback()`](api/concommand.setCallback)
-* [`concommand:setHelpString()`](api/concommand.setHelpString)
+* [`concommand:getCallback()`](concommand.getCallback)
+* [`concommand:getHelpString()`](concommand.getHelpString)
+* [`concommand:getName()`](concommand.getName)
+* [`concommand:remove()`](concommand.remove)
+* [`concommand:setCallback()`](concommand.setCallback)
+* [`concommand:setHelpString()`](concommand.setHelpString)
 
 Metamethods
 -----------
 
-* [`concommand:__tostring()`](api/concommand.__tostring)
+* [`concommand:__tostring()`](concommand.__tostring)

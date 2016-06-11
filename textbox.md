@@ -1,4 +1,4 @@
-textbox <small>_Inherits from [`panel`](api/panel)_</small>
+textbox <small>_Inherits from [`panel`](panel)_</small>
 =======
 
 Text Box class
@@ -6,56 +6,56 @@ Text Box class
 Class Members
 -------------
 
-* [`textbox.maskedTextbox`](api/textbox.maskedTextbox)
-* [`textbox.canFocus`](api/textbox.canFocus)
+* [`textbox.maskedTextbox`](textbox.maskedTextbox)
+* [`textbox.canFocus`](textbox.canFocus)
 
 Class Methods
 -------------
 
-* [`textbox.drawMask()`](api/textbox.drawMask)
+* [`textbox.drawMask()`](textbox.drawMask)
 
 Constructor
 -----------
 
-* [`gui.textbox()`](api/gui.textbox)
+* [`gui.textbox()`](gui.textbox)
 
 Methods
 -------
 
-* [`textbox:draw()`](api/textbox.draw)
-* [`textbox:drawCursor()`](api/textbox.drawCursor)
-* [`textbox:drawForeground()`](api/textbox.drawForeground)
-* [`textbox:drawText()`](api/textbox.drawText)
-* [`textbox:doBackspace()`](api/textbox.doBackspace)
-* [`textbox:doDelete()`](api/textbox.doDelete)
-* [`textbox:doCut()`](api/textbox.doCut)
-* [`textbox:getDefocusOnEnter()`](api/textbox.getDefocusOnEnter)
-* [`textbox:getPlaceholder()`](api/textbox.getPlaceholder)
-* [`textbox:getText()`](api/textbox.getText)
-* [`textbox:insertText()`](api/textbox.insertText)
-* [`textbox:invalidateLayout()`](api/textbox.invalidateLayout)
-* [`textbox:isDisabled()`](api/textbox.isDisabled)
-* [`textbox:isEditable()`](api/textbox.isEditable)
-* [`textbox:isMultiline()`](api/textbox.isMultiline)
-* [`textbox:keypressed()`](api/textbox.keypressed)
-* [`textbox:mousepressed()`](api/textbox.mousepressed)
-* [`textbox:mousereleased()`](api/textbox.mousereleased)
-* [`textbox:setAutocomplete()`](api/textbox.setAutocomplete)
-* [`textbox:setDefocusOnEnter()`](api/textbox.setDefocusOnEnter)
-* [`textbox:setDisabled()`](api/textbox.setDisabled)
-* [`textbox:setEditable()`](api/textbox.setEditable)
-* [`textbox:setMultiline()`](api/textbox.setMultiline)
-* [`textbox:setPlaceholder()`](api/textbox.setPlaceholder)
-* [`textbox:setText()`](api/textbox.setText)
-* [`textbox:setWidth()`](api/textbox.setWidth)
-* [`textbox:setHeight()`](api/textbox.setHeight)
-* [`textbox:textinput()`](api/textbox.textinput)
-* [`textbox:update()`](api/textbox.update)
+* [`textbox:draw()`](textbox.draw)
+* [`textbox:drawCursor()`](textbox.drawCursor)
+* [`textbox:drawForeground()`](textbox.drawForeground)
+* [`textbox:drawText()`](textbox.drawText)
+* [`textbox:doBackspace()`](textbox.doBackspace)
+* [`textbox:doDelete()`](textbox.doDelete)
+* [`textbox:doCut()`](textbox.doCut)
+* [`textbox:getDefocusOnEnter()`](textbox.getDefocusOnEnter)
+* [`textbox:getPlaceholder()`](textbox.getPlaceholder)
+* [`textbox:getText()`](textbox.getText)
+* [`textbox:insertText()`](textbox.insertText)
+* [`textbox:invalidateLayout()`](textbox.invalidateLayout)
+* [`textbox:isDisabled()`](textbox.isDisabled)
+* [`textbox:isEditable()`](textbox.isEditable)
+* [`textbox:isMultiline()`](textbox.isMultiline)
+* [`textbox:keypressed()`](textbox.keypressed)
+* [`textbox:mousepressed()`](textbox.mousepressed)
+* [`textbox:mousereleased()`](textbox.mousereleased)
+* [`textbox:setAutocomplete()`](textbox.setAutocomplete)
+* [`textbox:setDefocusOnEnter()`](textbox.setDefocusOnEnter)
+* [`textbox:setDisabled()`](textbox.setDisabled)
+* [`textbox:setEditable()`](textbox.setEditable)
+* [`textbox:setMultiline()`](textbox.setMultiline)
+* [`textbox:setPlaceholder()`](textbox.setPlaceholder)
+* [`textbox:setText()`](textbox.setText)
+* [`textbox:setWidth()`](textbox.setWidth)
+* [`textbox:setHeight()`](textbox.setHeight)
+* [`textbox:textinput()`](textbox.textinput)
+* [`textbox:update()`](textbox.update)
 
 Callbacks
 ---------
 
-* [`textbox:onChange()`](api/textbox.onChange)
-* [`textbox:onEnter()`](api/textbox.onEnter)
-* [`textbox:onLostFocus()`](api/textbox.onLostFocus)
-* [`textbox:onMouseLeave()`](api/textbox.onMouseLeave)
+* [`textbox:onChange()`](textbox.onChange)
+* [`textbox:onEnter()`](textbox.onEnter)
+* [`textbox:onLostFocus()`](textbox.onLostFocus)
+* [`textbox:onMouseLeave()`](textbox.onMouseLeave)

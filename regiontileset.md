@@ -1,46 +1,46 @@
 regiontileset
 =============
 
-A tileset of a [`region`](api/region)
+A tileset of a [`region`](region)
 
 Constructor
 -----------
 
-* [`regiontileset()`](api/regiontileset.regiontileset)
+* [`regiontileset()`](regiontileset.regiontileset)
 
 Methods
 -------
 
-* [`regiontileset:getFirstGid()`](api/regiontileset.getFirstGid)
-* [`regiontileset:getImage()`](api/regiontileset.getImage)
-* [`regiontileset:getImageWidth()`](api/regiontileset.getImageWidth)
-* [`regiontileset:getImageHeight()`](api/regiontileset.getImageHeight)
-* [`regiontileset:getName()`](api/regiontileset.getName)
-* [`regiontileset:getProperties()`](api/regiontileset.getProperties)
-* [`regiontileset:getSpacing()`](api/regiontileset.getSpacing)
-* [`regiontileset:getMargin()`](api/regiontileset.getMargin)
-* [`regiontileset:getTiles()`](api/regiontileset.getTiles)
-* [`regiontileset:getTileWidth()`](api/regiontileset.getTileWidth)
-* [`regiontileset:getTileHeight()`](api/regiontileset.getTileHeight)
-* [`regiontileset:parse()`](api/regiontileset.parse)
-* [`regiontileset:setFirstGid()`](api/regiontileset.setFirstGid)
-* [`regiontileset:setImage()`](api/regiontileset.setImage)
-* [`regiontileset:setImageWidth()`](api/regiontileset.setImageWidth)
-* [`regiontileset:setImageHeight()`](api/regiontileset.setImageHeight)
-* [`regiontileset:setName()`](api/regiontileset.setName)
-* [`regiontileset:setProperties()`](api/regiontileset.setProperties)
-* [`regiontileset:setSpacing()`](api/regiontileset.setSpacing)
-* [`regiontileset:setMargin()`](api/regiontileset.setMargin)
-* [`regiontileset:setTiles()`](api/regiontileset.setTiles)
-* [`regiontileset:setTileWidth()`](api/regiontileset.setTileWidth)
-* [`regiontileset:setTileHeight()`](api/regiontileset.setTileHeight)
+* [`regiontileset:getFirstGid()`](regiontileset.getFirstGid)
+* [`regiontileset:getImage()`](regiontileset.getImage)
+* [`regiontileset:getImageWidth()`](regiontileset.getImageWidth)
+* [`regiontileset:getImageHeight()`](regiontileset.getImageHeight)
+* [`regiontileset:getName()`](regiontileset.getName)
+* [`regiontileset:getProperties()`](regiontileset.getProperties)
+* [`regiontileset:getSpacing()`](regiontileset.getSpacing)
+* [`regiontileset:getMargin()`](regiontileset.getMargin)
+* [`regiontileset:getTiles()`](regiontileset.getTiles)
+* [`regiontileset:getTileWidth()`](regiontileset.getTileWidth)
+* [`regiontileset:getTileHeight()`](regiontileset.getTileHeight)
+* [`regiontileset:parse()`](regiontileset.parse)
+* [`regiontileset:setFirstGid()`](regiontileset.setFirstGid)
+* [`regiontileset:setImage()`](regiontileset.setImage)
+* [`regiontileset:setImageWidth()`](regiontileset.setImageWidth)
+* [`regiontileset:setImageHeight()`](regiontileset.setImageHeight)
+* [`regiontileset:setName()`](regiontileset.setName)
+* [`regiontileset:setProperties()`](regiontileset.setProperties)
+* [`regiontileset:setSpacing()`](regiontileset.setSpacing)
+* [`regiontileset:setMargin()`](regiontileset.setMargin)
+* [`regiontileset:setTiles()`](regiontileset.setTiles)
+* [`regiontileset:setTileWidth()`](regiontileset.setTileWidth)
+* [`regiontileset:setTileHeight()`](regiontileset.setTileHeight)
 
 Metamethods
 -----------
 
-* [`regiontileset:__tostring()`](api/regiontileset.__tostring)
+* [`regiontileset:__tostring()`](regiontileset.__tostring)
 
 See Also
 --------
 
-* [List of tile properties](api/List_of_tile_properties)
+* [List of tile properties](List_of_tile_properties)

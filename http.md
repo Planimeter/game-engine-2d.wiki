@@ -6,10 +6,10 @@ Asynchronous HTTP interface
 Methods
 -------
 
-* [`http.urlencode()`](api/http.urlencode)
-* [`http.request()`](api/http.request)
+* [`http.urlencode()`](http.urlencode)
+* [`http.request()`](http.request)
 
 See Also
 --------
 
-* [`https`](api/https)
+* [`https`](https)

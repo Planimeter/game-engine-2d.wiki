@@ -1,4 +1,4 @@
-dropdownlistitem <small>_Inherits from [`radiobutton`](api/radiobutton)_</small>
+dropdownlistitem <small>_Inherits from [`radiobutton`](radiobutton)_</small>
 ================
 
 Drop-Down List Item class
@@ -6,12 +6,12 @@ Drop-Down List Item class
 Constructor
 -----------
 
-* [`gui.dropdownlistitem()`](api/gui.dropdownlistitem)
+* [`gui.dropdownlistitem()`](gui.dropdownlistitem)
 
 Methods
 -------
 
-* [`dropdownlistitem:draw()`](api/dropdownlistitem.draw)
-* [`dropdownlistitem:drawBackground()`](api/dropdownlistitem.drawBackground)
-* [`dropdownlistitem:drawText()`](api/dropdownlistitem.drawText)
-* [`dropdownlistitem:mousepressed()`](api/dropdownlistitem.mousepressed)
+* [`dropdownlistitem:draw()`](dropdownlistitem.draw)
+* [`dropdownlistitem:drawBackground()`](dropdownlistitem.drawBackground)
+* [`dropdownlistitem:drawText()`](dropdownlistitem.drawText)
+* [`dropdownlistitem:mousepressed()`](dropdownlistitem.mousepressed)

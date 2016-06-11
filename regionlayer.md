@@ -1,50 +1,50 @@
 regionlayer
 ===========
 
-A layer of a [`region`](api/region)
+A layer of a [`region`](region)
 
 Constructor
 -----------
 
-* [`regionlayer()`](api/regionlayer.regionlayer)
+* [`regionlayer()`](regionlayer.regionlayer)
 
 Methods
 -------
 
 | Universe  | Methods                                                                |
 | --------- | ---------------------------------------------------------------------- |
-| *Client*  | [`regionlayer:createSpriteBatch()`](api/regionlayer.createSpriteBatch) |
-| *Client*  | [`regionlayer:draw()`](api/regionlayer.draw)                           |
-|           | [`regionlayer:getData()`](api/regionlayer.getData)                     |
-|           | [`regionlayer:getHighestTileGid()`](api/regionlayer.getHighestTileGid) |
-|           | [`regionlayer:getName()`](api/regionlayer.getName)                     |
-|           | [`regionlayer:getOpacity()`](api/regionlayer.getOpacity)               |
-|           | [`regionlayer:getProperties()`](api/regionlayer.getProperties)         |
-|           | [`regionlayer:getRegion()`](api/regionlayer.getRegion)                 |
-| *Client*  | [`regionlayer:getSpriteBatch()`](api/regionlayer.getSpriteBatch)       |
-|           | [`regionlayer:getTileset()`](api/regionlayer.getTileset)               |
-|           | [`regionlayer:getType()`](api/regionlayer.getType)                     |
-|           | [`regionlayer:getWidth()`](api/regionlayer.getWidth)                   |
-|           | [`regionlayer:getHeight()`](api/regionlayer.getHeight)                 |
-|           | [`regionlayer:getX()`](api/regionlayer.getX)                           |
-|           | [`regionlayer:getY()`](api/regionlayer.getY)                           |
-| *Client*  | [`regionlayer:initializeTiles()`](api/regionlayer.initializeTiles)     |
-|           | [`regionlayer:isVisible()`](api/regionlayer.isVisible)                 |
-|           | [`regionlayer:parse()`](api/regionlayer.parse)                         |
-|           | [`regionlayer:setData()`](api/regionlayer.setData)                     |
-|           | [`regionlayer:setName()`](api/regionlayer.setName)                     |
-|           | [`regionlayer:setOpacity()`](api/regionlayer.setOpacity)               |
-|           | [`regionlayer:setProperties()`](api/regionlayer.setProperties)         |
-|           | [`regionlayer:setRegion()`](api/regionlayer.setRegion)                 |
-|           | [`regionlayer:setTileset()`](api/regionlayer.setTileset)               |
-|           | [`regionlayer:setType()`](api/regionlayer.setType)                     |
-|           | [`regionlayer:setVisible()`](api/regionlayer.setVisible)               |
-|           | [`regionlayer:setWidth()`](api/regionlayer.setWidth)                   |
-|           | [`regionlayer:setHeight()`](api/regionlayer.setHeight)                 |
-|           | [`regionlayer:setX()`](api/regionlayer.setX)                           |
-|           | [`regionlayer:setY()`](api/regionlayer.setY)                           |
+| *Client*  | [`regionlayer:createSpriteBatch()`](regionlayer.createSpriteBatch) |
+| *Client*  | [`regionlayer:draw()`](regionlayer.draw)                           |
+|           | [`regionlayer:getData()`](regionlayer.getData)                     |
+|           | [`regionlayer:getHighestTileGid()`](regionlayer.getHighestTileGid) |
+|           | [`regionlayer:getName()`](regionlayer.getName)                     |
+|           | [`regionlayer:getOpacity()`](regionlayer.getOpacity)               |
+|           | [`regionlayer:getProperties()`](regionlayer.getProperties)         |
+|           | [`regionlayer:getRegion()`](regionlayer.getRegion)                 |
+| *Client*  | [`regionlayer:getSpriteBatch()`](regionlayer.getSpriteBatch)       |
+|           | [`regionlayer:getTileset()`](regionlayer.getTileset)               |
+|           | [`regionlayer:getType()`](regionlayer.getType)                     |
+|           | [`regionlayer:getWidth()`](regionlayer.getWidth)                   |
+|           | [`regionlayer:getHeight()`](regionlayer.getHeight)                 |
+|           | [`regionlayer:getX()`](regionlayer.getX)                           |
+|           | [`regionlayer:getY()`](regionlayer.getY)                           |
+| *Client*  | [`regionlayer:initializeTiles()`](regionlayer.initializeTiles)     |
+|           | [`regionlayer:isVisible()`](regionlayer.isVisible)                 |
+|           | [`regionlayer:parse()`](regionlayer.parse)                         |
+|           | [`regionlayer:setData()`](regionlayer.setData)                     |
+|           | [`regionlayer:setName()`](regionlayer.setName)                     |
+|           | [`regionlayer:setOpacity()`](regionlayer.setOpacity)               |
+|           | [`regionlayer:setProperties()`](regionlayer.setProperties)         |
+|           | [`regionlayer:setRegion()`](regionlayer.setRegion)                 |
+|           | [`regionlayer:setTileset()`](regionlayer.setTileset)               |
+|           | [`regionlayer:setType()`](regionlayer.setType)                     |
+|           | [`regionlayer:setVisible()`](regionlayer.setVisible)               |
+|           | [`regionlayer:setWidth()`](regionlayer.setWidth)                   |
+|           | [`regionlayer:setHeight()`](regionlayer.setHeight)                 |
+|           | [`regionlayer:setX()`](regionlayer.setX)                           |
+|           | [`regionlayer:setY()`](regionlayer.setY)                           |
 
 Metamethods
 -----------
 
-* [`regionlayer:__tostring()`](api/regionlayer.__tostring)
+* [`regionlayer:__tostring()`](regionlayer.__tostring)

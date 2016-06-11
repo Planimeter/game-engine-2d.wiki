@@ -6,35 +6,35 @@ Framebuffer class
 Class Methods
 -------------
 
-* [`framebuffer.invalidateFramebuffers()`](api/framebuffer.invalidateFramebuffers)
+* [`framebuffer.invalidateFramebuffers()`](framebuffer.invalidateFramebuffers)
 
 Constructor
 -----------
 
-* [`framebuffer()`](api/framebuffer.framebuffer)
+* [`framebuffer()`](framebuffer.framebuffer)
 
 Methods
 -------
 
-* [`framebuffer:clear()`](api/framebuffer.clear)
-* [`framebuffer:createFramebuffer()`](api/framebuffer:createFramebuffer)
-* [`framebuffer:draw()`](api/framebuffer.draw)
-* [`framebuffer:getDrawable()`](api/framebuffer.getDrawable)
-* [`framebuffer:getDesiredWidth()`](api/framebuffer.getDesiredWidth)
-* [`framebuffer:getDesiredHeight()`](api/framebuffer.getDesiredHeight)
-* [`framebuffer:getWidth()`](api/framebuffer.getWidth)
-* [`framebuffer:getHeight()`](api/framebuffer.getHeight)
-* [`framebuffer:invalidate()`](api/framebuffer.invalidate)
-* [`framebuffer:renderTo()`](api/framebuffer.renderTo)
-* [`framebuffer:setAutoRedraw()`](api/framebuffer.setAutoRedraw)
-* [`framebuffer:shouldAutoRedraw()`](api/framebuffer.shouldAutoRedraw)
+* [`framebuffer:clear()`](framebuffer.clear)
+* [`framebuffer:createFramebuffer()`](framebuffer:createFramebuffer)
+* [`framebuffer:draw()`](framebuffer.draw)
+* [`framebuffer:getDrawable()`](framebuffer.getDrawable)
+* [`framebuffer:getDesiredWidth()`](framebuffer.getDesiredWidth)
+* [`framebuffer:getDesiredHeight()`](framebuffer.getDesiredHeight)
+* [`framebuffer:getWidth()`](framebuffer.getWidth)
+* [`framebuffer:getHeight()`](framebuffer.getHeight)
+* [`framebuffer:invalidate()`](framebuffer.invalidate)
+* [`framebuffer:renderTo()`](framebuffer.renderTo)
+* [`framebuffer:setAutoRedraw()`](framebuffer.setAutoRedraw)
+* [`framebuffer:shouldAutoRedraw()`](framebuffer.shouldAutoRedraw)
 
 Metamethods
 -----------
 
-* [`framebuffer:__tostring()`](api/framebuffer.__tostring)
+* [`framebuffer:__tostring()`](framebuffer.__tostring)
 
 See Also
 --------
 
-* [`fullscreenframebuffer`](api/fullscreenframebuffer)
+* [`fullscreenframebuffer`](fullscreenframebuffer)

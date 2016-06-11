@@ -6,4 +6,4 @@ Chat interface
 Methods
 -------
 
-* [`chat.addText()`](api/chat.addText)
+* [`chat.addText()`](chat.addText)

@@ -1,4 +1,4 @@
-button <small>_Inherits from [`panel`](api/panel)_</small>
+button <small>_Inherits from [`panel`](panel)_</small>
 ======
 
 Button class
@@ -6,29 +6,29 @@ Button class
 Class Members
 -------------
 
-* [`button.canFocus`](api/button.canFocus)
+* [`button.canFocus`](button.canFocus)
 
 Constructor
 -----------
 
-* [`gui.button()`](api/gui.button)
+* [`gui.button()`](gui.button)
 
 Methods
 -------
 
-* [`button:draw()`](api/button.draw)
-* [`button:drawBackground()`](api/button.drawBackground)
-* [`button:drawForeground()`](api/button.drawForeground)
-* [`button:drawText()`](api/button.drawText)
-* [`button:getText()`](api/button.getText)
-* [`button:isDisabled()`](api/button.isDisabled)
-* [`button:keypressed()`](api/button.keypressed)
-* [`button:mousepressed()`](api/button.mousepressed)
-* [`button:mousereleased()`](api/button.mousereleased)
-* [`button:setDisabled()`](api/button.setDisabled)
-* [`button:setText()`](api/button.setText)
+* [`button:draw()`](button.draw)
+* [`button:drawBackground()`](button.drawBackground)
+* [`button:drawForeground()`](button.drawForeground)
+* [`button:drawText()`](button.drawText)
+* [`button:getText()`](button.getText)
+* [`button:isDisabled()`](button.isDisabled)
+* [`button:keypressed()`](button.keypressed)
+* [`button:mousepressed()`](button.mousepressed)
+* [`button:mousereleased()`](button.mousereleased)
+* [`button:setDisabled()`](button.setDisabled)
+* [`button:setText()`](button.setText)
 
 Callbacks
 ---------
 
-* [`button:onClick()`](api/button.onClick)
+* [`button:onClick()`](button.onClick)

@@ -6,7 +6,7 @@ Input interface
 Methods
 -------
 
-* [`input.getMousePosition()`](api/input.getMousePosition)
-* [`input.isKeyDown()`](api/input.isKeyDown)
-* [`input.setKeyRepeat()`](api/input.setKeyRepeat)
-* [`input.setTextInput()`](api/input.setTextInput)
+* [`input.getMousePosition()`](input.getMousePosition)
+* [`input.isKeyDown()`](input.isKeyDown)
+* [`input.setKeyRepeat()`](input.setKeyRepeat)
+* [`input.setTextInput()`](input.setTextInput)

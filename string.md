@@ -6,8 +6,8 @@ Extended string library
 Methods
 -------
 
-* [`string.capitalize()`](api/string.capitalize)
-* [`string.split()`](api/string.split)
-* [`string.trim()`](api/string.trim)
-* [`string.fixslashes()`](api/string.fixslashes)
-* [`string.ispathabsolute()`](api/string.ispathabsolute)
+* [`string.capitalize()`](string.capitalize)
+* [`string.split()`](string.split)
+* [`string.trim()`](string.trim)
+* [`string.fixslashes()`](string.fixslashes)
+* [`string.ispathabsolute()`](string.ispathabsolute)

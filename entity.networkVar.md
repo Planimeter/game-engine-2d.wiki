@@ -7,12 +7,12 @@ entity:networkVar()
 </div>
 
 **entity:networkVar()** is an engine-level convenience method which creates a
-[networkvar](api/networkvar), sets its value, and adds it to the private  [`entity.networkVars`](api/entity.networkVars) table.
+[networkvar](networkvar), sets its value, and adds it to the private  [`entity.networkVars`](entity.networkVars) table.
 
 See Also
 --------
 
-* [`entity:networkBoolean()`](api/entity.networkBoolean)
-* [`entity:networkNumber()`](api/entity.networkNumber)
-* [`entity:networkString()`](api/entity.networkString)
-* [`entity:networkVector()`](api/entity.networkVector)
+* [`entity:networkBoolean()`](entity.networkBoolean)
+* [`entity:networkNumber()`](entity.networkNumber)
+* [`entity:networkString()`](entity.networkString)
+* [`entity:networkVector()`](entity.networkVector)

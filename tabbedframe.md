@@ -1,4 +1,4 @@
-tabbedframe <small>_Inherits from [`frame`](api/frame)_</small>
+tabbedframe <small>_Inherits from [`frame`](frame)_</small>
 ===========
 
 Tabbed Frame class
@@ -6,15 +6,15 @@ Tabbed Frame class
 Constructor
 -----------
 
-* [`gui.tabbedframe()`](api/gui.tabbedframe)
+* [`gui.tabbedframe()`](gui.tabbedframe)
 
 Methods
 -------
 
-* [`tabbedframe:addTab()`](api/tabbedframe.addTab)
-* [`tabbedframe:drawBackground()`](api/tabbedframe.drawBackground)
-* [`tabbedframe:drawTitle()`](api/tabbedframe.drawTitle)
-* [`tabbedframe:getTabGroup()`](api/tabbedframe.getTabGroup)
-* [`tabbedframe:getTabPanels()`](api/tabbedframe.getTabPanels)
-* [`tabbedframe:invalidateLayout()`](api/tabbedframe.invalidateLayout)
-* [`tabbedframe:mousepressed()`](api/tabbedframe.mousepressed)
+* [`tabbedframe:addTab()`](tabbedframe.addTab)
+* [`tabbedframe:drawBackground()`](tabbedframe.drawBackground)
+* [`tabbedframe:drawTitle()`](tabbedframe.drawTitle)
+* [`tabbedframe:getTabGroup()`](tabbedframe.getTabGroup)
+* [`tabbedframe:getTabPanels()`](tabbedframe.getTabPanels)
+* [`tabbedframe:invalidateLayout()`](tabbedframe.invalidateLayout)
+* [`tabbedframe:mousepressed()`](tabbedframe.mousepressed)

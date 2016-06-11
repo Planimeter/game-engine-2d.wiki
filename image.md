@@ -1,4 +1,4 @@
-image <small>_Inherits from [`panel`](api/panel)_</small>
+image <small>_Inherits from [`panel`](panel)_</small>
 =====
 
 Image class
@@ -6,28 +6,28 @@ Image class
 Class Members
 -------------
 
-* [`image.maskedImage`](api/image.maskedImage)
+* [`image.maskedImage`](image.maskedImage)
 
 Class Methods
 -------------
 
-* [`image.drawMask`](api/image.drawMask)
+* [`image.drawMask`](image.drawMask)
 
 Constructor
 -----------
 
-* [`gui.image()`](api/gui.image)
+* [`gui.image()`](gui.image)
 
 Methods
 -------
 
-* [`image:draw()`](api/image.draw)
-* [`image:drawMissingImage()`](api/image.drawMissingImage)
-* [`image:getColor()`](api/image.getColor)
-* [`image:getQuad()`](api/image.getQuad)
-* [`image:getImage()`](api/image.getImage)
-* [`image:setColor()`](api/image.setColor)
-* [`image:setImage()`](api/image.setImage)
-* [`image:setWidth()`](api/image.setWidth)
-* [`image:setHeight()`](api/image.setHeight)
-* [`image:updateQuad()`](api/image.updateQuad)
+* [`image:draw()`](image.draw)
+* [`image:drawMissingImage()`](image.drawMissingImage)
+* [`image:getColor()`](image.getColor)
+* [`image:getQuad()`](image.getQuad)
+* [`image:getImage()`](image.getImage)
+* [`image:setColor()`](image.setColor)
+* [`image:setImage()`](image.setImage)
+* [`image:setWidth()`](image.setWidth)
+* [`image:setHeight()`](image.setHeight)
+* [`image:updateQuad()`](image.updateQuad)

@@ -1,4 +1,4 @@
-checkbox <small>_Inherits from [`button`](api/button)_</small>
+checkbox <small>_Inherits from [`button`](button)_</small>
 ========
 
 Checkbox class
@@ -6,20 +6,20 @@ Checkbox class
 Constructor
 -----------
 
-* [`gui.checkbox()`](api/gui.checkbox)
+* [`gui.checkbox()`](gui.checkbox)
 
 Methods
 -------
 
-* [`checkbox:draw()`](api/checkbox.draw)
-* [`checkbox:drawCheck()`](api/checkbox.drawCheck)
-* [`checkbox:drawForeground()`](api/checkbox.drawForeground)
-* [`checkbox:drawLabel()`](api/checkbox.drawLabel)
-* [`checkbox:isChecked()`](api/checkbox.isChecked)
-* [`checkbox:mousereleased()`](api/checkbox.mousereleased)
-* [`checkbox:setChecked()`](api/checkbox.setChecked)
+* [`checkbox:draw()`](checkbox.draw)
+* [`checkbox:drawCheck()`](checkbox.drawCheck)
+* [`checkbox:drawForeground()`](checkbox.drawForeground)
+* [`checkbox:drawLabel()`](checkbox.drawLabel)
+* [`checkbox:isChecked()`](checkbox.isChecked)
+* [`checkbox:mousereleased()`](checkbox.mousereleased)
+* [`checkbox:setChecked()`](checkbox.setChecked)
 
 Callbacks
 ---------
 
-* [`checkbox:onCheckedChanged()`](api/button.onCheckedChanged)
+* [`checkbox:onCheckedChanged()`](button.onCheckedChanged)

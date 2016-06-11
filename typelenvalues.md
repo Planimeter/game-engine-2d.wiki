@@ -8,31 +8,31 @@ for networking
 Class Methods
 -------------
 
-* [`typelenvalues.bytesToNumber()`](api/typelenvalues.bytesToNumber)
-* [`typelenvalues.numberToBytes()`](api/typelenvalues.numberToBytes)
-* [`typelenvalues.generateIds()`](api/typelenvalues.generateIds)
+* [`typelenvalues.bytesToNumber()`](typelenvalues.bytesToNumber)
+* [`typelenvalues.numberToBytes()`](typelenvalues.numberToBytes)
+* [`typelenvalues.generateIds()`](typelenvalues.generateIds)
 
 Constructor
 -----------
 
-* [`typelenvalues()`](api/typelenvalues.typelenvalues)
+* [`typelenvalues()`](typelenvalues.typelenvalues)
 
 Methods
 -------
 
-* [`typelenvalues:get()`](api/typelenvalues.get)
-* [`typelenvalues:getData()`](api/typelenvalues.getData)
-* [`typelenvalues:getDefinitions()`](api/typelenvalues.getDefinitions)
-* [`typelenvalues:getStruct()`](api/typelenvalues.getStruct)
-* [`typelenvalues:getStructDefinition()`](api/typelenvalues.getStructDefinition)
-* [`typelenvalues:getStructName()`](api/typelenvalues.getStructName)
-* [`typelenvalues:serialize()`](api/typelenvalues.serialize)
-* [`typelenvalues:deserialize()`](api/typelenvalues.deserialize)
-* [`typelenvalues:set()`](api/typelenvalues.set)
-* [`typelenvalues:setDefinitions()`](api/typelenvalues.setDefinitions)
-* [`typelenvalues:setStruct()`](api/typelenvalues.setStruct)
+* [`typelenvalues:get()`](typelenvalues.get)
+* [`typelenvalues:getData()`](typelenvalues.getData)
+* [`typelenvalues:getDefinitions()`](typelenvalues.getDefinitions)
+* [`typelenvalues:getStruct()`](typelenvalues.getStruct)
+* [`typelenvalues:getStructDefinition()`](typelenvalues.getStructDefinition)
+* [`typelenvalues:getStructName()`](typelenvalues.getStructName)
+* [`typelenvalues:serialize()`](typelenvalues.serialize)
+* [`typelenvalues:deserialize()`](typelenvalues.deserialize)
+* [`typelenvalues:set()`](typelenvalues.set)
+* [`typelenvalues:setDefinitions()`](typelenvalues.setDefinitions)
+* [`typelenvalues:setStruct()`](typelenvalues.setStruct)
 
 Metamethods
 -----------
 
-* [`typelenvalues:__tostring()`](api/typelenvalues.__tostring)
+* [`typelenvalues:__tostring()`](typelenvalues.__tostring)

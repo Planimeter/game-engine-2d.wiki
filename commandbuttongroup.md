@@ -1,4 +1,4 @@
-commandbuttongroup <small>_Inherits from [`panel`](api/panel)_</small>
+commandbuttongroup <small>_Inherits from [`panel`](panel)_</small>
 ==================
 
 Command Button Group class
@@ -6,10 +6,10 @@ Command Button Group class
 Constructor
 -----------
 
-* [`gui.commandbuttongroup()`](api/gui.commandbuttongroup)
+* [`gui.commandbuttongroup()`](gui.commandbuttongroup)
 
 Methods
 -------
 
-* [`commandbuttongroup:draw()`](api/commandbuttongroup.draw)
-* [`commandbuttongroup:invalidateLayout()`](api/commandbuttongroup.invalidateLayout)
+* [`commandbuttongroup:draw()`](commandbuttongroup.draw)
+* [`commandbuttongroup:invalidateLayout()`](commandbuttongroup.invalidateLayout)

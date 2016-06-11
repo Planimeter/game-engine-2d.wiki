@@ -35,4 +35,4 @@ concommand( "connect", "Connects to a server",
 See Also
 --------
 
-* [`concommand:callback()`](api/concommand.callback)
+* [`concommand:callback()`](concommand.callback)

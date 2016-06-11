@@ -6,7 +6,7 @@ Camera interface
 Methods
 -------
 
-* [`camera.getPosition()`](api/camera.getPosition)
-* [`camera.preWorldDraw()`](api/camera.preWorldDraw)
-* [`camera.postWorldDraw()`](api/camera.postWorldDraw)
-* [`camera.setPosition()`](api/camera.setPosition)
+* [`camera.getPosition()`](camera.getPosition)
+* [`camera.preWorldDraw()`](camera.preWorldDraw)
+* [`camera.postWorldDraw()`](camera.postWorldDraw)
+* [`camera.setPosition()`](camera.setPosition)

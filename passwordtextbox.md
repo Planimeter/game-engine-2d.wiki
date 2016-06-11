@@ -1,4 +1,4 @@
-passwordtextbox <small>_Inherits from [`textbox`](api/textbox)_</small>
+passwordtextbox <small>_Inherits from [`textbox`](textbox)_</small>
 ===============
 
 Password Text Box class
@@ -6,19 +6,19 @@ Password Text Box class
 Constructor
 -----------
 
-* [`gui.passwordtextbox()`](api/gui.passwordtextbox)
+* [`gui.passwordtextbox()`](gui.passwordtextbox)
 
 Methods
 -------
 
-* [`passwordtextbox:doBackspace()`](api/passwordtextbox.doBackspace)
-* [`passwordtextbox:doDelete()`](api/passwordtextbox.doDelete)
-* [`passwordtextbox:doCut()`](api/passwordtextbox.doCut)
-* [`passwordtextbox:doCopy()`](api/passwordtextbox.doCopy)
-* [`passwordtextbox:getAutocomplete()`](api/passwordtextbox.getAutocomplete)
-* [`passwordtextbox:getPassword()`](api/passwordtextbox.getPassword)
-* [`passwordtextbox:insertText()`](api/passwordtextbox.insertText)
-* [`passwordtextbox:isMultiline()`](api/passwordtextbox.isMultiline)
-* [`passwordtextbox:setMultiline()`](api/passwordtextbox.setMultiline)
-* [`passwordtextbox:setText()`](api/passwordtextbox.setText)
-* [`passwordtextbox.setPassword()`](api/passwordtextbox.setPassword)
+* [`passwordtextbox:doBackspace()`](passwordtextbox.doBackspace)
+* [`passwordtextbox:doDelete()`](passwordtextbox.doDelete)
+* [`passwordtextbox:doCut()`](passwordtextbox.doCut)
+* [`passwordtextbox:doCopy()`](passwordtextbox.doCopy)
+* [`passwordtextbox:getAutocomplete()`](passwordtextbox.getAutocomplete)
+* [`passwordtextbox:getPassword()`](passwordtextbox.getPassword)
+* [`passwordtextbox:insertText()`](passwordtextbox.insertText)
+* [`passwordtextbox:isMultiline()`](passwordtextbox.isMultiline)
+* [`passwordtextbox:setMultiline()`](passwordtextbox.setMultiline)
+* [`passwordtextbox:setText()`](passwordtextbox.setText)
+* [`passwordtextbox.setPassword()`](passwordtextbox.setPassword)

@@ -1,4 +1,4 @@
-slider <small>_Inherits from [`scrollbar`](api/scrollbar)_</small>
+slider <small>_Inherits from [`scrollbar`](scrollbar)_</small>
 ======
 
 Slider class
@@ -6,21 +6,21 @@ Slider class
 Constructor
 -----------
 
-* [`gui.slider()`](api/gui.slider)
+* [`gui.slider()`](gui.slider)
 
 Methods
 -------
 
-* [`slider:draw()`](api/slider.draw)
-* [`slider:drawLabels()`](api/slider.drawLabels)
-* [`slider:drawThumb()`](api/slider.drawThumb)
-* [`slider:drawTrough()`](api/slider.drawTrough)
-* [`slider:getMinLabel()`](api/slider.getMinLabel)
-* [`slider:getMaxLabel()`](api/slider.getMaxLabel)
-* [`slider:getThumbLength()`](api/slider.getThumbLength)
-* [`slider:getThumbPos()`](api/slider.getThumbPos)
-* [`slider:invalidateLayout()`](api/slider.invalidateLayout)
-* [`slider:setMinLabel()`](api/slider.setMinLabel)
-* [`slider:setMaxLabel()`](api/slider.setMaxLabel)
-* [`slider:mousepressed()`](api/slider.mousepressed)
-* [`slider:update()`](api/slider.update)
+* [`slider:draw()`](slider.draw)
+* [`slider:drawLabels()`](slider.drawLabels)
+* [`slider:drawThumb()`](slider.drawThumb)
+* [`slider:drawTrough()`](slider.drawTrough)
+* [`slider:getMinLabel()`](slider.getMinLabel)
+* [`slider:getMaxLabel()`](slider.getMaxLabel)
+* [`slider:getThumbLength()`](slider.getThumbLength)
+* [`slider:getThumbPos()`](slider.getThumbPos)
+* [`slider:invalidateLayout()`](slider.invalidateLayout)
+* [`slider:setMinLabel()`](slider.setMinLabel)
+* [`slider:setMaxLabel()`](slider.setMaxLabel)
+* [`slider:mousepressed()`](slider.mousepressed)
+* [`slider:update()`](slider.update)

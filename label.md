@@ -1,4 +1,4 @@
-label <small>_Inherits from [`panel`](api/panel)_</small>
+label <small>_Inherits from [`panel`](panel)_</small>
 =====
 
 Label class
@@ -6,13 +6,13 @@ Label class
 Constructor
 -----------
 
-* [`gui.label()`](api/gui.label)
+* [`gui.label()`](gui.label)
 
 Methods
 -------
 
-* [`label:draw()`](api/label.draw)
-* [`label:getText()`](api/label.getText)
-* [`label:getTextAlign()`](api/label.getTextAlign)
-* [`label:setText()`](api/label.setText)
-* [`label:setTextAlign()`](api/label.setTextAlign)
+* [`label:draw()`](label.draw)
+* [`label:getText()`](label.getText)
+* [`label:getTextAlign()`](label.getTextAlign)
+* [`label:setText()`](label.setText)
+* [`label:setTextAlign()`](label.setTextAlign)

@@ -1,26 +1,26 @@
 networkvar
 ==========
 
-An [`entity`](api/entity) networked variable
+An [`entity`](entity) networked variable
 
 Constructor
 -----------
 
-* [`networkvar()`](api/networkvar.networkvar)
+* [`networkvar()`](networkvar.networkvar)
 
 Callbacks
 ---------
 
-* [`networkvar:onValueChanged()`](api/networkvar.onValueChanged)
+* [`networkvar:onValueChanged()`](networkvar.onValueChanged)
 
 Methods
 -------
 
-* [`networkvar:getName()`](api/networkvar.getName)
-* [`networkvar:getValue()`](api/networkvar.getValue)
-* [`networkvar:setValue()`](api/networkvar.setValue)
+* [`networkvar:getName()`](networkvar.getName)
+* [`networkvar:getValue()`](networkvar.getValue)
+* [`networkvar:setValue()`](networkvar.setValue)
 
 Metamethods
 -----------
 
-* [`networkvar:__tostring()`](api/networkvar.__tostring)
+* [`networkvar:__tostring()`](networkvar.__tostring)
