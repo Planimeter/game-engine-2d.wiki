@@ -48,8 +48,8 @@ Establishing a Connection
 
 After making a call to either [engine.connect()](engine.connect) or
 [engine.connectToListenServer()](engine.connectToListenServer), Grid loads
-`engine.client.network` which then allows
-[network.connect()](network.connect) or [network.connectToListenServer()](network.connectToListenServer) to be
+`engine.client.network` which then allows [network.connect()](network.connect)
+or [network.connectToListenServer()](network.connectToListenServer) to be
 called.
 
 Depending on which method is called, the engine will either use
@@ -70,17 +70,13 @@ network procedures in-memory.
 4. *Client* [engine.onConnect()](engine.onConnect)
   * > Connected to the server!
 5. *Client* `sendAuthTicket()`
-6. *Server*
-  * > Received payload "authenticate" from *peer*
-7. *Server* [engine.onPlayerAuthenticate()](engine.onPlayerAuthenticate)
-  * > Player *username* has joined the game.
-8. *Server* [engine.sendServerInfo()](engine.sendServerInfo)
+6. *Server* [engine.sendServerInfo()](engine.sendServerInfo)
   * *Client*
     * > Received payload "serverInfo"
-9. *Client* [engine.sendClientInfo()](engine.sendClientInfo)
+7. *Client* [engine.sendClientInfo()](engine.sendClientInfo)
   * *Server*
     * > Received payload "clientInfo" from *peer*
-10. *Shared* [player:initialSpawn()](player.initialSpawn)
+8. *Shared* [player:initialSpawn()](player.initialSpawn)
 
 See Also
 --------
