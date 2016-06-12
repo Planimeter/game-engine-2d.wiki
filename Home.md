@@ -4,7 +4,7 @@ Here you'll find the Lua documentation for the Grid engine. Callbacks, classes,
 interfaces, libraries, and panels for game development have their references
 published here.
 
-### Engine Documentation Index
+## Engine Documentation Index
 
 * [Client–Server Initialization](Client–Server_Initialization)
 * [List of console commands](List_of_console_commands)
