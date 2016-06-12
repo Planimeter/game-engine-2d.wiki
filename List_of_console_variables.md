@@ -1,6 +1,3 @@
-List of console variables
-=========================
-
 | Name | Default | Min | Max | Description |
 | ---- | ------- | --- | --- | ----------- |
 | cl_payload_show_receive | 0 |  |  | Prints payloads received from server |
