@@ -1,6 +1,3 @@
-Grid API Documentation
-======================
-
 Welcome to the **Grid API Documentation.**
 
 Here you'll find the Lua documentation for the Grid engine. Callbacks, classes,
@@ -16,7 +13,7 @@ published here.
 ---
 
 If you'd like to hack on the Grid engine, you can always find the latest version
-of the engine [here on GitHub.](https://github.com/andrewmcwatters/grid-sdk)
+of the engine [here on GitHub.](https://github.com/Planimeter/grid-sdk)
 
-For other [Planimeter](/planimeter) projects, see our
+For other [Planimeter](http://planimeter.github.io) projects, see our
 [organization page.](https://github.com/Planimeter)

@@ -4,7 +4,6 @@
 * [onMainMenuActivate](onMainMenuActivate)
 * [onMainMenuClose](onMainMenuClose)
 * [onNPCSpawn](onNPCSpawn)
-* [onPlayerAuthenticated](onPlayerAuthenticated)
 * [onPlayerChat](onPlayerChat)
 * [onPlayerConnect](onPlayerConnect)
 * [onPlayerDisconnect](onPlayerDisconnect)
