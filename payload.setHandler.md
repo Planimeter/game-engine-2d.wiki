@@ -3,7 +3,7 @@ payload.setHandler() <small class="pull-right">*Shared*</small>
 
 Sets a handler function for a given payload struct.
 
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

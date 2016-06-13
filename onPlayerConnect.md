@@ -3,7 +3,7 @@ onPlayerConnect <small class="pull-right">*Shared*</small>
 
 The **onPlayerConnect** callback is ran when a player connects.
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

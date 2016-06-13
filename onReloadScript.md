@@ -4,7 +4,7 @@ onReloadScript <small class="pull-right">*Shared*</small>
 The **onReloadScript** callback is ran only in debug mode after a script has
 been modified and live reloaded.
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

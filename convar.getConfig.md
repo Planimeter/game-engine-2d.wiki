@@ -2,7 +2,7 @@ convar.getConfig()
 ==================
 
 Returns a table of convar names and values from `cfg/config.cfg`.
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

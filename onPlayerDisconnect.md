@@ -3,7 +3,7 @@ onPlayerDisconnect <small class="pull-right">*Shared*</small>
 
 The **onPlayerDisconnect** callback is ran when a player disconnects.
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

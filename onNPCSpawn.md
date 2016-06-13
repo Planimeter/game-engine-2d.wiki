@@ -3,7 +3,7 @@ onNPCSpawn <small class="pull-right">*Shared*</small>
 
 The **onNPCSpawn** callback is ran when an NPC spawns.
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

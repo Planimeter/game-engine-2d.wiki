@@ -3,7 +3,7 @@ hook.set() <small class="pull-right">*Shared*</small>
 
 Sets a hook for a given callback.
 
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

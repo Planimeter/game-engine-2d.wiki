@@ -4,7 +4,7 @@ onMainMenuClose <small class="pull-right">*Client*</small>
 The **onMainMenuClose** callback is invoked when the main menu is closed
 by pressing <kbd>esc</kbd> (by default).
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

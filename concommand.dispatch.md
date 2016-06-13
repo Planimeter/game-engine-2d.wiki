@@ -6,7 +6,7 @@ concommand.dispatch()
   This method is used by the engine and is not meant to be called directly.
 </div>
 
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

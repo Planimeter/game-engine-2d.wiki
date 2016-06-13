@@ -4,7 +4,7 @@ onReloadImage <small class="pull-right">*Client*</small>
 The **onReloadImage** callback is ran only in debug mode after an image has
 been modified and live reloaded.
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

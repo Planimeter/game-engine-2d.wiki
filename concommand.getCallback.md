@@ -1,7 +1,7 @@
 concommand:getCallback()
 ========================
 
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

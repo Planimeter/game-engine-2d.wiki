@@ -4,7 +4,7 @@ onPlayerChat <small class="pull-right">*Shared*</small>
 The **onPlayerChat** callback is ran when a player says something, either with
 the <kbd>say</kbd> console command, or in the chat HUD element.
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

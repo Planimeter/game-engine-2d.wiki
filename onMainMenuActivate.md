@@ -4,7 +4,7 @@ onMainMenuActivate <small class="pull-right">*Client*</small>
 The **onMainMenuActivate** callback is invoked when the main menu is activated
 by pressing <kbd>esc</kbd> (by default).
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

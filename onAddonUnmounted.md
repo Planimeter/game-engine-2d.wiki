@@ -3,7 +3,7 @@ onAddonUnmounted <small class="pull-right">*Shared*</small>
 
 The **onAddonUnmounted** callback is ran when an addon is unmounted by using [`addon.unmount()`](addon.unmount).
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>

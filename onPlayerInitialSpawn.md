@@ -4,7 +4,7 @@ onPlayerInitialSpawn <small class="pull-right">*Shared*</small>
 The **onPlayerInitialSpawn** callback is ran when a player spawns for the first
 time.
 <br>
-<div class="card card-info">
+<div class="card">
   <div class="card-header">
     Parameters
   </div>
