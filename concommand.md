@@ -7,6 +7,7 @@ Class Methods
 -------------
 
 * [`concommand.dispatch()`](concommand.dispatch)
+* [`concommand.run()`](concommand.run)
 * [`concommand.getConcommand()`](concommand.getConcommand)
 
 Constructor
