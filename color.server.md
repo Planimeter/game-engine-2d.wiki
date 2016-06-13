@@ -1,5 +1,5 @@
-color.*Server*
-==============
+color.server
+============
 
 A convenience member for `color( 123, 158, 168, 255 )`
 
