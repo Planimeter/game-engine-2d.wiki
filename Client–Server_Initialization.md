@@ -69,13 +69,14 @@ network procedures in-memory.
   * > *peer* has connected.
 4. *Client* [engine.onConnect()](engine.onConnect)
   * > Connected to the server!
-5. *Server* [engine.sendServerInfo()](engine.sendServerInfo)
+5. *Server* [engine.onPostConnect()](engine.onPostConnect)
+6. *Server* [engine.sendServerInfo()](engine.sendServerInfo)
   * *Client*
     * > Received payload "serverInfo"
-6. *Client* [engine.sendClientInfo()](engine.sendClientInfo)
+7. *Client* [engine.sendClientInfo()](engine.sendClientInfo)
   * *Server*
     * > Received payload "clientInfo" from *peer*
-7. *Shared* [player:initialSpawn()](player.initialSpawn)
+8. *Shared* [player:initialSpawn()](player.initialSpawn)
 
 See Also
 --------
