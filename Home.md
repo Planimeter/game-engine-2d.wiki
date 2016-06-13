@@ -1,3 +1,5 @@
+# Home
+
 Welcome to the **Grid API Documentation.**
 
 Here you'll find the Lua documentation for the Grid engine. Callbacks, classes,
