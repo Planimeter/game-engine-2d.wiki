@@ -1,8 +1,9 @@
 convar.readConfig()
 ===================
 
-Reads `cfg/config.cfg` and stores the names and values in memory to be read from [`convar.getConfig()`](convar.getConfig).
-<br>
+Reads `cfg/config.cfg` and stores the names and values of console variables in
+memory to be read from [`convar.getConfig()`](convar.getConfig).
+
 <div class="card">
   <div class="card-header">
     Parameters

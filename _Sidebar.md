@@ -21,7 +21,6 @@
 * [entity](entity)
 * [framebuffer](framebuffer)
 * [fullscreenframebuffer](fullscreenframebuffer)
-<!-- * [image](image) -->
 * [heap](heap)
 * [networkvar](networkvar)
 * [node](node)
