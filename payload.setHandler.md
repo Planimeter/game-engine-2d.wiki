@@ -5,7 +5,7 @@ Sets a handler function for a given payload struct.
 
 <div class="card card-info">
   <div class="card-header">
-    <h3 class="card-title">Parameters</h3>
+    Parameters
   </div>
   <div class="card-block">
     **Usage:** `payload.setHandler( func, struct )`

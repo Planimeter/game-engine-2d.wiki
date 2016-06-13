@@ -6,7 +6,7 @@ the <kbd>say</kbd> console command, or in the chat HUD element.
 <br>
 <div class="card card-info">
   <div class="card-header">
-    <h3 class="card-title">Parameters</h3>
+    Parameters
   </div>
   <div class="card-block">
     <p>

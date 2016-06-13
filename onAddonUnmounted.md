@@ -5,7 +5,7 @@ The **onAddonUnmounted** callback is ran when an addon is unmounted by using [`a
 <br>
 <div class="card card-info">
   <div class="card-header">
-    <h3 class="card-title">Parameters</h3>
+    Parameters
   </div>
 
   | Name    | Type   | Description              |
