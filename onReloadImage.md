@@ -5,10 +5,10 @@ The **onReloadImage** callback is ran only in debug mode after an image has
 been modified and live reloaded.
 <br>
 <div class="card card-info">
-  <div class="card-heading">
+  <div class="card-header">
     <h3 class="card-title">Parameters</h3>
   </div>
-  <div class="card-body">
+  <div class="card-block">
     <p>
       **Location:** `src/game/client/init.lua`
     </p>

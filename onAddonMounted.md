@@ -5,7 +5,7 @@ The **onAddonMounted** callback is ran when an addon is mounted during engine
 initialization or by using [`addon.mount()`](addon.mount).
 <br>
 <div class="card card-info">
-  <div class="card-heading">
+  <div class="card-header">
     <h3 class="card-title">Parameters</h3>
   </div>
 

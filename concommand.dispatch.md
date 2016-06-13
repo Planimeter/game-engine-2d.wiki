@@ -7,10 +7,10 @@ concommand.dispatch()
 </div>
 
 <div class="card card-info">
-  <div class="card-heading">
+  <div class="card-header">
     <h3 class="card-title">Parameters</h3>
   </div>
-  <div class="card-body">
+  <div class="card-block">
     **Usage:** `concommand.dispatch( player, name, argString, argTable )`  
     **Returns:** boolean
   </div>
