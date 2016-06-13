@@ -1,5 +1,5 @@
-color.**client**
-================
+color.*client*
+==============
 
 A convenience member for `color( 168, 168, 123, 255 )`
 
