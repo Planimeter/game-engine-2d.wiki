@@ -1,4 +1,4 @@
-concommand.getConCommand()
+concommand.getConcommand()
 ==========================
 
 <div class="card">
