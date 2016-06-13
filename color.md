@@ -19,3 +19,6 @@ Convenience Members
 
 * [`color.red`](color.red)
 * [`color.white`](color.white)
+* [`color.black`](color.black)
+* [`color.client`](color.client)
+* [`color.server`](color.server)
