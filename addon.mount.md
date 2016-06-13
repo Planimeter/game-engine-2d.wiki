@@ -10,7 +10,7 @@ addon.mount()
     **Returns:** boolean
   </div>
 
-  | Name        | Type   | Description                |
-  | ----------- | ------ | -------------------------- |
-  | `addon`     | string | Name of the addon to mount |
+  | Name        | Type   | Description                                          |
+  | ----------- | ------ | ---------------------------------------------------- |
+  | `addon`     | string | Name of the addon to mount from the `addons/` folder |
 </div>
