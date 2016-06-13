@@ -12,9 +12,9 @@ Returns the value of a console variable by name from `cfg/config.cfg`.
       **Usage:** `convar.getConfig( name )`  
       **Returns:** string
     </p>
-
-    | Name   | Type   | Description                  |
-    | ------ | ------ | ---------------------------- |
-    | `name` | string | Name of the console variable |
   </div>
+
+  | Name   | Type   | Description                  |
+  | ------ | ------ | ---------------------------- |
+  | `name` | string | Name of the console variable |
 </div>
