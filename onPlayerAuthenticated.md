@@ -4,11 +4,11 @@ onPlayerAuthenticated <small class="pull-right">*Server*</small>
 The **onPlayerAuthenticated** callback is ran once a player has authenticated
 with [Axis.](/axis)
 <br>
-<div class="panel panel-info">
-  <div class="panel-heading">
-    <h3 class="panel-title">Parameters</h3>
+<div class="card card-info">
+  <div class="card-heading">
+    <h3 class="card-title">Parameters</h3>
   </div>
-  <div class="panel-body">
+  <div class="card-body">
     **Location:** `src/game/server/init.lua`
   </div>
 
