@@ -14,7 +14,7 @@ been modified and live reloaded.
     </p>
   </div>
 
-  | Name       | Type   | Description                          |
-  | ---------- | ------ | ------------------------------------ |
-  | `filename` | string | Name of the sound which was reloaded |
+  | Name       | Type   | Description                      |
+  | ---------- | ------ | -------------------------------- |
+  | `filename` | string | Path to image which was reloaded |
 </div>
