@@ -9,4 +9,8 @@ concommand.setAutocomplete()
     **Usage:** `concommand.setAutocomplete( autocomplete )`  
     **Returns:** function
   </div>
+
+  | Name           | Type     | Description          |
+  | -------------- | -------- | -------------------- |
+  | `autocomplete` | function | Autocomplete handler |
 </div>
