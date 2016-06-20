@@ -10,6 +10,6 @@ initialization or by using [`addon.mount()`](addon.mount).
   </div>
 </div>
 
-  | Name    | Type   | Description            |
-  | ------- | ------ | ---------------------- |
-  | `addon` | string | Addon that was mounted |
+| Name    | Type   | Description            |
+| ------- | ------ | ---------------------- |
+| `addon` | string | Addon that was mounted |
