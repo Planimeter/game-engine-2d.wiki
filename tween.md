@@ -8,7 +8,7 @@ Constructor
 
 * [`tween()`](tween.tween)
 
-Methods
--------
+Callbacks
+---------
 
 * [`tween:update()`](tween.update)

@@ -7,18 +7,13 @@ Class Methods
 -------------
 
 * [`concommand.dispatch()`](concommand.dispatch)
-* [`concommand.run()`](concommand.run)
 * [`concommand.getConcommand()`](concommand.getConcommand)
+* [`concommand.run()`](concommand.run)
 
 Constructor
 -----------
 
 * [`concommand()`](concommand.concommand)
-
-Callbacks
----------
-
-* [`concommand:callback()`](concommand.callback)
 
 Methods
 -------
@@ -34,7 +29,7 @@ Methods
 * [`concommand:setFlags()`](concommand.setFlags)
 * [`concommand:setHelpString()`](concommand.setHelpString)
 
-Metamethods
------------
+Callbacks
+---------
 
-* [`concommand:__tostring()`](concommand.__tostring)
+* [`concommand:callback()`](concommand.callback)

@@ -11,4 +11,8 @@ Methods
 * [`thread.handleError()`](thread.handleError)
 * [`thread.newThread()`](thread.newThread)
 * [`thread.newThreadedTask()`](thread.newThreadedTask)
-* [`thread.update()`](thread.update)
+
+Callbacks
+---------
+
+* [`thread:update()`](thread.update)

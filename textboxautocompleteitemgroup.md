@@ -15,10 +15,10 @@ Methods
 * [`textboxautocompleteitemgroup:getTextBox()`](textboxautocompleteitemgroup.getTextBox)
 * [`textboxautocompleteitemgroup:invalidateLayout()`](textboxautocompleteitemgroup.invalidateLayout)
 * [`textboxautocompleteitemgroup:isVisible()`](textboxautocompleteitemgroup.isVisible)
-* [`textboxautocompleteitemgroup:mousepressed()`](textboxautocompleteitemgroup.mousepressed)
 * [`textboxautocompleteitemgroup:updatePos()`](textboxautocompleteitemgroup.updatePos)
 
 Callbacks
 ---------
 
+* [`textboxautocompleteitemgroup:mousepressed()`](textboxautocompleteitemgroup.mousepressed)
 * [`textboxautocompleteitemgroup:onValueChanged()`](textboxautocompleteitemgroup.onValueChanged)

@@ -14,9 +14,4 @@ Class Methods
 Constructor
 -----------
 
-* [`scheme:scheme()`](scheme.scheme)
-
-Metamethods
------------
-
-* [`scheme:__tostring()`](scheme.__tostring)
+* [`scheme()`](scheme.scheme)

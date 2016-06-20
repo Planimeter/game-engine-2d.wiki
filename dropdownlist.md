@@ -22,12 +22,14 @@ Methods
 * [`dropdownlist:invalidateLayout()`](dropdownlist.invalidateLayout)
 * [`dropdownlist:isActive()`](dropdownlist.isActive)
 * [`dropdownlist:isChildMousedOver()`](dropdownlist.isChildMousedOver)
-* [`dropdownlist:mousepressed()`](dropdownlist.mousepressed)
-* [`dropdownlist:mousereleased()`](dropdownlist.mousereleased)
-* [`dropdownlist:onLostFocus()`](dropdownlist.onLostFocus)
 * [`dropdownlist:setActive()`](dropdownlist.setActive)
 
 Callbacks
 ---------
 
+* [`dropdownlist:keypressed()`](dropdownlist.keypressed)
+* [`dropdownlist:mousepressed()`](dropdownlist.mousepressed)
+* [`dropdownlist:mousereleased()`](dropdownlist.mousereleased)
+* [`dropdownlist:onLostFocus()`](dropdownlist.onLostFocus)
+* [`dropdownlist:onRemove()`](dropdownlist.onRemove)
 * [`dropdownlist:onValueChanged()`](dropdownlist.onValueChanged)

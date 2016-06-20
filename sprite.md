@@ -24,7 +24,6 @@ Methods
 * [`sprite:setHeight()`](sprite.setHeight)
 * [`sprite:setSpriteSheet()`](sprite.setSpriteSheet)
 * [`sprite:setWidth()`](sprite.setWidth)
-* [`sprite:update()`](sprite.update)
 * [`sprite:updateFrame()`](sprite.updateFrame)
 
 Callbacks
@@ -32,3 +31,4 @@ Callbacks
 
 * [`sprite:onAnimationEnd()`](sprite.onAnimationEnd)
 * [`sprite:onAnimationEvent()`](sprite.onAnimationEvent)
+* [`sprite:update()`](sprite.update)

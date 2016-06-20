@@ -19,8 +19,12 @@ Methods
 * [`radiobutton:getValue()`](radiobutton.getValue)
 * [`radiobutton:isDisabled()`](radiobutton.isDisabled)
 * [`radiobutton:isSelected()`](radiobutton.isSelected)
-* [`radiobutton:mousereleased()`](radiobutton.mousereleased)
 * [`radiobutton:remove()`](radiobutton.remove)
 * [`radiobutton:setDefault()`](radiobutton.setDefault)
 * [`radiobutton:setSelected()`](radiobutton.setSelected)
 * [`radiobutton:setValue()`](radiobutton.setValue)
+
+Callbacks
+---------
+
+* [`radiobutton:mousereleased()`](radiobutton.mousereleased)

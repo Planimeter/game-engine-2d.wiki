@@ -17,4 +17,8 @@ Methods
 * [`sound:play()`](sound.play)
 * [`sound:reload()`](sound.reload)
 * [`sound:setVolume()`](sound.setVolume)
+
+Callbacks
+---------
+
 * [`sound:update()`](sound.update)

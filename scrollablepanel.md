@@ -14,8 +14,13 @@ Methods
 * [`scrollablepanel:getInnerHeight()`](scrollablepanel.getInnerHeight)
 * [`scrollablepanel:getInnerPanel()`](scrollablepanel.getInnerPanel)
 * [`scrollablepanel:getScrollbar()`](scrollablepanel.getScrollbar)
-* [`scrollablepanel:keypressed()`](scrollablepanel.keypressed)
-* [`scrollablepanel:mousepressed()`](scrollablepanel.mousepressed)
-* [`scrollablepanel:setWidth()`](scrollablepanel.setWidth)
+* [`scrollablepanel:invalidateLayout()`](scrollablepanel.invalidateLayout)
 * [`scrollablepanel:setHeight()`](scrollablepanel.setHeight)
 * [`scrollablepanel:setInnerHeight()`](scrollablepanel.setInnerHeight)
+* [`scrollablepanel:setWidth()`](scrollablepanel.setWidth)
+
+Callbacks
+---------
+
+* [`scrollablepanel:keypressed()`](scrollablepanel.keypressed)
+* [`scrollablepanel:wheelmoved()`](scrollablepanel.wheelmoved)

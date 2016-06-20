@@ -12,8 +12,3 @@ Methods
 -------
 
 * [`fullscreenframebuffer:createFramebuffer()`](fullscreenframebuffer.createFramebuffer)
-
-See Also
---------
-
-* [`framebuffer`](framebuffer)

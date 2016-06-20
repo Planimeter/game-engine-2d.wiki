@@ -17,4 +17,8 @@ Methods
 * [`tabbedframe:getTabGroup()`](tabbedframe.getTabGroup)
 * [`tabbedframe:getTabPanels()`](tabbedframe.getTabPanels)
 * [`tabbedframe:invalidateLayout()`](tabbedframe.invalidateLayout)
+
+Callbacks
+---------
+
 * [`tabbedframe:mousepressed()`](tabbedframe.mousepressed)

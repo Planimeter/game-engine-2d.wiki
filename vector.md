@@ -16,7 +16,6 @@ Constructor
 Methods
 -------
 
-* [`vector:copy()`](vector.copy)
 * [`vector:length()`](vector.length)
 * [`vector:lengthSqr()`](vector.lengthSqr)
 * [`vector:normalize()`](vector.normalize)

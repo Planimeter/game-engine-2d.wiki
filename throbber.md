@@ -15,4 +15,8 @@ Methods
 * [`throbber:draw()`](throbber.draw)
 * [`throbber:enable()`](throbber.enable)
 * [`throbber:isEnabled()`](throbber.isEnabled)
+
+Callbacks
+---------
+
 * [`throbber:update()`](throbber.update)

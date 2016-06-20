@@ -16,5 +16,9 @@ Methods
 * [`filesystem.newFileData()`](filesystem.newFileData)
 * [`filesystem.read()`](filesystem.read)
 * [`filesystem.remove()`](filesystem.remove)
-* [`filesystem.update()`](filesystem.update)
 * [`filesystem.write()`](filesystem.write)
+
+Callbacks
+---------
+
+* [`filesystem:update()`](filesystem.update)

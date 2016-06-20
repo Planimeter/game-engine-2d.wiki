@@ -17,24 +17,15 @@ Methods
 -------
 
 * [`framebuffer:clear()`](framebuffer.clear)
-* [`framebuffer:createFramebuffer()`](framebuffer:createFramebuffer)
+* [`framebuffer:createFramebuffer()`](framebuffer.createFramebuffer)
 * [`framebuffer:draw()`](framebuffer.draw)
-* [`framebuffer:getDrawable()`](framebuffer.getDrawable)
-* [`framebuffer:getDesiredWidth()`](framebuffer.getDesiredWidth)
 * [`framebuffer:getDesiredHeight()`](framebuffer.getDesiredHeight)
-* [`framebuffer:getWidth()`](framebuffer.getWidth)
+* [`framebuffer:getDesiredWidth()`](framebuffer.getDesiredWidth)
+* [`framebuffer:getDrawable()`](framebuffer.getDrawable)
 * [`framebuffer:getHeight()`](framebuffer.getHeight)
+* [`framebuffer:getWidth()`](framebuffer.getWidth)
 * [`framebuffer:invalidate()`](framebuffer.invalidate)
+* [`framebuffer:render()`](framebuffer.render)
 * [`framebuffer:renderTo()`](framebuffer.renderTo)
 * [`framebuffer:setAutoRedraw()`](framebuffer.setAutoRedraw)
 * [`framebuffer:shouldAutoRedraw()`](framebuffer.shouldAutoRedraw)
-
-Metamethods
------------
-
-* [`framebuffer:__tostring()`](framebuffer.__tostring)
-
-See Also
---------
-
-* [`fullscreenframebuffer`](fullscreenframebuffer)

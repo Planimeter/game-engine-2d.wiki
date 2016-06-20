@@ -16,10 +16,11 @@ Methods
 * [`checkbox:drawForeground()`](checkbox.drawForeground)
 * [`checkbox:drawLabel()`](checkbox.drawLabel)
 * [`checkbox:isChecked()`](checkbox.isChecked)
-* [`checkbox:mousereleased()`](checkbox.mousereleased)
 * [`checkbox:setChecked()`](checkbox.setChecked)
 
 Callbacks
 ---------
 
-* [`checkbox:onCheckedChanged()`](button.onCheckedChanged)
+* [`checkbox:keypressed()`](checkbox.keypressed)
+* [`checkbox:mousereleased()`](checkbox.mousereleased)
+* [`checkbox:onCheckedChanged()`](checkbox.onCheckedChanged)

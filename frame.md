@@ -26,9 +26,6 @@ Methods
 * [`frame:isMovable()`](frame.isMovable)
 * [`frame:isResizable()`](frame.isResizable)
 * [`frame:isResizing()`](frame.isResizing)
-* [`frame:keypressed()`](frame.keypressed)
-* [`frame:mousepressed()`](frame.mousepressed)
-* [`frame:mousereleased()`](frame.mousereleased)
 * [`frame:moveFocus()`](frame.moveFocus)
 * [`frame:moveToCenter()`](frame.moveToCenter)
 * [`frame:setFocusedFrame()`](frame.setFocusedFrame)
@@ -42,11 +39,14 @@ Methods
 * [`frame:setTitle()`](frame.setTitle)
 * [`frame:setWidth()`](frame.setWidth)
 * [`frame:shouldRemoveOnClose()`](frame.shouldRemoveOnClose)
-* [`frame:update()`](frame.update)
 * [`frame:updateCursor()`](frame.updateCursor)
 
 Callbacks
 ---------
 
+* [`frame:keypressed()`](frame.keypressed)
+* [`frame:mousepressed()`](frame.mousepressed)
+* [`frame:mousereleased()`](frame.mousereleased)
 * [`frame:onLostFocus()`](frame.onLostFocus)
 * [`frame:onMouseLeave()`](frame.onMouseLeave)
+* [`frame:update()`](frame.update)

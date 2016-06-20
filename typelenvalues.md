@@ -20,6 +20,7 @@ Constructor
 Methods
 -------
 
+* [`typelenvalues:deserialize()`](typelenvalues.deserialize)
 * [`typelenvalues:get()`](typelenvalues.get)
 * [`typelenvalues:getData()`](typelenvalues.getData)
 * [`typelenvalues:getDefinitions()`](typelenvalues.getDefinitions)
@@ -27,12 +28,6 @@ Methods
 * [`typelenvalues:getStructDefinition()`](typelenvalues.getStructDefinition)
 * [`typelenvalues:getStructName()`](typelenvalues.getStructName)
 * [`typelenvalues:serialize()`](typelenvalues.serialize)
-* [`typelenvalues:deserialize()`](typelenvalues.deserialize)
 * [`typelenvalues:set()`](typelenvalues.set)
 * [`typelenvalues:setDefinitions()`](typelenvalues.setDefinitions)
 * [`typelenvalues:setStruct()`](typelenvalues.setStruct)
-
-Metamethods
------------
-
-* [`typelenvalues:__tostring()`](typelenvalues.__tostring)

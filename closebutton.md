@@ -3,11 +3,6 @@ closebutton <small>_Inherits from [`button`](button)_</small>
 
 Close Button class
 
-Class Members
--------------
-
-* [`closebutton.canFocus`](closebutton.canFocus)
-
 Constructor
 -----------
 

@@ -22,25 +22,22 @@ Methods
 
 * [`convar:getBoolean()`](convar.getBoolean)
 * [`convar:getDefault()`](convar.getDefault)
+* [`convar:getFlags()`](convar.getFlags)
 * [`convar:getHelpString()`](convar.getHelpString)
-* [`convar:getMin()`](convar.getMin)
 * [`convar:getMax()`](convar.getMax)
+* [`convar:getMin()`](convar.getMin)
 * [`convar:getName()`](convar.getName)
 * [`convar:getNumber()`](convar.getNumber)
 * [`convar:getValue()`](convar.getValue)
 * [`convar:remove()`](convar.remove)
 * [`convar:setDefault()`](convar.setDefault)
-* [`convar:setMin()`](convar.setMin)
-* [`convar:setMax()`](convar.setMax)
+* [`convar:setFlags()`](convar.setFlags)
 * [`convar:setHelpString()`](convar.setHelpString)
+* [`convar:setMax()`](convar.setMax)
+* [`convar:setMin()`](convar.setMin)
 * [`convar:setValue()`](convar.setValue)
 
 Callbacks
 ---------
 
 * [`convar:onValueChange()`](convar.onValueChange)
-
-Metamethods
------------
-
-* [`convar:__tostring()`](convar.__tostring)
