@@ -22,5 +22,9 @@ Methods
 * [`camera.setParentEntity()`](camera.setParentEntity)
 * [`camera.setPosition()`](camera.setPosition)
 * [`camera.setZoom()`](camera.setZoom)
-* [`camera.update()`](camera.update)
 * [`camera.worldToScreen()`](camera.worldToScreen)
+
+Callbacks
+---------
+
+* [`camera:update()`](camera.update)

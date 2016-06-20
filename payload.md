@@ -20,4 +20,5 @@ Methods
 
 * [`payload:dispatchToHandler()`](payload.dispatchToHandler)
 * [`payload:getPeer()`](payload.getPeer)
+* [`payload:getPlayer()`](payload.getPlayer)
 * [`payload:setPeer()`](payload.setPeer)
