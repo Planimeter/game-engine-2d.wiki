@@ -11,7 +11,6 @@ Constructor
 Methods
 -------
 
-* [`dropdownlistitem:draw()`](dropdownlistitem.draw)
 * [`dropdownlistitem:drawBackground()`](dropdownlistitem.drawBackground)
 * [`dropdownlistitem:drawBorders()`](dropdownlistitem.drawBorders)
 * [`dropdownlistitem:drawText()`](dropdownlistitem.drawText)
@@ -19,4 +18,5 @@ Methods
 Callbacks
 ---------
 
+* [`dropdownlistitem:draw()`](dropdownlistitem.draw)
 * [`dropdownlistitem:mousepressed()`](dropdownlistitem.mousepressed)

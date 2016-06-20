@@ -11,12 +11,12 @@ Constructor
 Methods
 -------
 
-* [`frametab:draw()`](frametab.draw)
 * [`frametab:drawBackground()`](frametab.drawBackground)
 * [`frametab:drawText()`](frametab.drawText)
 
 Callbacks
 ---------
 
+* [`frametab:draw()`](frametab.draw)
 * [`frametab:mousepressed()`](frametab.mousepressed)
 * [`frametab:mousereleased()`](frametab.mousereleased)

@@ -11,7 +11,6 @@ Constructor
 Methods
 -------
 
-* [`progressbar:draw()`](progressbar.draw)
 * [`progressbar:drawBackground()`](progressbar.drawBackground)
 * [`progressbar:drawForeground()`](progressbar.drawForeground)
 * [`progressbar:getMax()`](progressbar.getMax)
@@ -20,3 +19,8 @@ Methods
 * [`progressbar:setMax()`](progressbar.setMax)
 * [`progressbar:setMin()`](progressbar.setMin)
 * [`progressbar:setValue()`](progressbar.setValue)
+
+Callbacks
+---------
+
+* [`progressbar:draw()`](progressbar.draw)

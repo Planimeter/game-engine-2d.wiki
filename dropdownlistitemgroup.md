@@ -12,7 +12,6 @@ Methods
 -------
 
 * [`dropdownlistitemgroup:addItem()`](dropdownlistitemgroup.addItem)
-* [`dropdownlistitemgroup:draw()`](dropdownlistitemgroup.draw)
 * [`dropdownlistitemgroup:drawBorders()`](dropdownlistitemgroup.drawBorders)
 * [`dropdownlistitemgroup:getDropDownList()`](dropdownlistitemgroup.getDropDownList)
 * [`dropdownlistitemgroup:invalidateLayout()`](dropdownlistitemgroup.invalidateLayout)
@@ -22,5 +21,6 @@ Methods
 Callbacks
 ---------
 
+* [`dropdownlistitemgroup:draw()`](dropdownlistitemgroup.draw)
 * [`dropdownlistitemgroup:mousepressed()`](dropdownlistitemgroup.mousepressed)
 * [`dropdownlistitemgroup:onValueChanged()`](dropdownlistitemgroup.onValueChanged)

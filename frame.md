@@ -14,7 +14,6 @@ Methods
 * [`frame:activate()`](frame.activate)
 * [`frame:close()`](frame.close)
 * [`frame:doModal()`](frame.doModal)
-* [`frame:draw()`](frame.draw)
 * [`frame:drawBackground()`](frame.drawBackground)
 * [`frame:drawForeground()`](frame.drawForeground)
 * [`frame:drawTitle()`](frame.drawTitle)
@@ -44,6 +43,7 @@ Methods
 Callbacks
 ---------
 
+* [`frame:draw()`](frame.draw)
 * [`frame:keypressed()`](frame.keypressed)
 * [`frame:mousepressed()`](frame.mousepressed)
 * [`frame:mousereleased()`](frame.mousereleased)

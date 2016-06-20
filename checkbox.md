@@ -11,7 +11,6 @@ Constructor
 Methods
 -------
 
-* [`checkbox:draw()`](checkbox.draw)
 * [`checkbox:drawCheck()`](checkbox.drawCheck)
 * [`checkbox:drawForeground()`](checkbox.drawForeground)
 * [`checkbox:drawLabel()`](checkbox.drawLabel)
@@ -21,6 +20,7 @@ Methods
 Callbacks
 ---------
 
+* [`checkbox:draw()`](checkbox.draw)
 * [`checkbox:keypressed()`](checkbox.keypressed)
 * [`checkbox:mousereleased()`](checkbox.mousereleased)
 * [`checkbox:onCheckedChanged()`](checkbox.onCheckedChanged)
