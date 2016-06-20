@@ -12,14 +12,23 @@ Methods
 -------
 
 * [`sprite:draw()`](sprite.draw)
+* [`sprite:getAnimation()`](sprite.getAnimation)
+* [`sprite:getAnimationName()`](sprite.getAnimationName)
+* [`sprite:getAnimations()`](sprite.getAnimations)
+* [`sprite:getEvents()`](sprite.getEvents)
+* [`sprite:getHeight()`](sprite.getHeight)
+* [`sprite:getQuad()`](sprite.getQuad)
 * [`sprite:getSpriteSheet()`](sprite.getSpriteSheet)
 * [`sprite:getWidth()`](sprite.getWidth)
-* [`sprite:getHeight()`](sprite.getHeight)
+* [`sprite:setAnimation()`](sprite.setAnimation)
+* [`sprite:setHeight()`](sprite.setHeight)
 * [`sprite:setSpriteSheet()`](sprite.setSpriteSheet)
 * [`sprite:setWidth()`](sprite.setWidth)
-* [`sprite:setHeight()`](sprite.setHeight)
+* [`sprite:update()`](sprite.update)
+* [`sprite:updateFrame()`](sprite.updateFrame)
 
-Metamethods
------------
+Callbacks
+---------
 
-* [`sprite:__tostring()`](sprite.__tostring)
+* [`sprite:onAnimationEnd()`](sprite.onAnimationEnd)
+* [`sprite:onAnimationEvent()`](sprite.onAnimationEvent)

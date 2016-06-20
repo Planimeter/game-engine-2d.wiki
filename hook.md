@@ -7,5 +7,5 @@ Methods
 -------
 
 * [`hook.call()`](hook.call)
-* [`hook.set()`](hook.set)
 * [`hook.remove()`](hook.remove)
+* [`hook.set()`](hook.set)

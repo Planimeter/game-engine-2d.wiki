@@ -12,12 +12,12 @@ Methods
 -------
 
 * [`radiobuttongroup:addItem()`](radiobuttongroup.addItem)
-* [`radiobuttongroup:removeItem()`](radiobuttongroup.removeItem)
 * [`radiobuttongroup:getItems()`](radiobuttongroup.getItems)
 * [`radiobuttongroup:getSelectedId()`](radiobuttongroup.getSelectedId)
 * [`radiobuttongroup:getSelectedItem()`](radiobuttongroup.getSelectedItem)
 * [`radiobuttongroup:getValue()`](radiobuttongroup.getValue)
 * [`radiobuttongroup:isDisabled()`](radiobuttongroup.isDisabled)
+* [`radiobuttongroup:removeItem()`](radiobuttongroup.removeItem)
 * [`radiobuttongroup:setDisabled()`](radiobuttongroup.setDisabled)
 * [`radiobuttongroup:setSelectedId()`](radiobuttongroup.setSelectedId)
 

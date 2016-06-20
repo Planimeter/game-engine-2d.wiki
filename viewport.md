@@ -11,13 +11,6 @@ Constructor
 Methods
 -------
 
-* [`viewport:draw()`](viewport.draw)
+* [`viewport:hide()`](viewport.hide)
 * [`viewport:invalidateLayout()`](viewport.invalidateLayout)
-
-Related Globals
----------------
-
-* [`_G.g_RootPanel`](_G.g_RootPanel)
-* [`_G.g_MainMenu`](_G.g_MainMenu)
-* [`_G.g_Console`](_G.g_Console)
-* [`_G.g_Viewport`](_G.g_Viewport)
+* [`viewport:show()`](viewport.show)

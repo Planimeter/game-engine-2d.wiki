@@ -6,9 +6,9 @@ Addon interface
 Methods
 -------
 
-* [`addon.initialize()`](addon.initialize)
 * [`addon.getAddons()`](addon.getAddons)
+* [`addon.initialize()`](addon.initialize)
 * [`addon.load()`](addon.load)
-* [`addon.unload()`](addon.unload)
 * [`addon.mount()`](addon.mount)
+* [`addon.unload()`](addon.unload)
 * [`addon.unmount()`](addon.unmount)

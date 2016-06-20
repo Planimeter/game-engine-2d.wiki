@@ -13,6 +13,6 @@ Methods
 
 * [`frametab:draw()`](frametab.draw)
 * [`frametab:drawBackground()`](frametab.drawBackground)
-* [`frametab:drawText()`](frametab.drawTitle)
+* [`frametab:drawText()`](frametab.drawText)
 * [`frametab:mousepressed()`](frametab.mousepressed)
 * [`frametab:mousereleased()`](frametab.mousereleased)

@@ -11,8 +11,8 @@ Constructor
 Methods
 -------
 
-* [`frametabgroup:addTab()`](frametabgroup.addTab)
 * [`frametabgroup:addItem()`](frametabgroup.addItem)
+* [`frametabgroup:addTab()`](frametabgroup.addTab)
 * [`frametabgroup:draw()`](frametabgroup.draw)
 * [`frametabgroup:invalidateLayout()`](frametabgroup.invalidateLayout)
 

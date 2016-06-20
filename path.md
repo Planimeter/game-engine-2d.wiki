@@ -1,7 +1,7 @@
 path
 ====
 
-Path interface
+Pathfinding interface
 
 Methods
 -------

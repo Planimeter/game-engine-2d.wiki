@@ -1,4 +1,4 @@
-throbber <small>_Inherits from [`image`](image)_</small>
+throbber <small>_Inherits from [`imagepanel`](imagepanel)_</small>
 ========
 
 Throbber class
@@ -11,8 +11,8 @@ Constructor
 Methods
 -------
 
+* [`throbber:disable()`](throbber.disable)
 * [`throbber:draw()`](throbber.draw)
 * [`throbber:enable()`](throbber.enable)
-* [`throbber:disable()`](throbber.disable)
 * [`throbber:isEnabled()`](throbber.isEnabled)
 * [`throbber:update()`](throbber.update)

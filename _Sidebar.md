@@ -7,6 +7,7 @@
 * [onPlayerChat](onPlayerChat)
 * [onPlayerConnect](onPlayerConnect)
 * [onPlayerDisconnect](onPlayerDisconnect)
+* [onPlayerGotItem](onPlayerGotItem)
 * [onPlayerInitialSpawn](onPlayerInitialSpawn)
 * [onPlayerSay](onPlayerSay)
 * [onPlayerSpawn](onPlayerSpawn)
@@ -15,6 +16,7 @@
 * [onReloadSound](onReloadSound)
 
 **Classes**
+* [character](character)
 * [color](color)
 * [concommand](concommand)
 * [convar](convar)
@@ -22,6 +24,8 @@
 * [framebuffer](framebuffer)
 * [fullscreenframebuffer](fullscreenframebuffer)
 * [heap](heap)
+* [host](host)
+* [image](image)
 * [networkvar](networkvar)
 * [node](node)
 * [payload](payload)
@@ -30,9 +34,9 @@
 * [regionlayer](regionlayer)
 * [regiontileset](regiontileset)
 * [scheme](scheme)
+* [shader](shader)
 * [sound](sound)
 * [sprite](sprite)
-* [trace](trace)
 * [tween](tween)
 * [typelenvalues](typelenvalues)
 * [vector](vector)
@@ -64,7 +68,6 @@
 * [thread](thread)
 
 **Panels**
-
 * [button](button)
 * [checkbox](checkbox)
 * [closebutton](closebutton)

@@ -7,8 +7,3 @@ Methods
 -------
 
 * [`https.request()`](https.request)
-
-See Also
---------
-
-* [`http`](http)

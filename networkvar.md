@@ -8,11 +8,6 @@ Constructor
 
 * [`networkvar()`](networkvar.networkvar)
 
-Callbacks
----------
-
-* [`networkvar:onValueChanged()`](networkvar.onValueChanged)
-
 Methods
 -------
 
@@ -20,7 +15,7 @@ Methods
 * [`networkvar:getValue()`](networkvar.getValue)
 * [`networkvar:setValue()`](networkvar.setValue)
 
-Metamethods
------------
+Callbacks
+---------
 
-* [`networkvar:__tostring()`](networkvar.__tostring)
+* [`networkvar:onValueChanged()`](networkvar.onValueChanged)

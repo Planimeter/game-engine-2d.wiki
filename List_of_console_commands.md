@@ -1,3 +1,6 @@
+List of console commands
+========================
+
 | Name | Description |
 | ---- | ----------- |
 | +back | Start moving player backward |

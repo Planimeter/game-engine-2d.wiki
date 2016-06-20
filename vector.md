@@ -13,13 +13,12 @@ Constructor
 
 * [`vector()`](vector.vector)
 
-Metamethods
------------
+Methods
+-------
 
-* [`vector:__eq()`](vector.__eq)
-* [`vector:__tostring()`](vector.__tostring)
-
-Convenience Members
--------------------
-
-* [`vector.origin`](vector.origin)
+* [`vector:copy()`](vector.copy)
+* [`vector:length()`](vector.length)
+* [`vector:lengthSqr()`](vector.lengthSqr)
+* [`vector:normalize()`](vector.normalize)
+* [`vector:normalizeInPlace()`](vector.normalizeInPlace)
+* [`vector:toAngle()`](vector.toAngle)
