@@ -8,8 +8,8 @@ initialization or by using [`addon.mount()`](addon.mount).
   <div class="card-header">
     Parameters
   </div>
+</div>
 
   | Name    | Type   | Description            |
   | ------- | ------ | ---------------------- |
   | `addon` | string | Addon that was mounted |
-</div>
