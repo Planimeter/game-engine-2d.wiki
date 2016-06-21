@@ -15,6 +15,8 @@
 * [onReloadImage](onReloadImage)
 * [onReloadScript](onReloadScript)
 * [onReloadSound](onReloadSound)
+* [quit](quit)
+* [update](update)
 
 **Classes**
 
