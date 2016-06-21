@@ -1,33 +1,28 @@
-image <small>_Inherits from [`panel`](panel)_</small>
+image
 =====
 
 Image class
 
-Class Members
--------------
-
-* [`image.maskedImage`](image.maskedImage)
-
-Class Methods
--------------
-
-* [`image.drawMask`](image.drawMask)
-
 Constructor
 -----------
 
-* [`gui.image()`](gui.image)
+* [`image()`](image.image)
 
 Methods
 -------
 
-* [`image:draw()`](image.draw)
-* [`image:drawMissingImage()`](image.drawMissingImage)
-* [`image:getColor()`](image.getColor)
-* [`image:getQuad()`](image.getQuad)
-* [`image:getImage()`](image.getImage)
-* [`image:setColor()`](image.setColor)
-* [`image:setImage()`](image.setImage)
-* [`image:setWidth()`](image.setWidth)
-* [`image:setHeight()`](image.setHeight)
-* [`image:updateQuad()`](image.updateQuad)
+* [`image:getData()`](image.getData)
+* [`image:getDrawable()`](image.getDrawable)
+* [`image:getFilename()`](image.getFilename)
+* [`image:getHeight()`](image.getHeight)
+* [`image:getWidth()`](image.getWidth)
+* [`image:refresh()`](image.refresh)
+* [`image:setFilename()`](image.setFilename)
+* [`image:setFilter()`](image.setFilter)
+* [`image:setImageData()`](image.setImageData)
+* [`image:setWrap()`](image.setWrap)
+
+Callbacks
+---------
+
+* [`image:update()`](image.update)
