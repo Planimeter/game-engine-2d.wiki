@@ -1,4 +1,5 @@
 **Callbacks**
+
 * [onAddonMounted](onAddonMounted)
 * [onAddonUnmounted](onAddonUnmounted)
 * [onMainMenuActivate](onMainMenuActivate)
@@ -16,6 +17,7 @@
 * [onReloadSound](onReloadSound)
 
 **Classes**
+
 * [character](character)
 * [color](color)
 * [concommand](concommand)
@@ -42,6 +44,7 @@
 * [vector](vector)
 
 **Interfaces and Libraries**
+
 * [addon](addon)
 * [bind](bind)
 * [camera](camera)
@@ -50,7 +53,6 @@
 * [engine](engine)
 * [entities](entities)
 * [filesystem](filesystem)
-* [game](game)
 * [graphics](graphics)
 * [gui](gui)
 * [hook](hook)
@@ -68,13 +70,12 @@
 * [thread](thread)
 
 **Panels**
+
 * [button](button)
 * [checkbox](checkbox)
 * [closebutton](closebutton)
 * [commandbutton](commandbutton)
 * [commandbuttongroup](commandbuttongroup)
-* [console](console)
-* [debugoverlaypanel](debugoverlaypanel)
 * [dropdownlist](dropdownlist)
 * [dropdownlistitem](dropdownlistitem)
 * [dropdownlistitemgroup](dropdownlistitemgroup)
@@ -83,9 +84,8 @@
 * [frametabgroup](frametabgroup)
 * [frametabpanel](frametabpanel)
 * [frametabpanels](frametabpanels)
-* [image](image)
+* [imagepanel](imagepanel)
 * [label](label)
-* [optionsmenu](optionsmenu)
 * [panel](panel)
 * [passwordtextbox](passwordtextbox)
 * [progressbar](progressbar)
@@ -96,7 +96,6 @@
 * [scrollbar](scrollbar)
 * [slider](slider)
 * [tabbedframe](tabbedframe)
-* [testframe](testframe)
 * [textbox](textbox)
 * [textboxautocompleteitemgroup](textboxautocompleteitemgroup)
 * [throbber](throbber)
