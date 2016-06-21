@@ -11,5 +11,5 @@ Constructor
 Methods
 -------
 
-* [`heap.insert()`](heap.insert)
-* [`heap.remove()`](heap.remove)
+* [`heap:insert()`](heap.insert)
+* [`heap:remove()`](heap.remove)

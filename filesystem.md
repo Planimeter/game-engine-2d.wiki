@@ -21,4 +21,4 @@ Methods
 Callbacks
 ---------
 
-* [`filesystem:update()`](filesystem.update)
+* [`filesystem.update()`](filesystem.update)

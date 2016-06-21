@@ -1,7 +1,7 @@
 scheme
 ======
 
-A color scheme for Grid's GUI
+Scheme class
 
 Class Methods
 -------------

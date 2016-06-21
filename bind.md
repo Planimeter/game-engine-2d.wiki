@@ -17,7 +17,7 @@ Methods
 Callbacks
 ---------
 
-* [`bind:keypressed()`](bind.keypressed)
-* [`bind:keyreleased()`](bind.keyreleased)
-* [`bind:mousepressed()`](bind.mousepressed)
-* [`bind:mousereleased()`](bind.mousereleased)
+* [`bind.keypressed()`](bind.keypressed)
+* [`bind.keyreleased()`](bind.keyreleased)
+* [`bind.mousepressed()`](bind.mousepressed)
+* [`bind.mousereleased()`](bind.mousereleased)

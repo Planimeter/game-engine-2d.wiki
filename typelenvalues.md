@@ -1,16 +1,14 @@
 typelenvalues
 =============
 
-A serializable/deserializable
-[type-length-value](http://en.wikipedia.org/wiki/Type-length-value) class used
-for networking
+Type-length-values class
 
 Class Methods
 -------------
 
 * [`typelenvalues.bytesToNumber()`](typelenvalues.bytesToNumber)
-* [`typelenvalues.numberToBytes()`](typelenvalues.numberToBytes)
 * [`typelenvalues.generateIds()`](typelenvalues.generateIds)
+* [`typelenvalues.numberToBytes()`](typelenvalues.numberToBytes)
 
 Constructor
 -----------

@@ -27,4 +27,4 @@ Methods
 Callbacks
 ---------
 
-* [`camera:update()`](camera.update)
+* [`camera.update()`](camera.update)

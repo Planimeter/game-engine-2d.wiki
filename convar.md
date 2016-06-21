@@ -1,16 +1,16 @@
 convar
 ======
 
-A console variable
+Convar class
 
 Class Methods
 -------------
 
 * [`convar.getConfig()`](convar.getConfig)
 * [`convar.getConvar()`](convar.getConvar)
-* [`convar.setConvar()`](convar.setConvar)
 * [`convar.readConfig()`](convar.readConfig)
 * [`convar.saveConfig()`](convar.saveConfig)
+* [`convar.setConvar()`](convar.setConvar)
 
 Constructor
 -----------

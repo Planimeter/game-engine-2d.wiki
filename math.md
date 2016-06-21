@@ -1,19 +1,17 @@
 math
 ====
 
-Extended math library
+Extends the math library
 
 Methods
 -------
 
+* [`math.aabbsintersect()`](math.aabbsintersect)
 * [`math.clamp()`](math.clamp)
 * [`math.gcd()`](math.gcd)
+* [`math.lerp()`](math.lerp)
+* [`math.nearestpow2()`](math.nearestpow2)
+* [`math.noise()`](math.noise)
+* [`math.pointinrectangle()`](math.pointinrectangle)
 * [`math.remap()`](math.remap)
 * [`math.round()`](math.round)
-* [`math.nearestPow2()`](math.nearestPow2)
-* [`math.pointInRectangle()`](math.pointInRectangle)
-
-Members
--------
-
-* [`math.phi`](math.phi)

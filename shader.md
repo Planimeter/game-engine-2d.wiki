@@ -3,6 +3,12 @@ shader
 
 Shader class
 
+Class Methods
+-------------
+
+* [`shader.getShader()`](shader.getShader)
+* [`shader.register()`](shader.register)
+
 Constructor
 -----------
 
@@ -11,8 +17,10 @@ Constructor
 Methods
 -------
 
-* [`shader:draw()`](shader.draw)
-* [`shader:getShader()`](shader.getShader)
-* [`shader:register()`](shader.register)
 * [`shader:renderTo()`](shader.renderTo)
 * [`shader:set()`](shader.set)
+
+Callbacks
+---------
+
+* [`shader:draw()`](shader.draw)

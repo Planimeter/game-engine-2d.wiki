@@ -1,7 +1,7 @@
 concommand
 ==========
 
-A console command
+Concommand class
 
 Class Methods
 -------------

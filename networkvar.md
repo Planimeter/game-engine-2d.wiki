@@ -1,7 +1,7 @@
 networkvar
 ==========
 
-An [`entity`](entity) networked variable
+Network Variable class
 
 Constructor
 -----------

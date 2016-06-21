@@ -1,7 +1,7 @@
 regiontileset
 =============
 
-A tileset of a [`region`](region)
+Region Tileset class
 
 Constructor
 -----------
@@ -34,8 +34,3 @@ Methods
 * [`regiontileset:setTileHeight()`](regiontileset.setTileHeight)
 * [`regiontileset:setTileWidth()`](regiontileset.setTileWidth)
 * [`regiontileset:setTiles()`](regiontileset.setTiles)
-
-See Also
---------
-
-* [List of tile properties](List_of_tile_properties)

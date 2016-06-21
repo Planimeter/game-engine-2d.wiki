@@ -15,4 +15,4 @@ Methods
 Callbacks
 ---------
 
-* [`thread:update()`](thread.update)
+* [`thread.update()`](thread.update)

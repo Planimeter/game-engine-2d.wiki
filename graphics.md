@@ -3,28 +3,23 @@ graphics
 
 Graphics interface
 
-Members
--------
-
-* [`graphics.shim`](graphics.shim)
-* [`graphics.error`](graphics.error)
-
 Methods
 -------
 
-* [`graphics.initialize()`](graphics.initialize)
-* [`graphics.draw()`](graphics.draw)
 * [`graphics.drawGrid()`](graphics.drawGrid)
-* [`graphics.updateGrid()`](graphics.updateGrid)
 * [`graphics.getAspectRatios()`](graphics.getAspectRatios)
+* [`graphics.getBackgroundColor()`](graphics.getBackgroundColor)
 * [`graphics.getBlendMode()`](graphics.getBlendMode)
 * [`graphics.getColor()`](graphics.getColor)
 * [`graphics.getFullscreenModes()`](graphics.getFullscreenModes)
 * [`graphics.getOpacity()`](graphics.getOpacity)
-* [`graphics.getStencil()`](graphics.getStencil)
+* [`graphics.getPixelScale()`](graphics.getPixelScale)
+* [`graphics.getShader()`](graphics.getShader)
 * [`graphics.getViewportAspectRatio()`](graphics.getViewportAspectRatio)
 * [`graphics.getViewportHeight()`](graphics.getViewportHeight)
 * [`graphics.getViewportWidth()`](graphics.getViewportWidth)
+* [`graphics.initialize()`](graphics.initialize)
+* [`graphics.line()`](graphics.line)
 * [`graphics.newFont()`](graphics.newFont)
 * [`graphics.newFramebuffer()`](graphics.newFramebuffer)
 * [`graphics.newFullscreenFramebuffer()`](graphics.newFullscreenFramebuffer)
@@ -33,7 +28,6 @@ Methods
 * [`graphics.newQuad()`](graphics.newQuad)
 * [`graphics.newShader()`](graphics.newShader)
 * [`graphics.newSpriteBatch()`](graphics.newSpriteBatch)
-* [`graphics.line()`](graphics.line)
 * [`graphics.pop()`](graphics.pop)
 * [`graphics.print()`](graphics.print)
 * [`graphics.printf()`](graphics.printf)
@@ -44,8 +38,15 @@ Methods
 * [`graphics.setBlendMode()`](graphics.setBlendMode)
 * [`graphics.setColor()`](graphics.setColor)
 * [`graphics.setFont()`](graphics.setFont)
+* [`graphics.setLineWidth()`](graphics.setLineWidth)
 * [`graphics.setMode()`](graphics.setMode)
 * [`graphics.setOpacity()`](graphics.setOpacity)
 * [`graphics.setShader()`](graphics.setShader)
-* [`graphics.setStencil()`](graphics.setStencil)
+* [`graphics.setStencilTest()`](graphics.setStencilTest)
+* [`graphics.stencil()`](graphics.stencil)
 * [`graphics.translate()`](graphics.translate)
+
+Callbacks
+---------
+
+* [`graphics.draw()`](graphics.draw)
