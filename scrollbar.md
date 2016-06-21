@@ -11,6 +11,7 @@ Constructor
 Methods
 -------
 
+* [`scrollbar:draw()`](scrollbar.draw)
 * [`scrollbar:getMax()`](scrollbar.getMax)
 * [`scrollbar:getMin()`](scrollbar.getMin)
 * [`scrollbar:getRange()`](scrollbar.getRange)
@@ -36,7 +37,6 @@ Methods
 Callbacks
 ---------
 
-* [`scrollbar:draw()`](scrollbar.draw)
 * [`scrollbar:mousepressed()`](scrollbar.mousepressed)
 * [`scrollbar:mousereleased()`](scrollbar.mousereleased)
 * [`scrollbar:onValueChanged()`](scrollbar.onValueChanged)

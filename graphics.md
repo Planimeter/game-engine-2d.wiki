@@ -6,6 +6,7 @@ Graphics interface
 Methods
 -------
 
+* [`graphics.draw()`](graphics.draw)
 * [`graphics.drawGrid()`](graphics.drawGrid)
 * [`graphics.getAspectRatios()`](graphics.getAspectRatios)
 * [`graphics.getBackgroundColor()`](graphics.getBackgroundColor)
@@ -45,8 +46,3 @@ Methods
 * [`graphics.setStencilTest()`](graphics.setStencilTest)
 * [`graphics.stencil()`](graphics.stencil)
 * [`graphics.translate()`](graphics.translate)
-
-Callbacks
----------
-
-* [`graphics.draw()`](graphics.draw)

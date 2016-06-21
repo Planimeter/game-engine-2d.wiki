@@ -17,10 +17,6 @@ Constructor
 Methods
 -------
 
+* [`shader:draw()`](shader.draw)
 * [`shader:renderTo()`](shader.renderTo)
 * [`shader:set()`](shader.set)
-
-Callbacks
----------
-
-* [`shader:draw()`](shader.draw)

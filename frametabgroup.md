@@ -13,10 +13,10 @@ Methods
 
 * [`frametabgroup:addItem()`](frametabgroup.addItem)
 * [`frametabgroup:addTab()`](frametabgroup.addTab)
+* [`frametabgroup:draw()`](frametabgroup.draw)
 * [`frametabgroup:invalidateLayout()`](frametabgroup.invalidateLayout)
 
 Callbacks
 ---------
 
-* [`frametabgroup:draw()`](frametabgroup.draw)
 * [`frametabgroup:onValueChanged()`](frametabgroup.onValueChanged)

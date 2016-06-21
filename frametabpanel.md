@@ -11,10 +11,10 @@ Constructor
 Methods
 -------
 
+* [`frametabpanel:draw()`](frametabpanel.draw)
 * [`frametabpanel:invalidateLayout()`](frametabpanel.invalidateLayout)
 
 Callbacks
 ---------
 
-* [`frametabpanel:draw()`](frametabpanel.draw)
 * [`frametabpanel:keypressed()`](frametabpanel.keypressed)

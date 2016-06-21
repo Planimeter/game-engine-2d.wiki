@@ -11,6 +11,7 @@ Constructor
 Methods
 -------
 
+* [`slider:draw()`](slider.draw)
 * [`slider:drawLabels()`](slider.drawLabels)
 * [`slider:drawThumb()`](slider.drawThumb)
 * [`slider:drawTrough()`](slider.drawTrough)
@@ -25,6 +26,5 @@ Methods
 Callbacks
 ---------
 
-* [`slider:draw()`](slider.draw)
 * [`slider:mousepressed()`](slider.mousepressed)
 * [`slider:update()`](slider.update)

@@ -3,12 +3,6 @@ textbox <small>_Inherits from [`panel`](panel)_</small>
 
 Text Box class
 
-Class Members
--------------
-
-* [`textbox.maskedTextbox`](textbox.maskedTextbox)
-* [`textbox.canFocus`](textbox.canFocus)
-
 Class Methods
 -------------
 
@@ -22,40 +16,47 @@ Constructor
 Methods
 -------
 
+* [`textbox:doBackspace()`](textbox.doBackspace)
+* [`textbox:doCopy()`](textbox.doCopy)
+* [`textbox:doCut()`](textbox.doCut)
+* [`textbox:doDelete()`](textbox.doDelete)
 * [`textbox:draw()`](textbox.draw)
 * [`textbox:drawCursor()`](textbox.drawCursor)
 * [`textbox:drawForeground()`](textbox.drawForeground)
 * [`textbox:drawText()`](textbox.drawText)
-* [`textbox:doBackspace()`](textbox.doBackspace)
-* [`textbox:doDelete()`](textbox.doDelete)
-* [`textbox:doCut()`](textbox.doCut)
+* [`textbox:getAutocomplete()`](textbox.getAutocomplete)
 * [`textbox:getDefocusOnEnter()`](textbox.getDefocusOnEnter)
 * [`textbox:getPlaceholder()`](textbox.getPlaceholder)
 * [`textbox:getText()`](textbox.getText)
 * [`textbox:insertText()`](textbox.insertText)
 * [`textbox:invalidateLayout()`](textbox.invalidateLayout)
+* [`textbox:isChildMousedOver()`](textbox.isChildMousedOver)
 * [`textbox:isDisabled()`](textbox.isDisabled)
 * [`textbox:isEditable()`](textbox.isEditable)
 * [`textbox:isMultiline()`](textbox.isMultiline)
-* [`textbox:keypressed()`](textbox.keypressed)
-* [`textbox:mousepressed()`](textbox.mousepressed)
-* [`textbox:mousereleased()`](textbox.mousereleased)
 * [`textbox:setAutocomplete()`](textbox.setAutocomplete)
 * [`textbox:setDefocusOnEnter()`](textbox.setDefocusOnEnter)
 * [`textbox:setDisabled()`](textbox.setDisabled)
 * [`textbox:setEditable()`](textbox.setEditable)
+* [`textbox:setHeight()`](textbox.setHeight)
 * [`textbox:setMultiline()`](textbox.setMultiline)
 * [`textbox:setPlaceholder()`](textbox.setPlaceholder)
 * [`textbox:setText()`](textbox.setText)
 * [`textbox:setWidth()`](textbox.setWidth)
-* [`textbox:setHeight()`](textbox.setHeight)
-* [`textbox:textinput()`](textbox.textinput)
-* [`textbox:update()`](textbox.update)
 
 Callbacks
 ---------
 
+* [`textbox:keypressed()`](textbox.keypressed)
+* [`textbox:keyreleased()`](textbox.keyreleased)
+* [`textbox:mousepressed()`](textbox.mousepressed)
+* [`textbox:mousereleased()`](textbox.mousereleased)
 * [`textbox:onChange()`](textbox.onChange)
+* [`textbox:onClick()`](textbox.onClick)
 * [`textbox:onEnter()`](textbox.onEnter)
+* [`textbox:onFocus()`](textbox.onFocus)
 * [`textbox:onLostFocus()`](textbox.onLostFocus)
 * [`textbox:onMouseLeave()`](textbox.onMouseLeave)
+* [`textbox:textinput()`](textbox.textinput)
+* [`textbox:update()`](textbox.update)
+* [`textbox:wheelmoved()`](textbox.wheelmoved)

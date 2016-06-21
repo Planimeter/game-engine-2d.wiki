@@ -11,9 +11,5 @@ Constructor
 Methods
 -------
 
-* [`commandbuttongroup:invalidateLayout()`](commandbuttongroup.invalidateLayout)
-
-Callbacks
----------
-
 * [`commandbuttongroup:draw()`](commandbuttongroup.draw)
+* [`commandbuttongroup:invalidateLayout()`](commandbuttongroup.invalidateLayout)

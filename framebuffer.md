@@ -18,6 +18,7 @@ Methods
 
 * [`framebuffer:clear()`](framebuffer.clear)
 * [`framebuffer:createFramebuffer()`](framebuffer.createFramebuffer)
+* [`framebuffer:draw()`](framebuffer.draw)
 * [`framebuffer:getDesiredHeight()`](framebuffer.getDesiredHeight)
 * [`framebuffer:getDesiredWidth()`](framebuffer.getDesiredWidth)
 * [`framebuffer:getDrawable()`](framebuffer.getDrawable)
@@ -28,8 +29,3 @@ Methods
 * [`framebuffer:renderTo()`](framebuffer.renderTo)
 * [`framebuffer:setAutoRedraw()`](framebuffer.setAutoRedraw)
 * [`framebuffer:shouldAutoRedraw()`](framebuffer.shouldAutoRedraw)
-
-Callbacks
----------
-
-* [`framebuffer:draw()`](framebuffer.draw)

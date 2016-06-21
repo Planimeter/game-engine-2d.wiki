@@ -6,6 +6,7 @@ GUI interface
 Methods
 -------
 
+* [`gui.draw()`](gui.draw)
 * [`gui.initialize()`](gui.initialize)
 * [`gui.invalidateTree()`](gui.invalidateTree)
 * [`gui.preDrawWorld()`](gui.preDrawWorld)
@@ -17,7 +18,6 @@ Methods
 Callbacks
 ---------
 
-* [`gui.draw()`](gui.draw)
 * [`gui.filedropped()`](gui.filedropped)
 * [`gui.joystickpressed()`](gui.joystickpressed)
 * [`gui.joystickreleased()`](gui.joystickreleased)

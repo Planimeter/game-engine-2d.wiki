@@ -8,8 +8,12 @@ Constructor
 
 * [`gui.closebutton()`](gui.closebutton)
 
+Methods
+-------
+
+* [`closebutton:draw()`](closebutton.draw)
+
 Callbacks
 ---------
 
-* [`closebutton:draw()`](closebutton.draw)
 * [`closebutton:onClick()`](closebutton.onClick)

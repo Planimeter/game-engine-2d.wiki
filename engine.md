@@ -1,42 +1,39 @@
 engine
 ======
 
-Members
--------
-
-| Universe  | Member                               |
-| --------- | ------------------------------------ |
-| *Client*  | [`engine.client`](engine.client) |
-| *Server*  | [`engine.server`](engine.server) |
+Unified engine interface
 
 Methods
 -------
 
-| Universe  | Methods                                                              |
-| --------- | -------------------------------------------------------------------- |
-| *Client*  | [`engine.draw()`](engine.draw)                                   |
-| *Server*  | [`engine.errhand()`](engine.errhand)                             |
-| *Client*  | [`engine.focus()`](engine.focus)                                 |
-|           | [`engine.getArguments()`](engine.getArguments)                   |
-|           | [`engine.getRealTime()`](engine.getRealTime)                     |
-| *Client*  | [`engine.joystickpressed()`](engine.joystickpressed)             |
-| *Client*  | [`engine.joystickreleased()`](engine.joystickreleased)           |
-| *Client*  | [`engine.textinput()`](engine.textinput)                         |
-| *Client*  | [`engine.keypressed()`](engine.keypressed)                       |
-| *Client*  | [`engine.keyreleased()`](engine.keyreleased)                     |
-|           | [`engine.load()`](engine.load)                                   |
-|           | [`engine.load()`](engine.load)                                   |
-| *Client*  | [`engine.mousepressed()`](engine.mousepressed)                   |
-| *Client*  | [`engine.mousereleased()`](engine.mousereleased)                 |
-|           | [`engine.processChannels()`](engine.processChannels)             |
-|           | [`engine.isRequestingShutdown()`](engine.isRequestingShutdown)   |
-|           | [`engine.setRequestingShutdown()`](engine.setRequestingShutdown) |
-|           | [`engine.quit()`](engine.quit)                                   |
-|           | [`engine.threaderror()`](engine.threaderror)                     |
-|           | [`engine.update()`](engine.update)                               |
+* [`engine.draw()`](engine.draw)
+* [`engine.getArguments()`](engine.getArguments)
+* [`engine.getRealTime()`](engine.getRealTime)
+* [`engine.isRequestingShutdown()`](engine.isRequestingShutdown)
+* [`engine.load()`](engine.load)
+* [`engine.processChannels()`](engine.processChannels)
+* [`engine.setRequestingShutdown()`](engine.setRequestingShutdown)
 
-Related Globals
----------------
+Callbacks
+---------
 
-* [`_G.clientengine`](_G.clientengine)
-* [`_G.serverengine`](_G.serverengine)
+* [`engine.directorydropped()`](engine.directorydropped)
+* [`engine.filedropped()`](engine.filedropped)
+* [`engine.focus()`](engine.focus)
+* [`engine.joystickpressed()`](engine.joystickpressed)
+* [`engine.joystickreleased()`](engine.joystickreleased)
+* [`engine.keypressed()`](engine.keypressed)
+* [`engine.keyreleased()`](engine.keyreleased)
+* [`engine.lowmemory()`](engine.lowmemory)
+* [`engine.mousepressed()`](engine.mousepressed)
+* [`engine.mousereleased()`](engine.mousereleased)
+* [`engine.quit()`](engine.quit)
+* [`engine.resize()`](engine.resize)
+* [`engine.textedited()`](engine.textedited)
+* [`engine.textinput()`](engine.textinput)
+* [`engine.threaderror()`](engine.threaderror)
+* [`engine.touchmoved()`](engine.touchmoved)
+* [`engine.touchpressed()`](engine.touchpressed)
+* [`engine.touchreleased()`](engine.touchreleased)
+* [`engine.update()`](engine.update)
+* [`engine.wheelmoved()`](engine.wheelmoved)

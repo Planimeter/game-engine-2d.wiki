@@ -12,6 +12,7 @@ Methods
 -------
 
 * [`dropdownlist:addItem()`](dropdownlist.addItem)
+* [`dropdownlist:draw()`](dropdownlist.draw)
 * [`dropdownlist:drawBackground()`](dropdownlist.drawBackground)
 * [`dropdownlist:drawForeground()`](dropdownlist.drawForeground)
 * [`dropdownlist:drawIcon()`](dropdownlist.drawIcon)
@@ -26,7 +27,6 @@ Methods
 Callbacks
 ---------
 
-* [`dropdownlist:draw()`](dropdownlist.draw)
 * [`dropdownlist:keypressed()`](dropdownlist.keypressed)
 * [`dropdownlist:mousepressed()`](dropdownlist.mousepressed)
 * [`dropdownlist:mousereleased()`](dropdownlist.mousereleased)

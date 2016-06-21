@@ -11,6 +11,7 @@ Constructor
 Methods
 -------
 
+* [`radiobutton:draw()`](radiobutton.draw)
 * [`radiobutton:drawForeground()`](radiobutton.drawForeground)
 * [`radiobutton:drawLabel()`](radiobutton.drawLabel)
 * [`radiobutton:drawSelectionDot()`](radiobutton.drawSelectionDot)
@@ -26,5 +27,4 @@ Methods
 Callbacks
 ---------
 
-* [`radiobutton:draw()`](radiobutton.draw)
 * [`radiobutton:mousereleased()`](radiobutton.mousereleased)

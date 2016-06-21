@@ -11,6 +11,7 @@ Constructor
 Methods
 -------
 
+* [`button:draw()`](button.draw)
 * [`button:drawBackground()`](button.drawBackground)
 * [`button:drawForeground()`](button.drawForeground)
 * [`button:drawText()`](button.drawText)
@@ -22,7 +23,6 @@ Methods
 Callbacks
 ---------
 
-* [`button:draw()`](button.draw)
 * [`button:keypressed()`](button.keypressed)
 * [`button:mousepressed()`](button.mousepressed)
 * [`button:mousereleased()`](button.mousereleased)

@@ -12,11 +12,11 @@ Methods
 -------
 
 * [`throbber:disable()`](throbber.disable)
+* [`throbber:draw()`](throbber.draw)
 * [`throbber:enable()`](throbber.enable)
 * [`throbber:isEnabled()`](throbber.isEnabled)
 
 Callbacks
 ---------
 
-* [`throbber:draw()`](throbber.draw)
 * [`throbber:update()`](throbber.update)

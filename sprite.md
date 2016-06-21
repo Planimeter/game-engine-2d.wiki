@@ -11,6 +11,7 @@ Constructor
 Methods
 -------
 
+* [`sprite:draw()`](sprite.draw)
 * [`sprite:getAnimation()`](sprite.getAnimation)
 * [`sprite:getAnimationName()`](sprite.getAnimationName)
 * [`sprite:getAnimations()`](sprite.getAnimations)
@@ -28,7 +29,6 @@ Methods
 Callbacks
 ---------
 
-* [`sprite:draw()`](sprite.draw)
 * [`sprite:onAnimationEnd()`](sprite.onAnimationEnd)
 * [`sprite:onAnimationEvent()`](sprite.onAnimationEvent)
 * [`sprite:update()`](sprite.update)
