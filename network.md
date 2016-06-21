@@ -1,8 +1,7 @@
 network
 =======
 
-Network server interface
-
+Network interface
 Methods
 -------
 
