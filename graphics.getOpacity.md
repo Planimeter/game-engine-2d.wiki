@@ -1,0 +1,6 @@
+graphics.getOpacity()
+=====================
+
+Parameters
+----------
+

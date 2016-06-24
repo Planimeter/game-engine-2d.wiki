@@ -1,0 +1,13 @@
+image:setFilter()
+=================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `min` | ??? | ??? |
+| `mag` | ??? | ??? |
+| `anisotropy` | ??? | ??? |
+

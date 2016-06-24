@@ -1,0 +1,6 @@
+bind.getBinds()
+===============
+
+Parameters
+----------
+

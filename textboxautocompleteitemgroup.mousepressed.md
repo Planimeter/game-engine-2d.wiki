@@ -1,0 +1,14 @@
+textboxautocompleteitemgroup:mousepressed()
+===========================================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `x` | ??? | ??? |
+| `y` | ??? | ??? |
+| `button` | ??? | ??? |
+| `istouch` | ??? | ??? |
+

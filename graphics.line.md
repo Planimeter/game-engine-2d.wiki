@@ -1,0 +1,6 @@
+graphics.line()
+===============
+
+Parameters
+----------
+

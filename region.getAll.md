@@ -1,0 +1,6 @@
+region.getAll()
+===============
+
+Parameters
+----------
+

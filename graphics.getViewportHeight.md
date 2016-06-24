@@ -1,0 +1,6 @@
+graphics.getViewportHeight()
+============================
+
+Parameters
+----------
+

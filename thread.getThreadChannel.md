@@ -1,0 +1,6 @@
+thread.getThreadChannel()
+=========================
+
+Parameters
+----------
+

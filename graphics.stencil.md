@@ -1,0 +1,13 @@
+graphics.stencil()
+==================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `stencilfunction` | ??? | ??? |
+| `action` | ??? | ??? |
+| `value` | ??? | ??? |
+| `keepvalues` | ??? | ??? |
+

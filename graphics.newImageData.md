@@ -1,0 +1,6 @@
+graphics.newImageData()
+=======================
+
+Parameters
+----------
+

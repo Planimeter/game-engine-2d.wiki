@@ -1,0 +1,6 @@
+path.getDirections()
+====================
+
+Parameters
+----------
+

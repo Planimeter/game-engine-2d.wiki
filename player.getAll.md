@@ -1,0 +1,6 @@
+player.getAll()
+===============
+
+Parameters
+----------
+

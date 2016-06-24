@@ -1,0 +1,6 @@
+camera.getMinZoom()
+===================
+
+Parameters
+----------
+

@@ -1,0 +1,13 @@
+math.aabbsintersect()
+=====================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `minA` | ??? | ??? |
+| `maxA` | ??? | ??? |
+| `minB` | ??? | ??? |
+| `maxB` | ??? | ??? |
+

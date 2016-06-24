@@ -1,0 +1,6 @@
+camera.getPosition()
+====================
+
+Parameters
+----------
+

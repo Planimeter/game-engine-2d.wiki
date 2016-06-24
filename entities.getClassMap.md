@@ -1,0 +1,6 @@
+entities.getClassMap()
+======================
+
+Parameters
+----------
+

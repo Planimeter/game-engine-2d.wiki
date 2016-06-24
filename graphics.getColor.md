@@ -1,0 +1,6 @@
+graphics.getColor()
+===================
+
+Parameters
+----------
+

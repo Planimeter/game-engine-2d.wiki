@@ -1,0 +1,13 @@
+panel:textedited()
+==================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `text` | ??? | ??? |
+| `start` | ??? | ??? |
+| `length` | ??? | ??? |
+

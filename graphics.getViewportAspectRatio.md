@@ -1,0 +1,6 @@
+graphics.getViewportAspectRatio()
+=================================
+
+Parameters
+----------
+

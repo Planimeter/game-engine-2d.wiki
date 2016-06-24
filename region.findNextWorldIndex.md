@@ -1,0 +1,6 @@
+region.findNextWorldIndex()
+===========================
+
+Parameters
+----------
+

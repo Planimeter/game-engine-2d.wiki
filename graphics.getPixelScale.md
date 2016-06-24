@@ -1,0 +1,6 @@
+graphics.getPixelScale()
+========================
+
+Parameters
+----------
+

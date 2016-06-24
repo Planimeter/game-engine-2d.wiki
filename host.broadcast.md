@@ -1,0 +1,13 @@
+host:broadcast()
+================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `data` | ??? | ??? |
+| `channel` | ??? | ??? |
+| `flag` | ??? | ??? |
+

@@ -1,0 +1,6 @@
+camera.getZoom()
+================
+
+Parameters
+----------
+

@@ -1,0 +1,10 @@
+textbox:isDisabled()
+====================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+

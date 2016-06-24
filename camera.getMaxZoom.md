@@ -1,0 +1,6 @@
+camera.getMaxZoom()
+===================
+
+Parameters
+----------
+

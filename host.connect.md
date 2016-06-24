@@ -1,0 +1,13 @@
+host:connect()
+==============
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `address` | ??? | ??? |
+| `channel_count` | ??? | ??? |
+| `data` | ??? | ??? |
+

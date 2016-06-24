@@ -1,0 +1,13 @@
+gui.mousereleased()
+===================
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `x` | ??? | ??? |
+| `y` | ??? | ??? |
+| `button` | ??? | ??? |
+| `istouch` | ??? | ??? |
+
