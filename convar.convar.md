@@ -1,28 +1,23 @@
 convar()
-=====================
+========
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `convar( name, default, min, max, helpString, onValueChange )`
-  </div>
-
-  | Name            | Type     | Description                                             |
-  | --------------- | -------- | ------------------------------------------------------- |
-  | `name`          | string   | Name of the console variable                            |
-  | `default`       | *        | Default value                                           |
-  | `min`           | number   | Minimum value                                           |
-  | `max`           | number   | Maximum value                                           |
-  | `helpString`    | string   | Help text displayed when using the help console command |
-  | `onValueChange` | function | Callback to run when the console variable has changed   |
-</div>
-
-Example
--------
+Usage
+-----
 
 ```lua
-local perf_draw_frame_rate = convar( "perf_draw_frame_rate", "0", nil, nil,
-                                     "Draws the frame rate" )
+convar( name, default, min, max, helpString, onValueChange, flags )
 ```
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `name` | ??? | ??? |
+| `default` | ??? | ??? |
+| `min` | ??? | ??? |
+| `max` | ??? | ??? |
+| `helpString` | ??? | ??? |
+| `onValueChange` | ??? | ??? |
+| `flags` | ??? | ??? |
+

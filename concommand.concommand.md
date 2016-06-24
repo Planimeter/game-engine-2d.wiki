@@ -1,38 +1,21 @@
 concommand()
 ============
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `concommand( name, helpString, callback )`
-  </div>
-
-  | Name         | Type     | Description                                                        |
-  | ------------ | -------- | ------------------------------------------------------------------ |
-  | `name`       | string   | Name of the console command                                        |
-  | `helpString` | string   | Help text displayed when using the <kbd>help</kbd> console command |
-  | `callback`   | function | Callback to run when the console command is dispatched             |
-</div>
-
-Example
--------
+Usage
+-----
 
 ```lua
-concommand( "connect", "Connects to a server",
-	function( _, _, _, argS, argT )
-		if ( argT[ 1 ] == nil ) then
-			_G.print( "connect <address>" )
-			return
-		end
-
-		connect( argS )
-	end
-)
+concommand( name, helpString, callback, flags, autocomplete )
 ```
 
-See Also
---------
+Parameters
+----------
 
-* [`concommand:callback()`](concommand.callback)
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `name` | ??? | ??? |
+| `helpString` | ??? | ??? |
+| `callback` | ??? | ??? |
+| `flags` | ??? | ??? |
+| `autocomplete` | ??? | ??? |
+

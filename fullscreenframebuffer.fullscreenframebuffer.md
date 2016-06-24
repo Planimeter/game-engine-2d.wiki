@@ -1,0 +1,10 @@
+fullscreenframebuffer()
+=======================
+
+Usage
+-----
+
+```lua
+fullscreenframebuffer()
+```
+

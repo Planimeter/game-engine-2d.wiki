@@ -1,27 +1,20 @@
 color()
 =======
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `color( r, g, b, a )`
-  </div>
-
-  | Name      | Type   | Description           |
-  | --------- | ------ | --------------------- |
-  | `r`       | number | Red channel (0-255)   |
-  | `g`       | number | Green channel (0-255) |
-  | `b`       | number | Blue channel (0-255)  |
-  | `a`       | number | Alpha channel (0-255) |
-</div>
-
-Example
--------
+Usage
+-----
 
 ```lua
-local blue = color( 0, 0, 255, 255 )
-graphics.setColor( blue )
-graphics.print( "I'm blue da ba dee da ba di..." )
+color( r, g, b, a )
 ```
+
+Parameters
+----------
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `r` | ??? | ??? |
+| `g` | ??? | ??? |
+| `b` | ??? | ??? |
+| `a` | ??? | ??? |
+

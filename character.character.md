@@ -1,0 +1,10 @@
+character()
+===========
+
+Usage
+-----
+
+```lua
+character()
+```
+
