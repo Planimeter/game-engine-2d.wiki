@@ -4,8 +4,6 @@ convar:setMax()
 Parameters
 ----------
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `self` | ??? | ??? |
-| `max` | ??? | ??? |
+| 
+| 
 

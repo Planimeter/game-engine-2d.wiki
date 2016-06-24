@@ -1,6 +1,3 @@
 addon.initialize()
 ==================
 
-Parameters
-----------
-

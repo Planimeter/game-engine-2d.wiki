@@ -1,6 +1,3 @@
 player.removeAll()
 ==================
 
-Parameters
-----------
-

@@ -1,6 +1,3 @@
 bind.readBinds()
 ================
 
-Parameters
-----------
-

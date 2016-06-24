@@ -1,6 +1,3 @@
 graphics.getAspectRatios()
 ==========================
 
-Parameters
-----------
-

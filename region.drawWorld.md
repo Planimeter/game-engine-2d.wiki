@@ -1,6 +1,3 @@
 region.drawWorld()
 ==================
 
-Parameters
-----------
-

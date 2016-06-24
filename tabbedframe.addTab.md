@@ -4,10 +4,6 @@ tabbedframe:addTab()
 Parameters
 ----------
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `self` | ??? | ??? |
-| `tabName` | ??? | ??? |
-| `tabPanel` | ??? | ??? |
-| `default` | ??? | ??? |
+| 
+| 
 

@@ -1,6 +1,3 @@
 entity.getAll()
 ===============
 
-Parameters
-----------
-

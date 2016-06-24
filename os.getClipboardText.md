@@ -1,6 +1,3 @@
 os.getClipboardText()
 =====================
 
-Parameters
-----------
-

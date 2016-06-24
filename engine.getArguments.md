@@ -1,6 +1,3 @@
 engine.getArguments()
 =====================
 
-Parameters
-----------
-

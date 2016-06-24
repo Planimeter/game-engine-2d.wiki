@@ -1,6 +1,3 @@
 physics.newRectangleShape()
 ===========================
 
-Parameters
-----------
-

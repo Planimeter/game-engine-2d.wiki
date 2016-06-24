@@ -1,6 +1,3 @@
 engine.isRequestingShutdown()
 =============================
 
-Parameters
-----------
-

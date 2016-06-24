@@ -1,6 +1,3 @@
 imagepanel.drawMask()
 =====================
 
-Parameters
-----------
-

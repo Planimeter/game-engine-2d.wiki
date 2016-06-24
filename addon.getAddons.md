@@ -1,6 +1,3 @@
 addon.getAddons()
 =================
 
-Parameters
-----------
-

@@ -1,6 +1,3 @@
 entity.drawAll()
 ================
 
-Parameters
-----------
-

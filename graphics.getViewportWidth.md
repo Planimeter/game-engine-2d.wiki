@@ -1,6 +1,3 @@
 graphics.getViewportWidth()
 ===========================
 
-Parameters
-----------
-

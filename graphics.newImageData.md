@@ -1,6 +1,3 @@
 graphics.newImageData()
 =======================
 
-Parameters
-----------
-

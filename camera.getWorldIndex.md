@@ -1,6 +1,3 @@
 camera.getWorldIndex()
 ======================
 
-Parameters
-----------
-

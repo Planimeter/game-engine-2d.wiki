@@ -1,6 +1,3 @@
 region.unloadAll()
 ==================
 
-Parameters
-----------
-

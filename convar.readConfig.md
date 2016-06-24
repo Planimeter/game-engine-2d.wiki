@@ -1,6 +1,3 @@
 convar.readConfig()
 ===================
 
-Parameters
-----------
-

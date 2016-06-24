@@ -1,6 +1,3 @@
 bind.readDefaultBinds()
 =======================
 
-Parameters
-----------
-

@@ -1,6 +1,3 @@
 input.getMousePosition()
 ========================
 
-Parameters
-----------
-

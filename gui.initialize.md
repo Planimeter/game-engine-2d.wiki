@@ -1,6 +1,3 @@
 gui.initialize()
 ================
 
-Parameters
-----------
-

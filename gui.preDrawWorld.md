@@ -1,6 +1,3 @@
 gui.preDrawWorld()
 ==================
 
-Parameters
-----------
-

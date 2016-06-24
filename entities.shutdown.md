@@ -1,6 +1,3 @@
 entities.shutdown()
 ===================
 
-Parameters
-----------
-

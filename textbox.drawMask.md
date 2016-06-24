@@ -1,6 +1,3 @@
 textbox.drawMask()
 ==================
 
-Parameters
-----------
-

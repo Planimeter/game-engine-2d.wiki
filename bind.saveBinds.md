@@ -1,6 +1,3 @@
 bind.saveBinds()
 ================
 
-Parameters
-----------
-

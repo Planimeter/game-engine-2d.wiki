@@ -1,6 +1,3 @@
 path.getHeuristic()
 ===================
 
-Parameters
-----------
-

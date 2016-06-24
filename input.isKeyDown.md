@@ -1,6 +1,3 @@
 input.isKeyDown()
 =================
 
-Parameters
-----------
-

@@ -1,6 +1,3 @@
 network.connectToListenServer()
 ===============================
 
-Parameters
-----------
-

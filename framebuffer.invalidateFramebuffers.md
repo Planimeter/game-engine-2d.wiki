@@ -1,6 +1,3 @@
 framebuffer.invalidateFramebuffers()
 ====================================
 
-Parameters
-----------
-

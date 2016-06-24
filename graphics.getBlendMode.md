@@ -1,6 +1,3 @@
 graphics.getBlendMode()
 =======================
 
-Parameters
-----------
-

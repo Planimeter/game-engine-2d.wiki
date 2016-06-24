@@ -4,9 +4,6 @@ panel:setPos()
 Parameters
 ----------
 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
-| `self` | ??? | ??? |
-| `x` | ??? | ??? |
-| `y` | ??? | ??? |
+| 
+| 
 

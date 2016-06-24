@@ -1,6 +1,3 @@
 chat.addText()
 ==============
 
-Parameters
-----------
-
