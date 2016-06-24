@@ -1,6 +1,13 @@
 table.shallowcopy()
 ===================
 
+Usage
+-----
+
+```lua
+table.shallowcopy( t )
+```
+
 Parameters
 ----------
 

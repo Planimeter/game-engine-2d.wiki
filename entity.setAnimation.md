@@ -1,6 +1,13 @@
 entity:setAnimation()
 =====================
 
+Usage
+-----
+
+```lua
+entity:setAnimation( animation )
+```
+
 Parameters
 ----------
 

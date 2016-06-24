@@ -1,6 +1,13 @@
 filesystem.lines()
 ==================
 
+Usage
+-----
+
+```lua
+filesystem.lines( filename )
+```
+
 Parameters
 ----------
 

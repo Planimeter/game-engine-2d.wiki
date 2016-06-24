@@ -1,6 +1,13 @@
 entity:setCollisionBounds()
 ===========================
 
+Usage
+-----
+
+```lua
+entity:setCollisionBounds( min, max )
+```
+
 Parameters
 ----------
 

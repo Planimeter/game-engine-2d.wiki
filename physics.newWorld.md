@@ -1,6 +1,13 @@
 physics.newWorld()
 ==================
 
+Usage
+-----
+
+```lua
+physics.newWorld( xg, yg, sleep )
+```
+
 Parameters
 ----------
 

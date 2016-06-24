@@ -1,6 +1,13 @@
 player.initialize()
 ===================
 
+Usage
+-----
+
+```lua
+player.initialize( peer )
+```
+
 Parameters
 ----------
 

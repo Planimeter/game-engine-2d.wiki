@@ -1,6 +1,13 @@
 entities.linkToClassname()
 ==========================
 
+Usage
+-----
+
+```lua
+entities.linkToClassname( class, classname )
+```
+
 Parameters
 ----------
 

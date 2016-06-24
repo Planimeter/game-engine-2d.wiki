@@ -1,6 +1,13 @@
 path.setHeuristic()
 ===================
 
+Usage
+-----
+
+```lua
+path.setHeuristic( heuristic )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 table.raise()
 =============
 
+Usage
+-----
+
+```lua
+table.raise( t )
+```
+
 Parameters
 ----------
 

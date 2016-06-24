@@ -1,6 +1,13 @@
 convar:setFlags()
 =================
 
+Usage
+-----
+
+```lua
+convar:setFlags( flags )
+```
+
 Parameters
 ----------
 

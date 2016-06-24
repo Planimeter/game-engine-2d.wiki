@@ -1,6 +1,13 @@
 filesystem.load()
 =================
 
+Usage
+-----
+
+```lua
+filesystem.load( name )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 table.len()
 ===========
 
+Usage
+-----
+
+```lua
+table.len( t )
+```
+
 Parameters
 ----------
 

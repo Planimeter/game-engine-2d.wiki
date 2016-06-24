@@ -1,6 +1,13 @@
 scheme.load()
 =============
 
+Usage
+-----
+
+```lua
+scheme.load( name )
+```
+
 Parameters
 ----------
 

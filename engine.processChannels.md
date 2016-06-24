@@ -1,6 +1,13 @@
 engine.processChannels()
 ========================
 
+Usage
+-----
+
+```lua
+engine.processChannels( demand )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 entity:setSprite()
 ==================
 
+Usage
+-----
+
+```lua
+entity:setSprite( sprite )
+```
+
 Parameters
 ----------
 

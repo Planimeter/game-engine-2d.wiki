@@ -1,6 +1,13 @@
 bind.getBind()
 ==============
 
+Usage
+-----
+
+```lua
+bind.getBind( key )
+```
+
 Parameters
 ----------
 

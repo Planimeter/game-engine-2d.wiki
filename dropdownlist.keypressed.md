@@ -1,6 +1,13 @@
 dropdownlist:keypressed()
 =========================
 
+Usage
+-----
+
+```lua
+dropdownlist:keypressed( key, scancode, isrepeat )
+```
+
 Parameters
 ----------
 

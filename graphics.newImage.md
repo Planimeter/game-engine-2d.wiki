@@ -1,6 +1,13 @@
 graphics.newImage()
 ===================
 
+Usage
+-----
+
+```lua
+graphics.newImage( filename )
+```
+
 Parameters
 ----------
 

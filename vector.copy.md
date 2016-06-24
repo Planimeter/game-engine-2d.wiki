@@ -1,6 +1,13 @@
 vector.copy()
 =============
 
+Usage
+-----
+
+```lua
+vector.copy( v )
+```
+
 Parameters
 ----------
 

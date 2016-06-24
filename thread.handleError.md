@@ -1,6 +1,13 @@
 thread.handleError()
 ====================
 
+Usage
+-----
+
+```lua
+thread.handleError( thread, errorstr )
+```
+
 Parameters
 ----------
 

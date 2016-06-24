@@ -1,6 +1,13 @@
 gui.keyreleased()
 =================
 
+Usage
+-----
+
+```lua
+gui.keyreleased( key, scancode )
+```
+
 Parameters
 ----------
 

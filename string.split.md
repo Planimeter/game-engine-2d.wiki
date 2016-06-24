@@ -1,6 +1,13 @@
 string.split()
 ==============
 
+Usage
+-----
+
+```lua
+string.split( s, separator )
+```
+
 Parameters
 ----------
 

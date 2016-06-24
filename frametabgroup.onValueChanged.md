@@ -1,6 +1,13 @@
 frametabgroup:onValueChanged()
 ==============================
 
+Usage
+-----
+
+```lua
+frametabgroup:onValueChanged( oldValue, newValue )
+```
+
 Parameters
 ----------
 

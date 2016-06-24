@@ -1,6 +1,13 @@
 filesystem.createDirectory()
 ============================
 
+Usage
+-----
+
+```lua
+filesystem.createDirectory( name )
+```
+
 Parameters
 ----------
 

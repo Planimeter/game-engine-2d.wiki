@@ -1,6 +1,13 @@
 typelenvalues.numberToBytes()
 =============================
 
+Usage
+-----
+
+```lua
+typelenvalues.numberToBytes( number )
+```
+
 Parameters
 ----------
 

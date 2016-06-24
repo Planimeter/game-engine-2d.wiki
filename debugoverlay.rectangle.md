@@ -1,6 +1,13 @@
 debugoverlay.rectangle()
 ========================
 
+Usage
+-----
+
+```lua
+debugoverlay.rectangle( x, y, width, height, color, duration )
+```
+
 Parameters
 ----------
 

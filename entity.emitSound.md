@@ -1,6 +1,13 @@
 entity:emitSound()
 ==================
 
+Usage
+-----
+
+```lua
+entity:emitSound( filename )
+```
+
 Parameters
 ----------
 

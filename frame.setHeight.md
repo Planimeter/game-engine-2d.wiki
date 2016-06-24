@@ -1,6 +1,13 @@
 frame:setHeight()
 =================
 
+Usage
+-----
+
+```lua
+frame:setHeight( height )
+```
+
 Parameters
 ----------
 

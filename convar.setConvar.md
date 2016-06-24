@@ -1,6 +1,13 @@
 convar.setConvar()
 ==================
 
+Usage
+-----
+
+```lua
+convar.setConvar( name, value )
+```
+
 Parameters
 ----------
 

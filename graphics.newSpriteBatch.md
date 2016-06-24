@@ -1,6 +1,13 @@
 graphics.newSpriteBatch()
 =========================
 
+Usage
+-----
+
+```lua
+graphics.newSpriteBatch( image, size, usagehint )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 camera.update()
 ===============
 
+Usage
+-----
+
+```lua
+camera.update( dt )
+```
+
 Parameters
 ----------
 

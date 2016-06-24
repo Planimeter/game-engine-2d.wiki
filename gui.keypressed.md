@@ -1,6 +1,13 @@
 gui.keypressed()
 ================
 
+Usage
+-----
+
+```lua
+gui.keypressed( key, scancode, isrepeat )
+```
+
 Parameters
 ----------
 

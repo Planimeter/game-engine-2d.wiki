@@ -1,6 +1,13 @@
 graphics.printf()
 =================
 
+Usage
+-----
+
+```lua
+graphics.printf( text, x, y, limit, align, r, sx, sy, ox, oy, kx, ky )
+```
+
 Parameters
 ----------
 

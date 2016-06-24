@@ -1,6 +1,13 @@
 framebuffer:createFramebuffer()
 ===============================
 
+Usage
+-----
+
+```lua
+framebuffer:createFramebuffer( width, height )
+```
+
 Parameters
 ----------
 

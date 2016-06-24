@@ -1,6 +1,13 @@
 gui.register()
 ==============
 
+Usage
+-----
+
+```lua
+gui.register( class, name )
+```
+
 Parameters
 ----------
 

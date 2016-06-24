@@ -1,6 +1,13 @@
 entity:setLocalPosition()
 =========================
 
+Usage
+-----
+
+```lua
+entity:setLocalPosition( position )
+```
+
 Parameters
 ----------
 

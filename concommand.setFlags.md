@@ -1,6 +1,13 @@
 concommand:setFlags()
 =====================
 
+Usage
+-----
+
+```lua
+concommand:setFlags( flags )
+```
+
 Parameters
 ----------
 

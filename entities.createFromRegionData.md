@@ -1,6 +1,13 @@
 entities.createFromRegionData()
 ===============================
 
+Usage
+-----
+
+```lua
+entities.createFromRegionData( region, entityData )
+```
+
 Parameters
 ----------
 

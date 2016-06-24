@@ -1,6 +1,13 @@
 concommand.getConcommand()
 ==========================
 
+Usage
+-----
+
+```lua
+concommand.getConcommand( name )
+```
+
 Parameters
 ----------
 

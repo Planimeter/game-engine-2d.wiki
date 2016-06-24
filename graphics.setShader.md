@@ -1,6 +1,13 @@
 graphics.setShader()
 ====================
 
+Usage
+-----
+
+```lua
+graphics.setShader( shader )
+```
+
 Parameters
 ----------
 

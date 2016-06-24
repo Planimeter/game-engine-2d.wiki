@@ -1,6 +1,13 @@
 input.setMousePosition()
 ========================
 
+Usage
+-----
+
+```lua
+input.setMousePosition( x, y )
+```
+
 Parameters
 ----------
 

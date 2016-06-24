@@ -1,6 +1,13 @@
 math.remap()
 ============
 
+Usage
+-----
+
+```lua
+math.remap( n, inMin, inMax, outMin, outMax )
+```
+
 Parameters
 ----------
 

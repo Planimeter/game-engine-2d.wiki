@@ -1,6 +1,13 @@
 character:updateAnimation()
 ===========================
 
+Usage
+-----
+
+```lua
+character:updateAnimation( direction )
+```
+
 Parameters
 ----------
 

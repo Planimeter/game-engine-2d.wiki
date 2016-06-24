@@ -1,6 +1,13 @@
 table.print()
 =============
 
+Usage
+-----
+
+```lua
+table.print( t, i )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 graphics.newQuad()
 ==================
 
+Usage
+-----
+
+```lua
+graphics.newQuad( x, y, width, height, sw, sh )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 engine.keyreleased()
 ====================
 
+Usage
+-----
+
+```lua
+engine.keyreleased( key, scancode )
+```
+
 Parameters
 ----------
 

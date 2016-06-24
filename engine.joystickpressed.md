@@ -1,6 +1,13 @@
 engine.joystickpressed()
 ========================
 
+Usage
+-----
+
+```lua
+engine.joystickpressed( joystick, button )
+```
+
 Parameters
 ----------
 

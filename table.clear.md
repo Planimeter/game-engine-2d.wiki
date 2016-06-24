@@ -1,6 +1,13 @@
 table.clear()
 =============
 
+Usage
+-----
+
+```lua
+table.clear( t )
+```
+
 Parameters
 ----------
 

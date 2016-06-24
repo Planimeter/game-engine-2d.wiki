@@ -1,6 +1,13 @@
 entity.getByEntIndex()
 ======================
 
+Usage
+-----
+
+```lua
+entity.getByEntIndex( entIndex )
+```
+
 Parameters
 ----------
 

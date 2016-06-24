@@ -1,6 +1,13 @@
 entity:updateNetworkVars()
 ==========================
 
+Usage
+-----
+
+```lua
+entity:updateNetworkVars( payload )
+```
+
 Parameters
 ----------
 

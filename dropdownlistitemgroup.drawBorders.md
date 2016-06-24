@@ -1,6 +1,13 @@
 dropdownlistitemgroup:drawBorders()
 ===================================
 
+Usage
+-----
+
+```lua
+dropdownlistitemgroup:drawBorders( property )
+```
+
 Parameters
 ----------
 

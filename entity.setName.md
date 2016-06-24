@@ -1,6 +1,13 @@
 entity:setName()
 ================
 
+Usage
+-----
+
+```lua
+entity:setName( name )
+```
+
 Parameters
 ----------
 

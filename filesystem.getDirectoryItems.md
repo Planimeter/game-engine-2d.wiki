@@ -1,6 +1,13 @@
 filesystem.getDirectoryItems()
 ==============================
 
+Usage
+-----
+
+```lua
+filesystem.getDirectoryItems( dir, callback )
+```
+
 Parameters
 ----------
 

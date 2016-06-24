@@ -1,6 +1,13 @@
 graphics.stencil()
 ==================
 
+Usage
+-----
+
+```lua
+graphics.stencil( stencilfunction, action, value, keepvalues )
+```
+
 Parameters
 ----------
 

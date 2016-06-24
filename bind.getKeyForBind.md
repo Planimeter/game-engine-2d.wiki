@@ -1,6 +1,13 @@
 bind.getKeyForBind()
 ====================
 
+Usage
+-----
+
+```lua
+bind.getKeyForBind( concommand )
+```
+
 Parameters
 ----------
 

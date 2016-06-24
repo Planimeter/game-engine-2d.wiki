@@ -1,6 +1,13 @@
 camera.setPosition()
 ====================
 
+Usage
+-----
+
+```lua
+camera.setPosition( position )
+```
+
 Parameters
 ----------
 

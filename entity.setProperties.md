@@ -1,6 +1,13 @@
 entity:setProperties()
 ======================
 
+Usage
+-----
+
+```lua
+entity:setProperties( properties )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 graphics.newFont()
 ==================
 
+Usage
+-----
+
+```lua
+graphics.newFont( filename, size )
+```
+
 Parameters
 ----------
 

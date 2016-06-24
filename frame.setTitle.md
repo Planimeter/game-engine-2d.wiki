@@ -1,6 +1,13 @@
 frame:setTitle()
 ================
 
+Usage
+-----
+
+```lua
+frame:setTitle( title )
+```
+
 Parameters
 ----------
 

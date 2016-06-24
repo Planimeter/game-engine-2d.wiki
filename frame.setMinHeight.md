@@ -1,6 +1,13 @@
 frame:setMinHeight()
 ====================
 
+Usage
+-----
+
+```lua
+frame:setMinHeight( minHeight )
+```
+
 Parameters
 ----------
 

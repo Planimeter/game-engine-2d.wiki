@@ -1,6 +1,13 @@
 payload.setHandler()
 ====================
 
+Usage
+-----
+
+```lua
+payload.setHandler( func, struct )
+```
+
 Parameters
 ----------
 

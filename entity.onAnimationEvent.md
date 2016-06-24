@@ -1,6 +1,13 @@
 entity:onAnimationEvent()
 =========================
 
+Usage
+-----
+
+```lua
+entity:onAnimationEvent( event )
+```
+
 Parameters
 ----------
 

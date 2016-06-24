@@ -1,6 +1,13 @@
 region.reload()
 ===============
 
+Usage
+-----
+
+```lua
+region.reload( library )
+```
+
 Parameters
 ----------
 

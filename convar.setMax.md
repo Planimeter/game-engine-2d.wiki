@@ -1,6 +1,13 @@
 convar:setMax()
 ===============
 
+Usage
+-----
+
+```lua
+convar:setMax( max )
+```
+
 Parameters
 ----------
 

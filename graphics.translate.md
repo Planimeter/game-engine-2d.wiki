@@ -1,6 +1,13 @@
 graphics.translate()
 ====================
 
+Usage
+-----
+
+```lua
+graphics.translate( dx, dy )
+```
+
 Parameters
 ----------
 

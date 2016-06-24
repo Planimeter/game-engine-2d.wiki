@@ -1,6 +1,13 @@
 dropdownlist:mousereleased()
 ============================
 
+Usage
+-----
+
+```lua
+dropdownlist:mousereleased( x, y, button, istouch )
+```
+
 Parameters
 ----------
 

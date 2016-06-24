@@ -1,6 +1,13 @@
 http.request()
 ==============
 
+Usage
+-----
+
+```lua
+http.request( reqt, body, callback )
+```
+
 Parameters
 ----------
 

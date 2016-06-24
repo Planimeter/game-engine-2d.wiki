@@ -1,6 +1,13 @@
 convar:setMin()
 ===============
 
+Usage
+-----
+
+```lua
+convar:setMin( min )
+```
+
 Parameters
 ----------
 

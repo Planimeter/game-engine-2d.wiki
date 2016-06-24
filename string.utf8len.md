@@ -1,6 +1,13 @@
 string.utf8len()
 ================
 
+Usage
+-----
+
+```lua
+string.utf8len( s )
+```
+
 Parameters
 ----------
 

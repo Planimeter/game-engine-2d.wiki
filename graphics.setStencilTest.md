@@ -1,6 +1,13 @@
 graphics.setStencilTest()
 =========================
 
+Usage
+-----
+
+```lua
+graphics.setStencilTest( comparemode, comparevalue )
+```
+
 Parameters
 ----------
 

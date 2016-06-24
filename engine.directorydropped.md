@@ -1,6 +1,13 @@
 engine.directorydropped()
 =========================
 
+Usage
+-----
+
+```lua
+engine.directorydropped( path )
+```
+
 Parameters
 ----------
 

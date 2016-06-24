@@ -1,6 +1,13 @@
 engine.mousepressed()
 =====================
 
+Usage
+-----
+
+```lua
+engine.mousepressed( x, y, button, istouch )
+```
+
 Parameters
 ----------
 

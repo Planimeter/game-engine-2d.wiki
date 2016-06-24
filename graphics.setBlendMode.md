@@ -1,6 +1,13 @@
 graphics.setBlendMode()
 =======================
 
+Usage
+-----
+
+```lua
+graphics.setBlendMode( mode )
+```
+
 Parameters
 ----------
 

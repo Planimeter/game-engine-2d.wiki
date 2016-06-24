@@ -1,6 +1,13 @@
 engine.load()
 =============
 
+Usage
+-----
+
+```lua
+engine.load( arg )
+```
+
 Parameters
 ----------
 

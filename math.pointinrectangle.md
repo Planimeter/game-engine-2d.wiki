@@ -1,6 +1,13 @@
 math.pointinrectangle()
 =======================
 
+Usage
+-----
+
+```lua
+math.pointinrectangle( px, py, x, y, width, height )
+```
+
 Parameters
 ----------
 

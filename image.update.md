@@ -1,6 +1,13 @@
 image:update()
 ==============
 
+Usage
+-----
+
+```lua
+image:update( dt )
+```
+
 Parameters
 ----------
 

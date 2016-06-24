@@ -1,6 +1,13 @@
 math.lerp()
 ===========
 
+Usage
+-----
+
+```lua
+math.lerp( f, t, dt )
+```
+
 Parameters
 ----------
 

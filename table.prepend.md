@@ -1,6 +1,13 @@
 table.prepend()
 ===============
 
+Usage
+-----
+
+```lua
+table.prepend( a, b )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 region.snapToGrid()
 ===================
 
+Usage
+-----
+
+```lua
+region.snapToGrid( x, y )
+```
+
 Parameters
 ----------
 

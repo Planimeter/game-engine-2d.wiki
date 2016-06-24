@@ -1,6 +1,13 @@
 shader.register()
 =================
 
+Usage
+-----
+
+```lua
+shader.register( class, name )
+```
+
 Parameters
 ----------
 

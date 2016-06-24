@@ -1,6 +1,13 @@
 bind.keyreleased()
 ==================
 
+Usage
+-----
+
+```lua
+bind.keyreleased( key, scancode )
+```
+
 Parameters
 ----------
 

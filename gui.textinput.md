@@ -1,6 +1,13 @@
 gui.textinput()
 ===============
 
+Usage
+-----
+
+```lua
+gui.textinput( text )
+```
+
 Parameters
 ----------
 

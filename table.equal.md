@@ -1,6 +1,13 @@
 table.equal()
 =============
 
+Usage
+-----
+
+```lua
+table.equal( a, b )
+```
+
 Parameters
 ----------
 

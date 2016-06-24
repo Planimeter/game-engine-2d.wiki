@@ -1,6 +1,13 @@
 table.merge()
 =============
 
+Usage
+-----
+
+```lua
+table.merge( a, b )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 entity:networkBoolean()
 =======================
 
+Usage
+-----
+
+```lua
+entity:networkBoolean( name, initialValue )
+```
+
 Parameters
 ----------
 

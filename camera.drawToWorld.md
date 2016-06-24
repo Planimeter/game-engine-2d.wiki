@@ -1,6 +1,13 @@
 camera.drawToWorld()
 ====================
 
+Usage
+-----
+
+```lua
+camera.drawToWorld( x, y, func )
+```
+
 Parameters
 ----------
 

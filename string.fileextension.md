@@ -1,6 +1,13 @@
 string.fileextension()
 ======================
 
+Usage
+-----
+
+```lua
+string.fileextension( s )
+```
+
 Parameters
 ----------
 

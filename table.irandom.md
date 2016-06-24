@@ -1,6 +1,13 @@
 table.irandom()
 ===============
 
+Usage
+-----
+
+```lua
+table.irandom( t )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 engine.resize()
 ===============
 
+Usage
+-----
+
+```lua
+engine.resize( w, h )
+```
+
 Parameters
 ----------
 

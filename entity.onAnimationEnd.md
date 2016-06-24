@@ -1,6 +1,13 @@
 entity:onAnimationEnd()
 =======================
 
+Usage
+-----
+
+```lua
+entity:onAnimationEnd( animation )
+```
+
 Parameters
 ----------
 

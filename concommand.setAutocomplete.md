@@ -1,6 +1,13 @@
 concommand:setAutocomplete()
 ============================
 
+Usage
+-----
+
+```lua
+concommand:setAutocomplete( autocomplete )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 thread.getChannel()
 ===================
 
+Usage
+-----
+
+```lua
+thread.getChannel( name )
+```
+
 Parameters
 ----------
 

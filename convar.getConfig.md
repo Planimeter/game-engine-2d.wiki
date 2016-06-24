@@ -1,6 +1,13 @@
 convar.getConfig()
 ==================
 
+Usage
+-----
+
+```lua
+convar.getConfig( name )
+```
+
 Parameters
 ----------
 

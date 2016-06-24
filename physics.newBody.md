@@ -1,6 +1,13 @@
 physics.newBody()
 =================
 
+Usage
+-----
+
+```lua
+physics.newBody( world, x, y, type )
+```
+
 Parameters
 ----------
 

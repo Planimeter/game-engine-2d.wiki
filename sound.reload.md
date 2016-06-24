@@ -1,6 +1,13 @@
 sound.reload()
 ==============
 
+Usage
+-----
+
+```lua
+sound.reload( library )
+```
+
 Parameters
 ----------
 

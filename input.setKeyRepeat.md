@@ -1,6 +1,13 @@
 input.setKeyRepeat()
 ====================
 
+Usage
+-----
+
+```lua
+input.setKeyRepeat( repeatKeys )
+```
+
 Parameters
 ----------
 

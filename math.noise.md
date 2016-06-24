@@ -1,6 +1,13 @@
 math.noise()
 ============
 
+Usage
+-----
+
+```lua
+math.noise( x, y, z, w )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 button:setText()
 ================
 
+Usage
+-----
+
+```lua
+button:setText( text )
+```
+
 Parameters
 ----------
 

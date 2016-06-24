@@ -1,6 +1,13 @@
 shader.getShader()
 ==================
 
+Usage
+-----
+
+```lua
+shader.getShader( name )
+```
+
 Parameters
 ----------
 

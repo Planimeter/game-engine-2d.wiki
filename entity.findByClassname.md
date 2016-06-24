@@ -1,6 +1,13 @@
 entity.findByClassname()
 ========================
 
+Usage
+-----
+
+```lua
+entity.findByClassname( classname, region )
+```
+
 Parameters
 ----------
 

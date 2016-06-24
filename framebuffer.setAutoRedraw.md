@@ -1,6 +1,13 @@
 framebuffer:setAutoRedraw()
 ===========================
 
+Usage
+-----
+
+```lua
+framebuffer:setAutoRedraw( autoRedraw )
+```
+
 Parameters
 ----------
 

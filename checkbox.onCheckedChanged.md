@@ -1,6 +1,13 @@
 checkbox:onCheckedChanged()
 ===========================
 
+Usage
+-----
+
+```lua
+checkbox:onCheckedChanged( checked )
+```
+
 Parameters
 ----------
 

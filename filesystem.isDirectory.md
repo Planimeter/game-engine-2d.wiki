@@ -1,6 +1,13 @@
 filesystem.isDirectory()
 ========================
 
+Usage
+-----
+
+```lua
+filesystem.isDirectory( filename )
+```
+
 Parameters
 ----------
 

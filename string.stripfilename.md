@@ -1,6 +1,13 @@
 string.stripfilename()
 ======================
 
+Usage
+-----
+
+```lua
+string.stripfilename( path )
+```
+
 Parameters
 ----------
 

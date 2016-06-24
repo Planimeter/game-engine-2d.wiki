@@ -1,6 +1,13 @@
 engine.setRequestingShutdown()
 ==============================
 
+Usage
+-----
+
+```lua
+engine.setRequestingShutdown( isRequestingShutdown )
+```
+
 Parameters
 ----------
 

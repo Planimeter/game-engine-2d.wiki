@@ -1,6 +1,13 @@
 graphics.setLineWidth()
 =======================
 
+Usage
+-----
+
+```lua
+graphics.setLineWidth( width )
+```
+
 Parameters
 ----------
 

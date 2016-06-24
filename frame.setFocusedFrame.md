@@ -1,6 +1,13 @@
 frame:setFocusedFrame()
 =======================
 
+Usage
+-----
+
+```lua
+frame:setFocusedFrame( focus )
+```
+
 Parameters
 ----------
 

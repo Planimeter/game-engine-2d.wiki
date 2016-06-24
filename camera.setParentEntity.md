@@ -1,6 +1,13 @@
 camera.setParentEntity()
 ========================
 
+Usage
+-----
+
+```lua
+camera.setParentEntity( entity )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 camera.setMinZoom()
 ===================
 
+Usage
+-----
+
+```lua
+camera.setMinZoom( minZoom )
+```
+
 Parameters
 ----------
 

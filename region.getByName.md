@@ -1,6 +1,13 @@
 region.getByName()
 ==================
 
+Usage
+-----
+
+```lua
+region.getByName( name )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 graphics.getFullscreenModes()
 =============================
 
+Usage
+-----
+
+```lua
+graphics.getFullscreenModes( x, y )
+```
+
 Parameters
 ----------
 

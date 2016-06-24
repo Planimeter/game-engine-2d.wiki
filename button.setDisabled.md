@@ -1,6 +1,13 @@
 button:setDisabled()
 ====================
 
+Usage
+-----
+
+```lua
+button:setDisabled( disabled )
+```
+
 Parameters
 ----------
 

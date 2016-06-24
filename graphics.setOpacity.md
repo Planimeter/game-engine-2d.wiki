@@ -1,6 +1,13 @@
 graphics.setOpacity()
 =====================
 
+Usage
+-----
+
+```lua
+graphics.setOpacity( opacity )
+```
+
 Parameters
 ----------
 

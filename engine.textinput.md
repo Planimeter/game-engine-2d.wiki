@@ -1,6 +1,13 @@
 engine.textinput()
 ==================
 
+Usage
+-----
+
+```lua
+engine.textinput( t )
+```
+
 Parameters
 ----------
 

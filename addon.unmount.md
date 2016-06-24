@@ -1,6 +1,13 @@
 addon.unmount()
 ===============
 
+Usage
+-----
+
+```lua
+addon.unmount( addon )
+```
+
 Parameters
 ----------
 

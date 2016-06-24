@@ -1,6 +1,13 @@
 dropdownlist:mousepressed()
 ===========================
 
+Usage
+-----
+
+```lua
+dropdownlist:mousepressed( x, y, button, istouch )
+```
+
 Parameters
 ----------
 

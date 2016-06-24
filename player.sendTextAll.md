@@ -1,6 +1,13 @@
 player.sendTextAll()
 ====================
 
+Usage
+-----
+
+```lua
+player.sendTextAll( text )
+```
+
 Parameters
 ----------
 

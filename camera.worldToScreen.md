@@ -1,6 +1,13 @@
 camera.worldToScreen()
 ======================
 
+Usage
+-----
+
+```lua
+camera.worldToScreen( x, y )
+```
+
 Parameters
 ----------
 

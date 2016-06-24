@@ -1,6 +1,13 @@
 engine.touchreleased()
 ======================
 
+Usage
+-----
+
+```lua
+engine.touchreleased( id, x, y, pressure )
+```
+
 Parameters
 ----------
 

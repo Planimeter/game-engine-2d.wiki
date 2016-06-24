@@ -1,6 +1,13 @@
 table.count()
 =============
 
+Usage
+-----
+
+```lua
+table.count( t, value )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 frame:setResizable()
 ====================
 
+Usage
+-----
+
+```lua
+frame:setResizable( resizable )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 frame:setMinSize()
 ==================
 
+Usage
+-----
+
+```lua
+frame:setMinSize( minWidth, minHeight )
+```
+
 Parameters
 ----------
 

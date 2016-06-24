@@ -1,6 +1,13 @@
 input.setKeyTrap()
 ==================
 
+Usage
+-----
+
+```lua
+input.setKeyTrap( callback )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 sound:update()
 ==============
 
+Usage
+-----
+
+```lua
+sound:update( dt )
+```
+
 Parameters
 ----------
 

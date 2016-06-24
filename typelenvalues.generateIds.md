@@ -1,6 +1,13 @@
 typelenvalues.generateIds()
 ===========================
 
+Usage
+-----
+
+```lua
+typelenvalues.generateIds( definitions )
+```
+
 Parameters
 ----------
 

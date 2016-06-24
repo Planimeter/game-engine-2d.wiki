@@ -1,6 +1,13 @@
 string.trim()
 =============
 
+Usage
+-----
+
+```lua
+string.trim( s )
+```
+
 Parameters
 ----------
 

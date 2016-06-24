@@ -1,6 +1,13 @@
 frame:keypressed()
 ==================
 
+Usage
+-----
+
+```lua
+frame:keypressed( key, scancode, isrepeat )
+```
+
 Parameters
 ----------
 

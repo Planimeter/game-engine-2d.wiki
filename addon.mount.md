@@ -1,6 +1,13 @@
 addon.mount()
 =============
 
+Usage
+-----
+
+```lua
+addon.mount( addon )
+```
+
 Parameters
 ----------
 

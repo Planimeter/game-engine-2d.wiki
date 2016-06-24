@@ -1,6 +1,13 @@
 convar:setValue()
 =================
 
+Usage
+-----
+
+```lua
+convar:setValue( value )
+```
+
 Parameters
 ----------
 

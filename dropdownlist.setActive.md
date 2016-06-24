@@ -1,6 +1,13 @@
 dropdownlist:setActive()
 ========================
 
+Usage
+-----
+
+```lua
+dropdownlist:setActive( active )
+```
+
 Parameters
 ----------
 

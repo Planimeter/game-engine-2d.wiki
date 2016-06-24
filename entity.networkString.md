@@ -1,6 +1,13 @@
 entity:networkString()
 ======================
 
+Usage
+-----
+
+```lua
+entity:networkString( name, initialValue )
+```
+
 Parameters
 ----------
 

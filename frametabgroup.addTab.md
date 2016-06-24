@@ -1,6 +1,13 @@
 frametabgroup:addTab()
 ======================
 
+Usage
+-----
+
+```lua
+frametabgroup:addTab( tabName, default )
+```
+
 Parameters
 ----------
 

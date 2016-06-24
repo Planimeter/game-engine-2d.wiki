@@ -1,6 +1,13 @@
 entity:getNetworkVar()
 ======================
 
+Usage
+-----
+
+```lua
+entity:getNetworkVar( name )
+```
+
 Parameters
 ----------
 

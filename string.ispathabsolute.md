@@ -1,6 +1,13 @@
 string.ispathabsolute()
 =======================
 
+Usage
+-----
+
+```lua
+string.ispathabsolute( path )
+```
+
 Parameters
 ----------
 

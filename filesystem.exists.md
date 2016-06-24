@@ -1,6 +1,13 @@
 filesystem.exists()
 ===================
 
+Usage
+-----
+
+```lua
+filesystem.exists( filename )
+```
+
 Parameters
 ----------
 

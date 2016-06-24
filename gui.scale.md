@@ -1,6 +1,13 @@
 gui.scale()
 ===========
 
+Usage
+-----
+
+```lua
+gui.scale( n )
+```
+
 Parameters
 ----------
 

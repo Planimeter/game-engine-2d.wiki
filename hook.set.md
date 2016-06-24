@@ -1,6 +1,13 @@
 hook.set()
 ==========
 
+Usage
+-----
+
+```lua
+hook.set( universe, func, event, name )
+```
+
 Parameters
 ----------
 

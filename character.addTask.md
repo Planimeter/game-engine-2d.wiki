@@ -1,6 +1,13 @@
 character:addTask()
 ===================
 
+Usage
+-----
+
+```lua
+character:addTask( task, name )
+```
+
 Parameters
 ----------
 

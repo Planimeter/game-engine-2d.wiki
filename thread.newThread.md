@@ -1,6 +1,13 @@
 thread.newThread()
 ==================
 
+Usage
+-----
+
+```lua
+thread.newThread( filename, errorHandler )
+```
+
 Parameters
 ----------
 

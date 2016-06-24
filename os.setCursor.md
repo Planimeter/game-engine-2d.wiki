@@ -1,6 +1,13 @@
 os.setCursor()
 ==============
 
+Usage
+-----
+
+```lua
+os.setCursor( ctype )
+```
+
 Parameters
 ----------
 

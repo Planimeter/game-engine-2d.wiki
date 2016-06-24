@@ -1,6 +1,13 @@
 thread.update()
 ===============
 
+Usage
+-----
+
+```lua
+thread.update( dt )
+```
+
 Parameters
 ----------
 

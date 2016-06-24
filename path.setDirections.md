@@ -1,6 +1,13 @@
 path.setDirections()
 ====================
 
+Usage
+-----
+
+```lua
+path.setDirections( directions )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 frametab:mousereleased()
 ========================
 
+Usage
+-----
+
+```lua
+frametab:mousereleased( x, y, button, istouch )
+```
+
 Parameters
 ----------
 

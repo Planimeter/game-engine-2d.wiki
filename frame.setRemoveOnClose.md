@@ -1,6 +1,13 @@
 frame:setRemoveOnClose()
 ========================
 
+Usage
+-----
+
+```lua
+frame:setRemoveOnClose( removeOnClose )
+```
+
 Parameters
 ----------
 

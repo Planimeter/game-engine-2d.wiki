@@ -1,6 +1,13 @@
 network.broadcast()
 ===================
 
+Usage
+-----
+
+```lua
+network.broadcast( data, channel, flag )
+```
+
 Parameters
 ----------
 

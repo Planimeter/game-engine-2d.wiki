@@ -1,6 +1,13 @@
 commandbutton:setParent()
 =========================
 
+Usage
+-----
+
+```lua
+commandbutton:setParent( panel )
+```
+
 Parameters
 ----------
 

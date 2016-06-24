@@ -1,6 +1,13 @@
 character:update()
 ==================
 
+Usage
+-----
+
+```lua
+character:update( dt )
+```
+
 Parameters
 ----------
 

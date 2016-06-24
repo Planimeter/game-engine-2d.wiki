@@ -1,6 +1,13 @@
 concommand:callback()
 =====================
 
+Usage
+-----
+
+```lua
+concommand:callback( player, command, argString, argTable )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 addon.load()
 ============
 
+Usage
+-----
+
+```lua
+addon.load( arg )
+```
+
 Parameters
 ----------
 

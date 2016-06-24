@@ -1,6 +1,13 @@
 character:onNetworkVarChanged()
 ===============================
 
+Usage
+-----
+
+```lua
+character:onNetworkVarChanged( networkvar )
+```
+
 Parameters
 ----------
 

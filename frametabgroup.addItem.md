@@ -1,6 +1,13 @@
 frametabgroup:addItem()
 =======================
 
+Usage
+-----
+
+```lua
+frametabgroup:addItem( tab )
+```
+
 Parameters
 ----------
 

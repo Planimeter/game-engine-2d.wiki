@@ -1,6 +1,13 @@
 graphics.rectangle()
 ====================
 
+Usage
+-----
+
+```lua
+graphics.rectangle( mode, x, y, width, height )
+```
+
 Parameters
 ----------
 

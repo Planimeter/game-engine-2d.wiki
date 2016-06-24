@@ -1,6 +1,13 @@
 region.unload()
 ===============
 
+Usage
+-----
+
+```lua
+region.unload( name )
+```
+
 Parameters
 ----------
 

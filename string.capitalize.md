@@ -1,6 +1,13 @@
 string.capitalize()
 ===================
 
+Usage
+-----
+
+```lua
+string.capitalize( s )
+```
+
 Parameters
 ----------
 

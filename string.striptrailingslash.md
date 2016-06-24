@@ -1,6 +1,13 @@
 string.striptrailingslash()
 ===========================
 
+Usage
+-----
+
+```lua
+string.striptrailingslash( path )
+```
+
 Parameters
 ----------
 

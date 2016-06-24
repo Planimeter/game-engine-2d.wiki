@@ -1,6 +1,13 @@
 entities.initialize()
 =====================
 
+Usage
+-----
+
+```lua
+entities.initialize( region, regionEntities )
+```
+
 Parameters
 ----------
 

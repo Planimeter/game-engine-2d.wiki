@@ -1,6 +1,13 @@
 region.reloadTiles()
 ====================
 
+Usage
+-----
+
+```lua
+region.reloadTiles( filename )
+```
+
 Parameters
 ----------
 

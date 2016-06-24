@@ -1,6 +1,13 @@
 entity:testPoint()
 ==================
 
+Usage
+-----
+
+```lua
+entity:testPoint( x, y )
+```
+
 Parameters
 ----------
 

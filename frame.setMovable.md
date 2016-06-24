@@ -1,6 +1,13 @@
 frame:setMovable()
 ==================
 
+Usage
+-----
+
+```lua
+frame:setMovable( movable )
+```
+
 Parameters
 ----------
 

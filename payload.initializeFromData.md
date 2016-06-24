@@ -1,6 +1,13 @@
 payload.initializeFromData()
 ============================
 
+Usage
+-----
+
+```lua
+payload.initializeFromData( data )
+```
+
 Parameters
 ----------
 

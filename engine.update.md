@@ -1,6 +1,13 @@
 engine.update()
 ===============
 
+Usage
+-----
+
+```lua
+engine.update( dt )
+```
+
 Parameters
 ----------
 

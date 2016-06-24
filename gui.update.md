@@ -1,6 +1,13 @@
 gui.update()
 ============
 
+Usage
+-----
+
+```lua
+gui.update( dt )
+```
+
 Parameters
 ----------
 

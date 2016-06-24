@@ -1,6 +1,13 @@
 gui.joystickreleased()
 ======================
 
+Usage
+-----
+
+```lua
+gui.joystickreleased( joystick, button )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 entity:onNetworkVarChanged()
 ============================
 
+Usage
+-----
+
+```lua
+entity:onNetworkVarChanged( networkvar )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 convar:setHelpString()
 ======================
 
+Usage
+-----
+
+```lua
+convar:setHelpString( helpString )
+```
+
 Parameters
 ----------
 

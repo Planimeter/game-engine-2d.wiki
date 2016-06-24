@@ -1,6 +1,13 @@
 graphics.scale()
 ================
 
+Usage
+-----
+
+```lua
+graphics.scale( sx, sy )
+```
+
 Parameters
 ----------
 

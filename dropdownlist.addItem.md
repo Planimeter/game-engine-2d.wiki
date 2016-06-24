@@ -1,6 +1,13 @@
 dropdownlist:addItem()
 ======================
 
+Usage
+-----
+
+```lua
+dropdownlist:addItem( item )
+```
+
 Parameters
 ----------
 

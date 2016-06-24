@@ -1,6 +1,13 @@
 graphics.setColor()
 ===================
 
+Usage
+-----
+
+```lua
+graphics.setColor( color, multiplicative )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 network.connect()
 =================
 
+Usage
+-----
+
+```lua
+network.connect( address )
+```
+
 Parameters
 ----------
 

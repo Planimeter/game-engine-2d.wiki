@@ -1,6 +1,13 @@
 os.setCursorVisible()
 =====================
 
+Usage
+-----
+
+```lua
+os.setCursorVisible( visible )
+```
+
 Parameters
 ----------
 

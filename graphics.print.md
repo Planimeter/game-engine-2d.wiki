@@ -1,6 +1,13 @@
 graphics.print()
 ================
 
+Usage
+-----
+
+```lua
+graphics.print( text, x, y, r, sx, sy, ox, oy, kx, ky, tracking )
+```
+
 Parameters
 ----------
 

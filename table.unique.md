@@ -1,6 +1,13 @@
 table.unique()
 ==============
 
+Usage
+-----
+
+```lua
+table.unique( t )
+```
+
 Parameters
 ----------
 

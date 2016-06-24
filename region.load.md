@@ -1,6 +1,13 @@
 region.load()
 =============
 
+Usage
+-----
+
+```lua
+region.load( name, x, y, worldIndex )
+```
+
 Parameters
 ----------
 

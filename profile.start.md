@@ -1,6 +1,13 @@
 profile.start()
 ===============
 
+Usage
+-----
+
+```lua
+profile.start( name )
+```
+
 Parameters
 ----------
 

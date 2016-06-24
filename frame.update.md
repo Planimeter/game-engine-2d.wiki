@@ -1,6 +1,13 @@
 frame:update()
 ==============
 
+Usage
+-----
+
+```lua
+frame:update( dt )
+```
+
 Parameters
 ----------
 

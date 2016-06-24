@@ -1,6 +1,13 @@
 bind.keypressed()
 =================
 
+Usage
+-----
+
+```lua
+bind.keypressed( key, scancode, isrepeat )
+```
+
 Parameters
 ----------
 

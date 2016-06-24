@@ -1,6 +1,13 @@
 profile.stop()
 ==============
 
+Usage
+-----
+
+```lua
+profile.stop( name )
+```
+
 Parameters
 ----------
 

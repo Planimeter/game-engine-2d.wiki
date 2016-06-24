@@ -1,6 +1,13 @@
 engine.textedited()
 ===================
 
+Usage
+-----
+
+```lua
+engine.textedited( text, start, length )
+```
+
 Parameters
 ----------
 

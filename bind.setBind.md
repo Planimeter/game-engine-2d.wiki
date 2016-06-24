@@ -1,6 +1,13 @@
 bind.setBind()
 ==============
 
+Usage
+-----
+
+```lua
+bind.setBind( key, concommand )
+```
+
 Parameters
 ----------
 

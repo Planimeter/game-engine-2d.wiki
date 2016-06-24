@@ -1,6 +1,13 @@
 engine.threaderror()
 ====================
 
+Usage
+-----
+
+```lua
+engine.threaderror( t, errorstr )
+```
+
 Parameters
 ----------
 

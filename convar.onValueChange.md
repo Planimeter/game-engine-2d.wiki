@@ -1,6 +1,13 @@
 convar:onValueChange()
 ======================
 
+Usage
+-----
+
+```lua
+convar:onValueChange( oldValue, newValue )
+```
+
 Parameters
 ----------
 

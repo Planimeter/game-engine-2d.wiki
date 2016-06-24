@@ -1,6 +1,13 @@
 player.getInOrNearRegion()
 ==========================
 
+Usage
+-----
+
+```lua
+player.getInOrNearRegion( region )
+```
+
 Parameters
 ----------
 

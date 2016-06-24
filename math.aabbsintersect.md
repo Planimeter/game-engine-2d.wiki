@@ -1,6 +1,13 @@
 math.aabbsintersect()
 =====================
 
+Usage
+-----
+
+```lua
+math.aabbsintersect( minA, maxA, minB, maxB )
+```
+
 Parameters
 ----------
 

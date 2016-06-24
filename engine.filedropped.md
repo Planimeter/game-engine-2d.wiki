@@ -1,6 +1,13 @@
 engine.filedropped()
 ====================
 
+Usage
+-----
+
+```lua
+engine.filedropped( file )
+```
+
 Parameters
 ----------
 

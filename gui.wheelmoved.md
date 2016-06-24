@@ -1,6 +1,13 @@
 gui.wheelmoved()
 ================
 
+Usage
+-----
+
+```lua
+gui.wheelmoved( x, y )
+```
+
 Parameters
 ----------
 

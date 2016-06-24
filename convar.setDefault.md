@@ -1,6 +1,13 @@
 convar:setDefault()
 ===================
 
+Usage
+-----
+
+```lua
+convar:setDefault( default )
+```
+
 Parameters
 ----------
 

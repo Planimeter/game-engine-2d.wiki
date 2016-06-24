@@ -1,6 +1,13 @@
 bind.mousereleased()
 ====================
 
+Usage
+-----
+
+```lua
+bind.mousereleased( x, y, button, istouch )
+```
+
 Parameters
 ----------
 

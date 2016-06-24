@@ -1,6 +1,13 @@
 hook.remove()
 =============
 
+Usage
+-----
+
+```lua
+hook.remove( universe, event, name )
+```
+
 Parameters
 ----------
 

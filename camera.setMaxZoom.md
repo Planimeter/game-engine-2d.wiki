@@ -1,6 +1,13 @@
 camera.setMaxZoom()
 ===================
 
+Usage
+-----
+
+```lua
+camera.setMaxZoom( maxZoom )
+```
+
 Parameters
 ----------
 

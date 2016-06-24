@@ -1,6 +1,13 @@
 engine.focus()
 ==============
 
+Usage
+-----
+
+```lua
+engine.focus( f )
+```
+
 Parameters
 ----------
 

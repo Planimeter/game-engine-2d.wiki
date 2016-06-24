@@ -1,6 +1,13 @@
 character:moveTo()
 ==================
 
+Usage
+-----
+
+```lua
+character:moveTo( position, callback )
+```
+
 Parameters
 ----------
 

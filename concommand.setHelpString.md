@@ -1,6 +1,13 @@
 concommand:setHelpString()
 ==========================
 
+Usage
+-----
+
+```lua
+concommand:setHelpString( helpString )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 filesystem.update()
 ===================
 
+Usage
+-----
+
+```lua
+filesystem.update( dt )
+```
+
 Parameters
 ----------
 

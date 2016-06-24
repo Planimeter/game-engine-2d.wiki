@@ -1,6 +1,13 @@
 filesystem.remove()
 ===================
 
+Usage
+-----
+
+```lua
+filesystem.remove( name )
+```
+
 Parameters
 ----------
 

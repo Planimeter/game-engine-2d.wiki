@@ -1,6 +1,13 @@
 math.gcd()
 ==========
 
+Usage
+-----
+
+```lua
+math.gcd( a, b )
+```
+
 Parameters
 ----------
 

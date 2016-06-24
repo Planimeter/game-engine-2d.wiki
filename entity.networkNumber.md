@@ -1,6 +1,13 @@
 entity:networkNumber()
 ======================
 
+Usage
+-----
+
+```lua
+entity:networkNumber( name, initialValue )
+```
+
 Parameters
 ----------
 

@@ -1,6 +1,13 @@
 concommand.run()
 ================
 
+Usage
+-----
+
+```lua
+concommand.run( name )
+```
+
 Parameters
 ----------
 

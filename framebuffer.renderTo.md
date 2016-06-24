@@ -1,6 +1,13 @@
 framebuffer:renderTo()
 ======================
 
+Usage
+-----
+
+```lua
+framebuffer:renderTo( func )
+```
+
 Parameters
 ----------
 

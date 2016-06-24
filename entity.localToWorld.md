@@ -1,6 +1,13 @@
 entity:localToWorld()
 =====================
 
+Usage
+-----
+
+```lua
+entity:localToWorld( v )
+```
+
 Parameters
 ----------
 

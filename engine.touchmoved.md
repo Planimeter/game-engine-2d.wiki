@@ -1,6 +1,13 @@
 engine.touchmoved()
 ===================
 
+Usage
+-----
+
+```lua
+engine.touchmoved( id, x, y, pressure )
+```
+
 Parameters
 ----------
 
