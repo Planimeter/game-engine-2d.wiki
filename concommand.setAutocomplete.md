@@ -1,16 +1,11 @@
-concommand.setAutocomplete()
+concommand:setAutocomplete()
 ============================
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `concommand.setAutocomplete( autocomplete )`  
-    **Returns:** function
-  </div>
+Parameters
+----------
 
-  | Name           | Type     | Description          |
-  | -------------- | -------- | -------------------- |
-  | `autocomplete` | function | Autocomplete handler |
-</div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `autocomplete` | ??? | ??? |
+

@@ -1,15 +1,11 @@
 concommand:setHelpString()
 ==========================
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `concommand:setHelpString( helpString )`  
-  </div>
+Parameters
+----------
 
-  | Name         | Type     | Description                                                        |
-  | ------------ | -------- | ------------------------------------------------------------------ |
-  | `helpString` | string   | Help text displayed when using the <kbd>help</kbd> console command |
-</div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `helpString` | ??? | ??? |
+

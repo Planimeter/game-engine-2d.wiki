@@ -1,19 +1,11 @@
 convar.setConvar()
 ==================
 
-Sets a console variable. If the console variable exists, `convar.setConvar()`
-returns true.
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `convar.setConvar( name, value )`  
-    **Returns:** boolean
-  </div>
+Parameters
+----------
 
-  | Name    | Type   | Description                  |
-  | ------- | ------ | ---------------------------- |
-  | `name`  | string | Name of the console variable |
-  | `value` | *      | New value                    |
-</div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `name` | ??? | ??? |
+| `value` | ??? | ??? |
+

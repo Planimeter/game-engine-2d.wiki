@@ -1,39 +1,14 @@
 concommand:callback()
 =====================
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `function( concommand, player, command, argString, argTable )`
-  </div>
+Parameters
+----------
 
-  | Name         | Type       | Description                        |
-  | ------------ | ---------- | ---------------------------------- |
-  | `concommand` | concommand | Concommand object                  |
-  | `player`     | player     | Player who ran the console command |
-  | `argString`  | string     | Argument string                    |
-  | `argTable`   | table      | Argument table                     |
-</div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `player` | ??? | ??? |
+| `command` | ??? | ??? |
+| `argString` | ??? | ??? |
+| `argTable` | ??? | ??? |
 
-Example
--------
-
-```lua
-concommand( "connect", "Connects to a server",
-	function( _, _, _, argS, argT )
-		if ( argT[ 1 ] == nil ) then
-			_G.print( "connect <address>" )
-			return
-		end
-
-		connect( argS )
-	end
-)
-```
-
-See Also
---------
-
-* [`concommand()`](concommand.concommand)

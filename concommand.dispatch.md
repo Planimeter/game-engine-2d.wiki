@@ -1,24 +1,13 @@
 concommand.dispatch()
 =====================
 
-<div class="alert alert-warning">
-  **It's dangerous to go alone! Read this.**
-  This method is used by the engine and is not meant to be called directly.
-</div>
+Parameters
+----------
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `concommand.dispatch( player, name, argString, argTable )`  
-    **Returns:** boolean
-  </div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `player` | ??? | ??? |
+| `name` | ??? | ??? |
+| `argString` | ??? | ??? |
+| `argTable` | ??? | ??? |
 
-  | Name        | Type   | Description                         |
-  | ----------- | ------ | ----------------------------------- |
-  | `player`    | player | Player who ran the console command  |
-  | `name`      | string | Name of the console command to run  |
-  | `argString` | string | Argument string to pass to callback |
-  | `argTable`  | table  | Argument table to pass to callback  |
-</div>

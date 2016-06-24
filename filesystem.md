@@ -12,6 +12,7 @@ Methods
 * [`filesystem.getLastModified()`](filesystem.getLastModified)
 * [`filesystem.isDirectory()`](filesystem.isDirectory)
 * [`filesystem.lines()`](filesystem.lines)
+* [`filesystem.load()`](filesystem.load)
 * [`filesystem.mount()`](filesystem.mount)
 * [`filesystem.newFileData()`](filesystem.newFileData)
 * [`filesystem.read()`](filesystem.read)

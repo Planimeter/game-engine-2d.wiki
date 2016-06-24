@@ -1,20 +1,10 @@
 convar.getConfig()
 ==================
 
-Returns the value of a console variable by name from `cfg/config.cfg`.
+Parameters
+----------
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    <p>
-      **Usage:** `convar.getConfig( name )`  
-      **Returns:** string
-    </p>
-  </div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `name` | ??? | ??? |
 
-  | Name   | Type   | Description                  |
-  | ------ | ------ | ---------------------------- |
-  | `name` | string | Name of the console variable |
-</div>

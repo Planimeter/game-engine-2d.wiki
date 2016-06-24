@@ -1,16 +1,10 @@
 concommand.getConcommand()
 ==========================
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `concommand.getConcommand( name )`  
-    **Returns:** concommand
-  </div>
+Parameters
+----------
 
-  | Name        | Type   | Description                 |
-  | ----------- | ------ | --------------------------- |
-  | `name`      | string | Name of the console command |
-</div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `name` | ??? | ??? |
+

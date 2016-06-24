@@ -1,18 +1,12 @@
 entity:networkVar()
 ===================
 
-<div class="alert alert-warning">
-  **It's dangerous to go alone! Read this.**
-  This method is used by the engine and is not meant to be called directly.
-</div>
+Parameters
+----------
 
-**entity:networkVar()** is an engine-level convenience method which creates a
-[networkvar](networkvar), sets its value, and adds it to the private  [`entity.networkVars`](entity.networkVars) table.
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `self` | ??? | ??? |
+| `name` | ??? | ??? |
+| `initialValue` | ??? | ??? |
 
-See Also
---------
-
-* [`entity:networkBoolean()`](entity.networkBoolean)
-* [`entity:networkNumber()`](entity.networkNumber)
-* [`entity:networkString()`](entity.networkString)
-* [`entity:networkVector()`](entity.networkVector)

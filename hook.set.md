@@ -1,35 +1,13 @@
-hook.set() <small class="pull-right">*Shared*</small>
+hook.set()
 ==========
 
-Sets a hook for a given callback.
+Parameters
+----------
 
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    **Usage:** `hook.set( universe, func, event, name )`
-  </div>
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `universe` | ??? | ??? |
+| `func` | ??? | ??? |
+| `event` | ??? | ??? |
+| `name` | ??? | ??? |
 
-  | Name       | Type     | Description                              |
-  | ---------- | -------- | ---------------------------------------- |
-  | `universe` | string   | *Client*, *Server*, or *Shared* universe |
-  | `func`     | function | Function hook                            |
-  | `event`    | string   | Callback event name                      |
-  | `name`     | string   | Hook name                                |
-</div>
-
-Example
--------
-
-```lua
-local function hideViewport()
-	if ( not g_Viewport ) then
-		return
-	end
-
-	g_Viewport:hide()
-end
-
-hook.set( "client", hideViewport, "onMainMenuActivate", "hideViewport" )
-```
