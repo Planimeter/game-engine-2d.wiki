@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollablepanel:invalidateLayout(  )
+scrollablepanel:invalidateLayout()
 ```
 

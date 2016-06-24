@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-network.disconnect(  )
+network.disconnect()
 ```
 

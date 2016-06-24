@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-passwordtextbox:getPassword(  )
+passwordtextbox:getPassword()
 ```
 

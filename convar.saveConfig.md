@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-convar.saveConfig(  )
+convar.saveConfig()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-imagepanel.drawMask(  )
+imagepanel.drawMask()
 ```
 

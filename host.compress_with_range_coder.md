@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-host:compress_with_range_coder(  )
+host:compress_with_range_coder()
 ```
 

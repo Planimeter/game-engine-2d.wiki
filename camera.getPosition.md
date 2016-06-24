@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-camera.getPosition(  )
+camera.getPosition()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-concommand:getCallback(  )
+concommand:getCallback()
 ```
 

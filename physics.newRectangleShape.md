@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-physics.newRectangleShape( , ... )
+physics.newRectangleShape()
 ```
 

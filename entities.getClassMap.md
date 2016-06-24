@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entities.getClassMap(  )
+entities.getClassMap()
 ```
 

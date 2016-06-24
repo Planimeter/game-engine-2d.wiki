@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-progressbar:getMax(  )
+progressbar:getMax()
 ```
 

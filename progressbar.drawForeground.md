@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-progressbar:drawForeground(  )
+progressbar:drawForeground()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entity:remove(  )
+entity:remove()
 ```
 

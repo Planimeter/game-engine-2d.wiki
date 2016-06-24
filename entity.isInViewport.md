@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entity:isInViewport(  )
+entity:isInViewport()
 ```
 

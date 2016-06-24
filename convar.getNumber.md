@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-convar:getNumber(  )
+convar:getNumber()
 ```
 

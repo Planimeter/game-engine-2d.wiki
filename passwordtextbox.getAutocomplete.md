@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-passwordtextbox:getAutocomplete(  )
+passwordtextbox:getAutocomplete()
 ```
 

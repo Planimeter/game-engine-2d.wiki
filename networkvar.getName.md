@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-networkvar:getName(  )
+networkvar:getName()
 ```
 

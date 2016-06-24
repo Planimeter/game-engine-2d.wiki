@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-dropdownlistitem:drawBackground(  )
+dropdownlistitem:drawBackground()
 ```
 

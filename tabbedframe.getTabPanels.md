@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-tabbedframe:getTabPanels(  )
+tabbedframe:getTabPanels()
 ```
 

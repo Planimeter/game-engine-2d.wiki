@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textbox:getDefocusOnEnter(  )
+textbox:getDefocusOnEnter()
 ```
 

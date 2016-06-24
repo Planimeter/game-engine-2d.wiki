@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-viewport:show(  )
+viewport:show()
 ```
 

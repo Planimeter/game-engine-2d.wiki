@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-graphics.line( , ... )
+graphics.line()
 ```
 

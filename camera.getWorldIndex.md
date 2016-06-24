@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-camera.getWorldIndex(  )
+camera.getWorldIndex()
 ```
 

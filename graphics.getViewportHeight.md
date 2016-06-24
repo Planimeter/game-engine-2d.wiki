@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-graphics.getViewportHeight(  )
+graphics.getViewportHeight()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-graphics.getBackgroundColor(  )
+graphics.getBackgroundColor()
 ```
 

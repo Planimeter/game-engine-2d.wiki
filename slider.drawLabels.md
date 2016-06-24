@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-slider:drawLabels(  )
+slider:drawLabels()
 ```
 

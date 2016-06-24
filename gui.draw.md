@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-gui.draw(  )
+gui.draw()
 ```
 

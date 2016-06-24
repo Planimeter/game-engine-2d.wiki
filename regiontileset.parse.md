@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-regiontileset:parse(  )
+regiontileset:parse()
 ```
 

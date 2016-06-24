@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-host:peer_count(  )
+host:peer_count()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-host:service_time(  )
+host:service_time()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-rootpanel:invalidateLayout(  )
+rootpanel:invalidateLayout()
 ```
 

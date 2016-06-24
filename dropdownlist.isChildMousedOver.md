@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-dropdownlist:isChildMousedOver(  )
+dropdownlist:isChildMousedOver()
 ```
 

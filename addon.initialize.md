@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-addon.initialize(  )
+addon.initialize()
 ```
 

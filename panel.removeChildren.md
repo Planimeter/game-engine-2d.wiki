@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:removeChildren(  )
+panel:removeChildren()
 ```
 

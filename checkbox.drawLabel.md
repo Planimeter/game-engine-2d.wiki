@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-checkbox:drawLabel(  )
+checkbox:drawLabel()
 ```
 

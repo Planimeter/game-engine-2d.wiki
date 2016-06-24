@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-os.getClipboardText(  )
+os.getClipboardText()
 ```
 

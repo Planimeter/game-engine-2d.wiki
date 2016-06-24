@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollablepanel:getInnerHeight(  )
+scrollablepanel:getInnerHeight()
 ```
 

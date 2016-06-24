@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-radiobuttongroup:getItems(  )
+radiobuttongroup:getItems()
 ```
 

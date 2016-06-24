@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textboxautocompleteitemgroup:getTextBox(  )
+textboxautocompleteitemgroup:getTextBox()
 ```
 

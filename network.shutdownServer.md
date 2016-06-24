@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-network.shutdownServer(  )
+network.shutdownServer()
 ```
 

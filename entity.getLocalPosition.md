@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entity:getLocalPosition(  )
+entity:getLocalPosition()
 ```
 

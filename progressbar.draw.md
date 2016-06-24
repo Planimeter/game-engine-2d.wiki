@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-progressbar:draw(  )
+progressbar:draw()
 ```
 

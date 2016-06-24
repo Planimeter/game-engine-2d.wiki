@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-node:getParent(  )
+node:getParent()
 ```
 

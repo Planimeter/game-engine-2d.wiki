@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:invalidateParent(  )
+panel:invalidateParent()
 ```
 

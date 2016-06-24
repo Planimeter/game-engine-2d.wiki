@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textbox:invalidateLayout(  )
+textbox:invalidateLayout()
 ```
 

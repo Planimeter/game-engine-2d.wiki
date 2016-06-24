@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-path.getHeuristic(  )
+path.getHeuristic()
 ```
 

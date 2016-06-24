@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entity:getName(  )
+entity:getName()
 ```
 

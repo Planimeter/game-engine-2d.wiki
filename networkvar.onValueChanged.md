@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-networkvar:onValueChanged(  )
+networkvar:onValueChanged()
 ```
 

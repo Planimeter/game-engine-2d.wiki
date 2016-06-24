@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-region:getPixelHeight(  )
+region:getPixelHeight()
 ```
 

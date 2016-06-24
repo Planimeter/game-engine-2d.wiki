@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:isChildMousedOver(  )
+panel:isChildMousedOver()
 ```
 

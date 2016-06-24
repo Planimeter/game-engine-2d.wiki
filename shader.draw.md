@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-shader:draw(  )
+shader:draw()
 ```
 

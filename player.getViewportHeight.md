@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-player:getViewportHeight(  )
+player:getViewportHeight()
 ```
 

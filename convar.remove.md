@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-convar:remove(  )
+convar:remove()
 ```
 

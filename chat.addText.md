@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-chat.addText( , ... )
+chat.addText()
 ```
 

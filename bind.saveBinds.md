@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-bind.saveBinds(  )
+bind.saveBinds()
 ```
 

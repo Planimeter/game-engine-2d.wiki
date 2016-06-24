@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entity.drawAll(  )
+entity.drawAll()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textbox:isChildMousedOver(  )
+textbox:isChildMousedOver()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-region:getTileHeight(  )
+region:getTileHeight()
 ```
 

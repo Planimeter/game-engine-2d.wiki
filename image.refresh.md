@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-image:refresh(  )
+image:refresh()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-commandbutton:isFirstChild(  )
+commandbutton:isFirstChild()
 ```
 

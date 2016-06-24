@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollbar:pageUp(  )
+scrollbar:pageUp()
 ```
 

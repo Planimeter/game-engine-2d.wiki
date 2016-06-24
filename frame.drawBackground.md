@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-frame:drawBackground(  )
+frame:drawBackground()
 ```
 

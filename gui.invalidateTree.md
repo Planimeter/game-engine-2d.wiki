@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-gui.invalidateTree(  )
+gui.invalidateTree()
 ```
 

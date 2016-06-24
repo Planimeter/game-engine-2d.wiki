@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-camera.getWorldContexts(  )
+camera.getWorldContexts()
 ```
 

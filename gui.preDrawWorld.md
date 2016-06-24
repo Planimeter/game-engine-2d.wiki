@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-gui.preDrawWorld(  )
+gui.preDrawWorld()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-button:onClick(  )
+button:onClick()
 ```
 

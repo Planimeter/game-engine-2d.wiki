@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-imagepanel:getQuad(  )
+imagepanel:getQuad()
 ```
 

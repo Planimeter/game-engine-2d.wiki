@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-player:onDisconnect(  )
+player:onDisconnect()
 ```
 

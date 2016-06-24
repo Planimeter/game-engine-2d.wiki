@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-host:get_socket_address(  )
+host:get_socket_address()
 ```
 

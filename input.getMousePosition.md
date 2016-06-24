@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-input.getMousePosition(  )
+input.getMousePosition()
 ```
 

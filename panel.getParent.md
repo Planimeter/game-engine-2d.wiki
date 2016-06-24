@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:getParent(  )
+panel:getParent()
 ```
 

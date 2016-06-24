@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-graphics.getOpacity(  )
+graphics.getOpacity()
 ```
 

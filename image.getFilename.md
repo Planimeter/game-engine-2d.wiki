@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-image:getFilename(  )
+image:getFilename()
 ```
 

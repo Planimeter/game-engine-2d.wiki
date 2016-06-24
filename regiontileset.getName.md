@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-regiontileset:getName(  )
+regiontileset:getName()
 ```
 

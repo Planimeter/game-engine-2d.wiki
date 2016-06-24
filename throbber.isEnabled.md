@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-throbber:isEnabled(  )
+throbber:isEnabled()
 ```
 

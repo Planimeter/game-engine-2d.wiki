@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-radiobutton:getValue(  )
+radiobutton:getValue()
 ```
 

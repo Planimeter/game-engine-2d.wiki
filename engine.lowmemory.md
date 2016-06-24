@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-engine.lowmemory(  )
+engine.lowmemory()
 ```
 

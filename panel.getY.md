@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:getY(  )
+panel:getY()
 ```
 

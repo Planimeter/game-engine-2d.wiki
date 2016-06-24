@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-frame:isMovable(  )
+frame:isMovable()
 ```
 

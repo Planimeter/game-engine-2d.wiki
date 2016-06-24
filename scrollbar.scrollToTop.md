@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollbar:scrollToTop(  )
+scrollbar:scrollToTop()
 ```
 

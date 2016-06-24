@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-graphics.getViewportAspectRatio(  )
+graphics.getViewportAspectRatio()
 ```
 

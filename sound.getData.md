@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-sound:getData(  )
+sound:getData()
 ```
 

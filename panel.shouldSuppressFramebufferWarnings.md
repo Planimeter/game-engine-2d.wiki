@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:shouldSuppressFramebufferWarnings(  )
+panel:shouldSuppressFramebufferWarnings()
 ```
 

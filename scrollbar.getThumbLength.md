@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollbar:getThumbLength(  )
+scrollbar:getThumbLength()
 ```
 

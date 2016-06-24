@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-payload:dispatchToHandler(  )
+payload:dispatchToHandler()
 ```
 

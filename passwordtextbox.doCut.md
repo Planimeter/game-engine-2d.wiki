@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-passwordtextbox:doCut(  )
+passwordtextbox:doCut()
 ```
 

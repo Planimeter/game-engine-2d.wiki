@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:setZOrder(  )
+panel:setZOrder()
 ```
 

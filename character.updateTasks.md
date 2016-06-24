@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-character:updateTasks(  )
+character:updateTasks()
 ```
 

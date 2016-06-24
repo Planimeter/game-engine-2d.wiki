@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-os.getOS(  )
+os.getOS()
 ```
 

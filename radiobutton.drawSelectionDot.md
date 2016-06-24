@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-radiobutton:drawSelectionDot(  )
+radiobutton:drawSelectionDot()
 ```
 

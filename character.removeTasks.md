@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-character:removeTasks(  )
+character:removeTasks()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-slider:getMinLabel(  )
+slider:getMinLabel()
 ```
 

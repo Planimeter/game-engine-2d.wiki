@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entity:getCollisionBounds(  )
+entity:getCollisionBounds()
 ```
 

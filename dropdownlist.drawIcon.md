@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-dropdownlist:drawIcon(  )
+dropdownlist:drawIcon()
 ```
 

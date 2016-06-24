@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-dropdownlistitem:draw(  )
+dropdownlistitem:draw()
 ```
 

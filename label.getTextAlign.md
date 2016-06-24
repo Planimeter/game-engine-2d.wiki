@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-label:getTextAlign(  )
+label:getTextAlign()
 ```
 

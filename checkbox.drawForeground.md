@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-checkbox:drawForeground(  )
+checkbox:drawForeground()
 ```
 

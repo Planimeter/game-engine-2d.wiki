@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-commandbuttongroup:invalidateLayout(  )
+commandbuttongroup:invalidateLayout()
 ```
 

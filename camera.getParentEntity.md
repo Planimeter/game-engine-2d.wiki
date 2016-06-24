@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-camera.getParentEntity(  )
+camera.getParentEntity()
 ```
 

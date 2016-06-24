@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-framebuffer:draw(  )
+framebuffer:draw()
 ```
 

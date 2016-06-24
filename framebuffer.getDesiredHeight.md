@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-framebuffer:getDesiredHeight(  )
+framebuffer:getDesiredHeight()
 ```
 

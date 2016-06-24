@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:getScale(  )
+panel:getScale()
 ```
 

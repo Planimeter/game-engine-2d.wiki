@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-network.onNetworkInitializedServer(  )
+network.onNetworkInitializedServer()
 ```
 

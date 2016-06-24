@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-button:draw(  )
+button:draw()
 ```
 

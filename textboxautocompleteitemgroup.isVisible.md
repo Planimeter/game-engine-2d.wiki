@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textboxautocompleteitemgroup:isVisible(  )
+textboxautocompleteitemgroup:isVisible()
 ```
 

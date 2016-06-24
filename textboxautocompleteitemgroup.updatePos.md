@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textboxautocompleteitemgroup:updatePos(  )
+textboxautocompleteitemgroup:updatePos()
 ```
 

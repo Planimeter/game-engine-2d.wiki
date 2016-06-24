@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:getPos(  )
+panel:getPos()
 ```
 

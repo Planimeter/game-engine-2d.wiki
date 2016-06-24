@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-frame:doModal(  )
+frame:doModal()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-camera.getZoom(  )
+camera.getZoom()
 ```
 

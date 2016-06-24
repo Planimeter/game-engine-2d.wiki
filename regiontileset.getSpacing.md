@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-regiontileset:getSpacing(  )
+regiontileset:getSpacing()
 ```
 

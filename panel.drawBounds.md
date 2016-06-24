@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:drawBounds(  )
+panel:drawBounds()
 ```
 

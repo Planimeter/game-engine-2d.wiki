@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-host:isValid(  )
+host:isValid()
 ```
 

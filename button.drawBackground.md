@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-button:drawBackground(  )
+button:drawBackground()
 ```
 

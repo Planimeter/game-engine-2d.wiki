@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-graphics.getShader(  )
+graphics.getShader()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-panel:getOpacity(  )
+panel:getOpacity()
 ```
 

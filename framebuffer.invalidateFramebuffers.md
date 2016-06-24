@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-framebuffer.invalidateFramebuffers(  )
+framebuffer.invalidateFramebuffers()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-radiobuttongroup:isDisabled(  )
+radiobuttongroup:isDisabled()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-dropdownlistitemgroup:getDropDownList(  )
+dropdownlistitemgroup:getDropDownList()
 ```
 

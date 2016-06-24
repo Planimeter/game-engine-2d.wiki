@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-typelenvalues:serialize(  )
+typelenvalues:serialize()
 ```
 

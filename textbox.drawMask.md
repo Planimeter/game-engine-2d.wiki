@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textbox.drawMask(  )
+textbox.drawMask()
 ```
 

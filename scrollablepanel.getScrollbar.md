@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollablepanel:getScrollbar(  )
+scrollablepanel:getScrollbar()
 ```
 

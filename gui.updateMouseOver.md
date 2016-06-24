@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-gui.updateMouseOver(  )
+gui.updateMouseOver()
 ```
 

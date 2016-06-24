@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollbar:getRangeWindow(  )
+scrollbar:getRangeWindow()
 ```
 

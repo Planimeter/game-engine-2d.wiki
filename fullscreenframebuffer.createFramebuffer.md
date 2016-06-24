@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-fullscreenframebuffer:createFramebuffer(  )
+fullscreenframebuffer:createFramebuffer()
 ```
 

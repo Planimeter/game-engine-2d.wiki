@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-sprite:getAnimation(  )
+sprite:getAnimation()
 ```
 

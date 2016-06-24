@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-player:getName(  )
+player:getName()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-sound:play(  )
+sound:play()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-frametabpanel:invalidateLayout(  )
+frametabpanel:invalidateLayout()
 ```
 

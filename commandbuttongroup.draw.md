@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-commandbuttongroup:draw(  )
+commandbuttongroup:draw()
 ```
 

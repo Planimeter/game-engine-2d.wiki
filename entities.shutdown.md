@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entities.shutdown(  )
+entities.shutdown()
 ```
 

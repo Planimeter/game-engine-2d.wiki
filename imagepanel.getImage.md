@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-imagepanel:getImage(  )
+imagepanel:getImage()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textbox:isEditable(  )
+textbox:isEditable()
 ```
 

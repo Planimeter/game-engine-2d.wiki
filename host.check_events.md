@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-host:check_events(  )
+host:check_events()
 ```
 

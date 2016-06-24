@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-vector:length(  )
+vector:length()
 ```
 

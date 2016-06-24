@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-addon.getAddons(  )
+addon.getAddons()
 ```
 

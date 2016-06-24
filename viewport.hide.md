@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-viewport:hide(  )
+viewport:hide()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-typelenvalues:getData(  )
+typelenvalues:getData()
 ```
 

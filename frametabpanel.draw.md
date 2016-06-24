@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-frametabpanel:draw(  )
+frametabpanel:draw()
 ```
 

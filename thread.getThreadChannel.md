@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-thread.getThreadChannel(  )
+thread.getThreadChannel()
 ```
 

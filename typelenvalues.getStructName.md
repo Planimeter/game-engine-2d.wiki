@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-typelenvalues:getStructName(  )
+typelenvalues:getStructName()
 ```
 

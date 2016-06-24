@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-vector:lengthSqr(  )
+vector:lengthSqr()
 ```
 

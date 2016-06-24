@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-player:initialSpawn(  )
+player:initialSpawn()
 ```
 

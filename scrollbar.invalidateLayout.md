@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollbar:invalidateLayout(  )
+scrollbar:invalidateLayout()
 ```
 

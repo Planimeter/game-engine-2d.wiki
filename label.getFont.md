@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-label:getFont(  )
+label:getFont()
 ```
 

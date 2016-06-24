@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-graphics.getPixelScale(  )
+graphics.getPixelScale()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-typelenvalues:deserialize(  )
+typelenvalues:deserialize()
 ```
 

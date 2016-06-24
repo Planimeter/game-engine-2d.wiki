@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-textbox:onLostFocus(  )
+textbox:onLostFocus()
 ```
 

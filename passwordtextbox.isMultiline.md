@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-passwordtextbox:isMultiline(  )
+passwordtextbox:isMultiline()
 ```
 

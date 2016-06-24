@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-engine.getArguments(  )
+engine.getArguments()
 ```
 

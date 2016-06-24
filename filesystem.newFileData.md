@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-filesystem.newFileData( , ... )
+filesystem.newFileData()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-regionlayer:getX(  )
+regionlayer:getX()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-radiobutton:isSelected(  )
+radiobutton:isSelected()
 ```
 

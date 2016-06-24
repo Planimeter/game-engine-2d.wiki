@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-sprite:getHeight(  )
+sprite:getHeight()
 ```
 

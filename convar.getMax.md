@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-convar:getMax(  )
+convar:getMax()
 ```
 

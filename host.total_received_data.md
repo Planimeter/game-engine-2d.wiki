@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-host:total_received_data(  )
+host:total_received_data()
 ```
 

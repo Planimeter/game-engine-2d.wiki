@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-character:move(  )
+character:move()
 ```
 

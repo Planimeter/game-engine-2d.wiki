@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-framebuffer:getDesiredWidth(  )
+framebuffer:getDesiredWidth()
 ```
 

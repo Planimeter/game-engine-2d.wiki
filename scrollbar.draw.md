@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-scrollbar:draw(  )
+scrollbar:draw()
 ```
 

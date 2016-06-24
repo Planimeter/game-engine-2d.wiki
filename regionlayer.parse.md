@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-regionlayer:parse(  )
+regionlayer:parse()
 ```
 

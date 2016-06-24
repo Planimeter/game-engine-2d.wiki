@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-payload:getPeer(  )
+payload:getPeer()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-region:getEntities(  )
+region:getEntities()
 ```
 

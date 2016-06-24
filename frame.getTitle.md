@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-frame:getTitle(  )
+frame:getTitle()
 ```
 

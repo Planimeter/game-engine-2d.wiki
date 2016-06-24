@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-sprite:getEvents(  )
+sprite:getEvents()
 ```
 

@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-passwordtextbox:doCopy(  )
+passwordtextbox:doCopy()
 ```
 

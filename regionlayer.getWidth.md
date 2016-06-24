@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-regionlayer:getWidth(  )
+regionlayer:getWidth()
 ```
 

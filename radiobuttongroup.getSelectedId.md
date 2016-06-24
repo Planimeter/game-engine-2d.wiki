@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-radiobuttongroup:getSelectedId(  )
+radiobuttongroup:getSelectedId()
 ```
 

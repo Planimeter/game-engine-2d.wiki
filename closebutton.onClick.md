@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-closebutton:onClick(  )
+closebutton:onClick()
 ```
 

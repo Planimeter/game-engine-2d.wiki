@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-frame:onMouseLeave(  )
+frame:onMouseLeave()
 ```
 

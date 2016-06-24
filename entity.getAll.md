@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-entity.getAll(  )
+entity.getAll()
 ```
 

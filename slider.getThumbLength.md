@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-slider:getThumbLength(  )
+slider:getThumbLength()
 ```
 

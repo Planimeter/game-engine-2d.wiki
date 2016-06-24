@@ -5,6 +5,6 @@ Usage
 -----
 
 ```lua
-sprite:getWidth(  )
+sprite:getWidth()
 ```
 
