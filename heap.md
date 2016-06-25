@@ -3,11 +3,6 @@ heap
 
 Binary heap library
 
-Constructor
------------
-
-* [`heap()`](heap.heap)
-
 Methods
 -------
 
