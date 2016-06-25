@@ -1,4 +1,4 @@
-update()
+update() <small class="pull-right">*Shared*</small>
 ========
 
 Source
