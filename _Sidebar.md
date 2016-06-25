@@ -8,7 +8,6 @@
 * [onPlayerChat](onPlayerChat)
 * [onPlayerConnect](onPlayerConnect)
 * [onPlayerDisconnect](onPlayerDisconnect)
-* [onPlayerGotItem](onPlayerGotItem)
 * [onPlayerInitialSpawn](onPlayerInitialSpawn)
 * [onPlayerSay](onPlayerSay)
 * [onPlayerSpawn](onPlayerSpawn)
