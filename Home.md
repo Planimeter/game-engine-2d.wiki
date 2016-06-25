@@ -17,5 +17,5 @@ published here.
 If you'd like to hack on the Grid engine, you can always find the latest version
 of the engine [here on GitHub.](https://github.com/Planimeter/grid-sdk)
 
-For other [Planimeter](http://planimeter.github.io) projects, see our
+For other [Planimeter](http://www.planimeter.org) projects, see our
 [organization page.](https://github.com/Planimeter)
