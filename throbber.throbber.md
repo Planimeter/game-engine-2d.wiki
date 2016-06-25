@@ -1,5 +1,5 @@
-throbber()
-==========
+gui.throbber()
+==============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-throbber( parent, name, image )
+gui.throbber( parent, name, image )
 ```
 
 Parameters

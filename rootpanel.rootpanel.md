@@ -1,5 +1,5 @@
-rootpanel()
-===========
+gui.rootpanel()
+===============
 
 Source
 ------
@@ -10,6 +10,6 @@ Usage
 -----
 
 ```lua
-rootpanel()
+gui.rootpanel()
 ```
 

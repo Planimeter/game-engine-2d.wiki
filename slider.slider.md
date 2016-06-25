@@ -1,5 +1,5 @@
-slider()
-========
+gui.slider()
+============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-slider( parent, name )
+gui.slider( parent, name )
 ```
 
 Parameters

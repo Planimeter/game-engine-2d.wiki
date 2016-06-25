@@ -1,5 +1,5 @@
-scrollbar()
-===========
+gui.scrollbar()
+===============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-scrollbar( parent, name )
+gui.scrollbar( parent, name )
 ```
 
 Parameters

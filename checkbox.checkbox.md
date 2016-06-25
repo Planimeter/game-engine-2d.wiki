@@ -1,5 +1,5 @@
-checkbox()
-==========
+gui.checkbox()
+==============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-checkbox( parent, name, text )
+gui.checkbox( parent, name, text )
 ```
 
 Parameters

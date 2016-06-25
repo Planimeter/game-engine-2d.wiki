@@ -1,5 +1,5 @@
-dropdownlist()
-==============
+gui.dropdownlist()
+==================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-dropdownlist( parent, name )
+gui.dropdownlist( parent, name )
 ```
 
 Parameters

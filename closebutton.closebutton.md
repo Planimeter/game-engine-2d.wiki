@@ -1,5 +1,5 @@
-closebutton()
-=============
+gui.closebutton()
+=================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-closebutton( parent, name )
+gui.closebutton( parent, name )
 ```
 
 Parameters

@@ -1,5 +1,5 @@
-panel()
-=======
+gui.panel()
+===========
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-panel( parent, name )
+gui.panel( parent, name )
 ```
 
 Parameters

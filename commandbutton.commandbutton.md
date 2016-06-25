@@ -1,5 +1,5 @@
-commandbutton()
-===============
+gui.commandbutton()
+===================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-commandbutton( parent, name, text )
+gui.commandbutton( parent, name, text )
 ```
 
 Parameters

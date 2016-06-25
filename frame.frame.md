@@ -1,5 +1,5 @@
-frame()
-=======
+gui.frame()
+===========
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-frame( parent, name, title )
+gui.frame( parent, name, title )
 ```
 
 Parameters

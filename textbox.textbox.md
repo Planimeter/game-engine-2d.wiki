@@ -1,5 +1,5 @@
-textbox()
-=========
+gui.textbox()
+=============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-textbox( parent, name, placeholder )
+gui.textbox( parent, name, placeholder )
 ```
 
 Parameters

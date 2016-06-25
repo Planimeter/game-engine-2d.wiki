@@ -1,5 +1,5 @@
-textboxautocompleteitemgroup()
-==============================
+gui.textboxautocompleteitemgroup()
+==================================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-textboxautocompleteitemgroup( parent, name )
+gui.textboxautocompleteitemgroup( parent, name )
 ```
 
 Parameters

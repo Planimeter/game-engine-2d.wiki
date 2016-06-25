@@ -1,5 +1,5 @@
-frametabgroup()
-===============
+gui.frametabgroup()
+===================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-frametabgroup( parent, name )
+gui.frametabgroup( parent, name )
 ```
 
 Parameters

@@ -1,5 +1,5 @@
-passwordtextbox()
-=================
+gui.passwordtextbox()
+=====================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-passwordtextbox( parent, name, placeholder )
+gui.passwordtextbox( parent, name, placeholder )
 ```
 
 Parameters

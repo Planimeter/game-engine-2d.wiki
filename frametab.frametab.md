@@ -1,5 +1,5 @@
-frametab()
-==========
+gui.frametab()
+==============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-frametab( parent, name, text )
+gui.frametab( parent, name, text )
 ```
 
 Parameters

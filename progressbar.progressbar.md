@@ -1,5 +1,5 @@
-progressbar()
-=============
+gui.progressbar()
+=================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-progressbar( parent, name )
+gui.progressbar( parent, name )
 ```
 
 Parameters

@@ -1,5 +1,5 @@
-tabbedframe()
-=============
+gui.tabbedframe()
+=================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-tabbedframe( parent, name, title )
+gui.tabbedframe( parent, name, title )
 ```
 
 Parameters

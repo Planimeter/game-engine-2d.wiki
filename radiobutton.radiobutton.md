@@ -1,5 +1,5 @@
-radiobutton()
-=============
+gui.radiobutton()
+=================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-radiobutton( parent, name, text )
+gui.radiobutton( parent, name, text )
 ```
 
 Parameters

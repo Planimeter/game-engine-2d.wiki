@@ -1,5 +1,5 @@
-frametabpanels()
-================
+gui.frametabpanels()
+====================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-frametabpanels( parent, name, text )
+gui.frametabpanels( parent, name, text )
 ```
 
 Parameters

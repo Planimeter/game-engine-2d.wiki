@@ -1,5 +1,5 @@
-imagepanel()
-============
+gui.imagepanel()
+================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-imagepanel( parent, name, image )
+gui.imagepanel( parent, name, image )
 ```
 
 Parameters

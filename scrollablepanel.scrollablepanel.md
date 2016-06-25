@@ -1,5 +1,5 @@
-scrollablepanel()
-=================
+gui.scrollablepanel()
+=====================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-scrollablepanel( parent, name )
+gui.scrollablepanel( parent, name )
 ```
 
 Parameters

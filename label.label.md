@@ -1,5 +1,5 @@
-label()
-=======
+gui.label()
+===========
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-label( parent, name, text )
+gui.label( parent, name, text )
 ```
 
 Parameters

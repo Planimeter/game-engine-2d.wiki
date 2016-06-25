@@ -1,5 +1,5 @@
-commandbuttongroup()
-====================
+gui.commandbuttongroup()
+========================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-commandbuttongroup( parent, name )
+gui.commandbuttongroup( parent, name )
 ```
 
 Parameters

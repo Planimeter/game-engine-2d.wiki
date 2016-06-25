@@ -1,5 +1,5 @@
-button()
-========
+gui.button()
+============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-button( parent, name, text )
+gui.button( parent, name, text )
 ```
 
 Parameters

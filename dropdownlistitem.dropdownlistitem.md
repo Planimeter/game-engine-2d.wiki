@@ -1,5 +1,5 @@
-dropdownlistitem()
-==================
+gui.dropdownlistitem()
+======================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-dropdownlistitem( name, text )
+gui.dropdownlistitem( name, text )
 ```
 
 Parameters

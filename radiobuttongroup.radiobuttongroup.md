@@ -1,5 +1,5 @@
-radiobuttongroup()
-==================
+gui.radiobuttongroup()
+======================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-radiobuttongroup( parent, name )
+gui.radiobuttongroup( parent, name )
 ```
 
 Parameters

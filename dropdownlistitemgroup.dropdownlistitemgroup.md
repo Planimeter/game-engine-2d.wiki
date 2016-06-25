@@ -1,5 +1,5 @@
-dropdownlistitemgroup()
-=======================
+gui.dropdownlistitemgroup()
+===========================
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-dropdownlistitemgroup( parent, name )
+gui.dropdownlistitemgroup( parent, name )
 ```
 
 Parameters
