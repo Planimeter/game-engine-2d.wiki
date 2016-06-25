@@ -6,7 +6,7 @@ Command Button class
 Constructor
 -----------
 
-* [`gui.commandbutton()`](gui.commandbutton)
+* [`gui.commandbutton()`](commandbutton.commandbutton)
 
 Methods
 -------

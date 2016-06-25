@@ -6,7 +6,7 @@ Frame class
 Constructor
 -----------
 
-* [`gui.frame()`](gui.frame)
+* [`gui.frame()`](frame.frame)
 
 Methods
 -------

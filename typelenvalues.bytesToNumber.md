@@ -4,7 +4,7 @@ typelenvalues.bytesToNumber()
 Source
 ------
 
-[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/typelenvalues.lua)
+[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/typelenvalues.lua#L14)
 
 Usage
 -----

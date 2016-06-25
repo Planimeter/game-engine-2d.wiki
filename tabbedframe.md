@@ -6,7 +6,7 @@ Tabbed Frame class
 Constructor
 -----------
 
-* [`gui.tabbedframe()`](gui.tabbedframe)
+* [`gui.tabbedframe()`](tabbedframe.tabbedframe)
 
 Methods
 -------

@@ -6,7 +6,7 @@ Drop-Down List Item Group class
 Constructor
 -----------
 
-* [`gui.dropdownlistitemgroup()`](gui.dropdownlistitemgroup)
+* [`gui.dropdownlistitemgroup()`](dropdownlistitemgroup.dropdownlistitemgroup)
 
 Methods
 -------

@@ -4,7 +4,7 @@ string.utf8lower()
 Source
 ------
 
-[`public/utf8.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/public/utf8.lua)
+[`public/utf8.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/public/utf8.lua#L279)
 
 Usage
 -----

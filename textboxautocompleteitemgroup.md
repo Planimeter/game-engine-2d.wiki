@@ -6,7 +6,7 @@ Text Box Autocomplete Item Group class
 Constructor
 -----------
 
-* [`gui.textboxautocompleteitemgroup()`](gui.textboxautocompleteitemgroup)
+* [`gui.textboxautocompleteitemgroup()`](textboxautocompleteitemgroup.textboxautocompleteitemgroup)
 
 Methods
 -------

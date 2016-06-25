@@ -6,7 +6,7 @@ Scrollbar class
 Constructor
 -----------
 
-* [`gui.scrollbar()`](gui.scrollbar)
+* [`gui.scrollbar()`](scrollbar.scrollbar)
 
 Methods
 -------

@@ -11,7 +11,7 @@ Class Methods
 Constructor
 -----------
 
-* [`gui.imagepanel()`](gui.imagepanel)
+* [`gui.imagepanel()`](imagepanel.imagepanel)
 
 Methods
 -------

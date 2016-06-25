@@ -6,7 +6,7 @@ Scrollable Panel class
 Constructor
 -----------
 
-* [`gui.scrollablepanel()`](gui.scrollablepanel)
+* [`gui.scrollablepanel()`](scrollablepanel.scrollablepanel)
 
 Methods
 -------

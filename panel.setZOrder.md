@@ -4,7 +4,7 @@ panel:setZOrder()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/panel.lua)
+[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/panel.lua#L595)
 
 Usage
 -----

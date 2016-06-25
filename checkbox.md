@@ -6,7 +6,7 @@ Checkbox class
 Constructor
 -----------
 
-* [`gui.checkbox()`](gui.checkbox)
+* [`gui.checkbox()`](checkbox.checkbox)
 
 Methods
 -------

@@ -6,7 +6,7 @@ Viewport Panel class
 Constructor
 -----------
 
-* [`gui.viewport()`](gui.viewport)
+* [`gui.viewport()`](viewport.viewport)
 
 Methods
 -------

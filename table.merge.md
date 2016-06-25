@@ -4,7 +4,7 @@ table.merge()
 Source
 ------
 
-[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/tablib.lua)
+[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/tablib.lua#L139)
 
 Usage
 -----

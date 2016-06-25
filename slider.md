@@ -6,7 +6,7 @@ Slider class
 Constructor
 -----------
 
-* [`gui.slider()`](gui.slider)
+* [`gui.slider()`](slider.slider)
 
 Methods
 -------

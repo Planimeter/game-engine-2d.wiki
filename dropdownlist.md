@@ -6,7 +6,7 @@ Drop-Down List class
 Constructor
 -----------
 
-* [`gui.dropdownlist()`](gui.dropdownlist)
+* [`gui.dropdownlist()`](dropdownlist.dropdownlist)
 
 Methods
 -------

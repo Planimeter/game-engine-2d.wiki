@@ -6,7 +6,7 @@ Throbber class
 Constructor
 -----------
 
-* [`gui.throbber()`](gui.throbber)
+* [`gui.throbber()`](throbber.throbber)
 
 Methods
 -------

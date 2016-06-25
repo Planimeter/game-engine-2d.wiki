@@ -6,7 +6,7 @@ Frame Tab Panel class
 Constructor
 -----------
 
-* [`gui.frametabpanel()`](gui.frametabpanel)
+* [`gui.frametabpanel()`](frametabpanel.frametabpanel)
 
 Methods
 -------

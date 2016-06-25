@@ -6,7 +6,7 @@ Root Panel class
 Constructor
 -----------
 
-* [`gui.rootpanel()`](gui.rootpanel)
+* [`gui.rootpanel()`](rootpanel.rootpanel)
 
 Methods
 -------

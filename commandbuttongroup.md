@@ -6,7 +6,7 @@ Command Button Group class
 Constructor
 -----------
 
-* [`gui.commandbuttongroup()`](gui.commandbuttongroup)
+* [`gui.commandbuttongroup()`](commandbuttongroup.commandbuttongroup)
 
 Methods
 -------

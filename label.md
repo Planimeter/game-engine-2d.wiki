@@ -6,7 +6,7 @@ Label class
 Constructor
 -----------
 
-* [`gui.label()`](gui.label)
+* [`gui.label()`](label.label)
 
 Methods
 -------

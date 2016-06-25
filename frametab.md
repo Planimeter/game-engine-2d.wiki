@@ -6,7 +6,7 @@ Frame Tab class
 Constructor
 -----------
 
-* [`gui.frametab()`](gui.frametab)
+* [`gui.frametab()`](frametab.frametab)
 
 Methods
 -------

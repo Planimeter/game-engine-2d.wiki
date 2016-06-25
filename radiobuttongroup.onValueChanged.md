@@ -4,7 +4,7 @@ radiobuttongroup:onValueChanged()
 Source
 ------
 
-[`engine/client/gui/radiobuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/radiobuttongroup.lua)
+[`engine/client/gui/radiobuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/radiobuttongroup.lua#L86)
 
 Usage
 -----

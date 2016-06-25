@@ -6,7 +6,7 @@ Close Button class
 Constructor
 -----------
 
-* [`gui.closebutton()`](gui.closebutton)
+* [`gui.closebutton()`](closebutton.closebutton)
 
 Methods
 -------

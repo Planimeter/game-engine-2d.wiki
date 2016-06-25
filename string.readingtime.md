@@ -4,7 +4,7 @@ string.readingtime()
 Source
 ------
 
-[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/strlib.lua)
+[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/strlib.lua#L78)
 
 Usage
 -----

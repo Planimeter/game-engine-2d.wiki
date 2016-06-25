@@ -6,7 +6,7 @@ Button class
 Constructor
 -----------
 
-* [`gui.button()`](gui.button)
+* [`gui.button()`](button.button)
 
 Methods
 -------

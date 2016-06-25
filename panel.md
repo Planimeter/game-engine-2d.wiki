@@ -11,7 +11,7 @@ Class Methods
 Constructor
 -----------
 
-* [`gui.panel()`](gui.panel)
+* [`gui.panel()`](panel.panel)
 
 Methods
 -------

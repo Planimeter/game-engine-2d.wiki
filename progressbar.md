@@ -6,7 +6,7 @@ Progress Bar class
 Constructor
 -----------
 
-* [`gui.progressbar()`](gui.progressbar)
+* [`gui.progressbar()`](progressbar.progressbar)
 
 Methods
 -------

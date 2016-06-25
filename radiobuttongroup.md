@@ -6,7 +6,7 @@ Radio Button Group class
 Constructor
 -----------
 
-* [`gui.radiobuttongroup()`](gui.radiobuttongroup)
+* [`gui.radiobuttongroup()`](radiobuttongroup.radiobuttongroup)
 
 Methods
 -------

@@ -6,7 +6,7 @@ Password Text Box class
 Constructor
 -----------
 
-* [`gui.passwordtextbox()`](gui.passwordtextbox)
+* [`gui.passwordtextbox()`](passwordtextbox.passwordtextbox)
 
 Methods
 -------

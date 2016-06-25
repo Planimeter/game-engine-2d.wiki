@@ -6,7 +6,7 @@ Drop-Down List Item class
 Constructor
 -----------
 
-* [`gui.dropdownlistitem()`](gui.dropdownlistitem)
+* [`gui.dropdownlistitem()`](dropdownlistitem.dropdownlistitem)
 
 Methods
 -------

@@ -11,7 +11,7 @@ Class Methods
 Constructor
 -----------
 
-* [`gui.textbox()`](gui.textbox)
+* [`gui.textbox()`](textbox.textbox)
 
 Methods
 -------
