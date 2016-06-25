@@ -1,6 +1,11 @@
 heap:insert()
 =============
 
+Source
+------
+
+[`engine/shared/heaplib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/heaplib.lua)
+
 Usage
 -----
 

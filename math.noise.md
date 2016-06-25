@@ -1,6 +1,11 @@
 math.noise()
 ============
 
+Source
+------
+
+[`[string "wrap_Math.lua"]`](https://github.com/Planimeter/grid-sdk/blob/master/src/[string "wrap_Math.lua"])
+
 Usage
 -----
 

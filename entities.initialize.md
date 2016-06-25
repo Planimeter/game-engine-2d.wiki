@@ -1,6 +1,11 @@
 entities.initialize()
 =====================
 
+Source
+------
+
+[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/init.lua)
+
 Usage
 -----
 
