@@ -4,7 +4,7 @@ closebutton:draw()
 Source
 ------
 
-[`engine/client/gui/closebutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/closebutton.lua)
+[`engine/client/gui/closebutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/closebutton.lua#L20)
 
 Usage
 -----

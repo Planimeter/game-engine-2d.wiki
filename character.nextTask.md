@@ -4,7 +4,7 @@ character:nextTask()
 Source
 ------
 
-[`engine/shared/entities/character.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/character.lua)
+[`engine/shared/entities/character.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/character.lua#L124)
 
 Usage
 -----

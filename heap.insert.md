@@ -4,7 +4,7 @@ heap:insert()
 Source
 ------
 
-[`engine/shared/heaplib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/heaplib.lua)
+[`engine/shared/heaplib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/heaplib.lua#L25)
 
 Usage
 -----

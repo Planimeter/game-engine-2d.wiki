@@ -4,7 +4,7 @@ checkbox:drawForeground()
 Source
 ------
 
-[`engine/client/gui/checkbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/checkbox.lua)
+[`engine/client/gui/checkbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/checkbox.lua#L43)
 
 Usage
 -----

@@ -4,7 +4,7 @@ networkvar()
 Source
 ------
 
-[`engine/shared/entities/networkvar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/networkvar.lua)
+[`engine/shared/entities/networkvar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/networkvar.lua#L9)
 
 Usage
 -----

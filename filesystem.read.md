@@ -4,7 +4,7 @@ filesystem.read()
 Source
 ------
 
-[`engine/shared/filesystem.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/filesystem.lua)
+[`engine/shared/filesystem.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/filesystem.lua#L51)
 
 Usage
 -----

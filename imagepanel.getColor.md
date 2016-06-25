@@ -4,7 +4,7 @@ imagepanel:getColor()
 Source
 ------
 
-[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/imagepanel.lua)
+[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/imagepanel.lua#L58)
 
 Usage
 -----

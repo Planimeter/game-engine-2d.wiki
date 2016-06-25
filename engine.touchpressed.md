@@ -4,7 +4,7 @@ engine.touchpressed()
 Source
 ------
 
-[`engine/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/init.lua)
+[`engine/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/init.lua#L320)
 
 Usage
 -----

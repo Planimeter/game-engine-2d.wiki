@@ -4,7 +4,7 @@ camera.setMaxZoom()
 Source
 ------
 
-[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/camera.lua)
+[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/camera.lua#L191)
 
 Usage
 -----

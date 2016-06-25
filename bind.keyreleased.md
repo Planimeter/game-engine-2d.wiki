@@ -4,7 +4,7 @@ bind.keyreleased()
 Source
 ------
 
-[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/bind.lua)
+[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/bind.lua#L116)
 
 Usage
 -----

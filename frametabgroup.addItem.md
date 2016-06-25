@@ -4,7 +4,7 @@ frametabgroup:addItem()
 Source
 ------
 
-[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/frametabgroup.lua)
+[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/frametabgroup.lua#L26)
 
 Usage
 -----

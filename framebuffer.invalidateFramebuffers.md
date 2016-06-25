@@ -4,7 +4,7 @@ framebuffer.invalidateFramebuffers()
 Source
 ------
 
-[`engine/client/framebuffer.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/framebuffer.lua)
+[`engine/client/framebuffer.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/framebuffer.lua#L16)
 
 Usage
 -----

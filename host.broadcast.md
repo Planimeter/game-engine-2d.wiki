@@ -4,7 +4,7 @@ host:broadcast()
 Source
 ------
 
-[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/server/network/host.lua)
+[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/server/network/host.lua#L49)
 
 Usage
 -----

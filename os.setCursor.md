@@ -4,7 +4,7 @@ os.setCursor()
 Source
 ------
 
-[`engine/shared/oslib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/oslib.lua)
+[`engine/shared/oslib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/oslib.lua#L45)
 
 Usage
 -----

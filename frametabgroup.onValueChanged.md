@@ -4,7 +4,7 @@ frametabgroup:onValueChanged()
 Source
 ------
 
-[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/frametabgroup.lua)
+[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/frametabgroup.lua#L57)
 
 Usage
 -----

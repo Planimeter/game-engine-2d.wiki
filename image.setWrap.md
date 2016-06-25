@@ -4,7 +4,7 @@ image:setWrap()
 Source
 ------
 
-[`engine/client/image.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/image.lua)
+[`engine/client/image.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/image.lua#L133)
 
 Usage
 -----

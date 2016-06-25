@@ -4,7 +4,7 @@ hook.set()
 Source
 ------
 
-[`engine/shared/hook.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/hook.lua)
+[`engine/shared/hook.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/hook.lua#L43)
 
 Usage
 -----
