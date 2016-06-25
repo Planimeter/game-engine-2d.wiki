@@ -1,0 +1,9 @@
+quit()
+======
+
+Source
+------
+
+[`game/server/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/server/init.lua#L37)
+
+*This article is a stub. You can help Planimeter by expanding it.*

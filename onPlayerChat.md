@@ -1,21 +1,18 @@
-onPlayerChat <small class="pull-right">*Shared*</small>
-============
+onPlayerChat() <small class="pull-right">*Shared*</small>
+==============
 
 The **onPlayerChat** callback is ran when a player says something, either with
 the <kbd>say</kbd> console command, or in the chat HUD element.
-<br>
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    <p>
-      **Location:** `src/game/init.lua`
-    </p>
-  </div>
 
-  | Name      | Type   | Description      |
-  | --------- | ------ | ---------------- |
-  | `player`  | player | Player who spoke |
-  | `message` | string | Chat message     |
-</div>
+Source
+------
+
+[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/client/init.lua#L63)
+
+Parameters
+----------
+
+| Name      | Type   | Description      |
+| --------- | ------ | ---------------- |
+| `player`  | player | Player who spoke |
+| `message` | string | Chat message     |
