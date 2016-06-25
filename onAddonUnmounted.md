@@ -1,14 +1,16 @@
-onAddonUnmounted <small class="pull-right">*Shared*</small>
-==============
+onAddonUnmounted() <small class="pull-right">*Shared*</small>
+==================
 
 The **onAddonUnmounted** callback is ran when an addon is unmounted by using [`addon.unmount()`](addon.unmount).
-<br>
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
 
-  | Name    | Type   | Description              |
-  | ------- | ------ | ------------------------ |
-  | `addon` | string | Addon that was unmounted |
-</div>
+Source
+------
+
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/init.lua#L43)
+
+Parameters
+----------
+
+| Name    | Type   | Description              |
+| ------- | ------ | ------------------------ |
+| `addon` | string | Addon that was unmounted |

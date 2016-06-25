@@ -13,5 +13,4 @@ Usage
 host:total_sent_data()
 ```
 
-
 *This article is a stub. You can help Planimeter by expanding it.*

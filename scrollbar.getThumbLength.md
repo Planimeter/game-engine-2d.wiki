@@ -13,5 +13,4 @@ Usage
 scrollbar:getThumbLength()
 ```
 
-
 *This article is a stub. You can help Planimeter by expanding it.*

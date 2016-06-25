@@ -1,19 +1,16 @@
-onPlayerConnect <small class="pull-right">*Shared*</small>
-===============
+onPlayerConnect() <small class="pull-right">*Shared*</small>
+=================
 
 The **onPlayerConnect** callback is ran when a player connects.
-<br>
-<div class="card">
-  <div class="card-header">
-    Parameters
-  </div>
-  <div class="card-block">
-    <p>
-      **Location:** `src/game/init.lua`
-    </p>
-  </div>
 
-  | Name      | Type   | Description          |
-  | --------- | ------ | -------------------- |
-  | `player`  | player | Player who connected |
-</div>
+Source
+------
+
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/init.lua#L49)
+
+Parameters
+----------
+
+| Name      | Type   | Description          |
+| --------- | ------ | -------------------- |
+| `player`  | player | Player who connected |

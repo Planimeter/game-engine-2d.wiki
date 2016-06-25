@@ -13,5 +13,4 @@ Usage
 host:service_time()
 ```
 
-
 *This article is a stub. You can help Planimeter by expanding it.*

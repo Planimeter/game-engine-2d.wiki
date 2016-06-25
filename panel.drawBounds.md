@@ -13,5 +13,4 @@ Usage
 panel:drawBounds()
 ```
 
-
 *This article is a stub. You can help Planimeter by expanding it.*
