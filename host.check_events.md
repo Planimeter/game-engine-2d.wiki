@@ -13,3 +13,5 @@ Usage
 host:check_events()
 ```
 
+
+This article is a stub. You can help Planimeter by expanding it.

@@ -13,3 +13,5 @@ Usage
 player:getViewportBounds()
 ```
 
+
+This article is a stub. You can help Planimeter by expanding it.

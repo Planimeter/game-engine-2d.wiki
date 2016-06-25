@@ -1,5 +1,5 @@
-viewport()
-==========
+gui.viewport()
+==============
 
 Source
 ------
@@ -10,7 +10,7 @@ Usage
 -----
 
 ```lua
-viewport( parent )
+gui.viewport( parent )
 ```
 
 Parameters
@@ -20,3 +20,5 @@ Parameters
 | ---- | ---- | ----------- |
 | `parent` | ??? | ??? |
 
+
+This article is a stub. You can help Planimeter by expanding it.

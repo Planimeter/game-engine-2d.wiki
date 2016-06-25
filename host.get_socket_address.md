@@ -13,3 +13,5 @@ Usage
 host:get_socket_address()
 ```
 
+
+This article is a stub. You can help Planimeter by expanding it.

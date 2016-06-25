@@ -13,3 +13,5 @@ Usage
 textbox:isEditable()
 ```
 
+
+This article is a stub. You can help Planimeter by expanding it.
