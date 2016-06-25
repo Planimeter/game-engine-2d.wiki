@@ -22,4 +22,4 @@ Parameters
 | `multiplicative` | ??? | ??? |
 
 
-This article is a stub. You can help Planimeter by expanding it.
+*This article is a stub. You can help Planimeter by expanding it.*
