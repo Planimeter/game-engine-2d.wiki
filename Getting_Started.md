@@ -16,6 +16,6 @@ To run Grid in development mode, double click on `debug game.cmd` in Windows, or
 Start a Multiplayer Game
 ------------------------
 
-In development mode, the console should automatically open on load. In the console, type `region ` (with a space at the end) and a list of playable regions should autocomplete. Tab over to one, hit enter to select, and then enter again to start a game. While in-game, you can do most of your development and see assets and code live reload.
+In the console, type `region ` (with a space at the end) and select a region to start a game in. While in-game, you can do most of your development and see assets and code live reload.
 
 *This article is a stub. You can help Planimeter by expanding it.*
