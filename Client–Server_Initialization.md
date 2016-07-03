@@ -1,3 +1,6 @@
+Client–Server Initialization
+============================
+
 <div class="alert alert-info">
   **HC SVNT DRACONES**  
   This article outlines engine-level behavior. The following information is best
