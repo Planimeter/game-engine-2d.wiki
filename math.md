@@ -10,6 +10,7 @@ Methods
 * [`math.clamp()`](math.clamp)
 * [`math.gcd()`](math.gcd)
 * [`math.lerp()`](math.lerp)
+* [`math.nearestmultiple()`](math.nearestmultiple)
 * [`math.nearestpow2()`](math.nearestpow2)
 * [`math.noise()`](math.noise)
 * [`math.pointinrectangle()`](math.pointinrectangle)

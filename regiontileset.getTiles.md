@@ -4,7 +4,7 @@ regiontileset:getTiles()
 Source
 ------
 
-[`engine/shared/region/tileset.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/region/tileset.lua#L47)
+[`engine/shared/region/tileset.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/region/tileset.lua#L58)
 
 Usage
 -----

@@ -4,7 +4,7 @@ label:getText()
 Source
 ------
 
-[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/label.lua#L43)
+[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/label.lua#L47)
 
 Usage
 -----

@@ -4,7 +4,7 @@ label:getTextAlign()
 Source
 ------
 
-[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/label.lua#L47)
+[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/label.lua#L51)
 
 Usage
 -----

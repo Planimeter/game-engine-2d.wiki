@@ -4,7 +4,7 @@ math.pointinrectangle()
 Source
 ------
 
-[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/mathlib.lua#L51)
+[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/mathlib.lua#L52)
 
 Usage
 -----

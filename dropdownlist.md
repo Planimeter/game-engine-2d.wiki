@@ -18,6 +18,7 @@ Methods
 * [`dropdownlist:drawIcon()`](dropdownlist.drawIcon)
 * [`dropdownlist:drawText()`](dropdownlist.drawText)
 * [`dropdownlist:getListItemGroup()`](dropdownlist.getListItemGroup)
+* [`dropdownlist:getValue()`](dropdownlist.getValue)
 * [`dropdownlist:invalidate()`](dropdownlist.invalidate)
 * [`dropdownlist:invalidateLayout()`](dropdownlist.invalidateLayout)
 * [`dropdownlist:isActive()`](dropdownlist.isActive)

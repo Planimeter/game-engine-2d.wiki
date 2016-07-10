@@ -4,7 +4,7 @@ textbox:wheelmoved()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/textbox.lua#L801)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/textbox.lua#L799)
 
 Usage
 -----

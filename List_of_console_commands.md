@@ -4,13 +4,11 @@ List of console commands
 | Name | Description |
 | ---- | ----------- |
 | +back | Start moving player backward |
-| +cartographer | Opens the cartographer |
 | +forward | Start moving player forward |
 | +gamemenu | Opens the gamemenu |
 | +left | Start moving player left |
 | +right | Start moving player right |
 | -back | Stop moving player backward |
-| -cartographer | Closes the cartographer |
 | -forward | Stop moving player forward |
 | -gamemenu | Closes the gamemenu |
 | -left | Stop moving player left |

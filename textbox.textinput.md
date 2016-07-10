@@ -4,7 +4,7 @@ textbox:textinput()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/textbox.lua#L770)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/textbox.lua#L768)
 
 Usage
 -----
