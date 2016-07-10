@@ -78,13 +78,6 @@ playerMove
 | ---- | ---- |
 | `position` | `vector` |
 
-playerPickup
-------------
-
-| Name | Type |
-| ---- | ---- |
-| `item` | `entity` |
-
 sayText
 -------
 
