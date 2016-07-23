@@ -3,7 +3,7 @@ Project Structure
 
 ```
 .
-├── cfg                     -- Default configuration files
+├── cfg                     -- **Default configuration files**
 ├── common                  -- Common classes
 ├── engine                  -- Engine code
 │   ├── client              -- Client engine interface
@@ -21,7 +21,7 @@ Project Structure
 │       └── socket          -- Threaded LuaSec interfaces
 │           ├── http        -- Asynchronous HTTP interface
 │           └── https       -- Asynchronous HTTPS interface
-├── fonts                   -- Fonts
+├── fonts                   -- **Fonts**
 ├── game                    -- **Game code**
 │   ├── client              -- **Client game interface**
 │   │   └── gui             -- **Game user-interface library**
@@ -29,17 +29,17 @@ Project Structure
 │   ├── server              -- **Server game interface**
 │   └── shared              -- **Shared game interface**
 │       └── entities        -- **Shared game entity code**
-├── images                  -- Images
-│   ├── entities            -- Entity sprites and spritesheets
-│   ├── gui                 -- User-interface images
-│   └── tilesets            -- Region tilesets
+├── images                  -- **Images**
+│   ├── entities            -- **Entity sprites and spritesheets**
+│   ├── gui                 -- **User-interface images**
+│   └── tilesets            -- **Region tilesets**
 ├── public                  -- Public libraries
-├── regions                 -- Regions
-├── schemes                 -- User-interface stylesheets
+├── regions                 -- **Regions**
+├── schemes                 -- **User-interface stylesheets**
 ├── scripts                 -- Developer scripts
 │   └── test                -- Test scripts
-├── shaders                 -- Shaders
-└── sounds                  -- Sounds
+├── shaders                 -- **Shaders**
+└── sounds                  -- **Sounds**
 
 37 directories
 ```
