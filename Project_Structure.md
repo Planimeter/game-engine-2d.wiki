@@ -17,10 +17,7 @@ Project Structure
 │       ├── entities        -- Shared engine entity code
 │       ├── network         -- Shared network interface
 │       ├── path            -- Path interface
-│       ├── region          -- Region interface
-│       └── socket          -- Threaded LuaSec interfaces
-│           ├── http        -- Asynchronous HTTP interface
-│           └── https       -- Asynchronous HTTPS interface
+│       └── region          -- Region interface
 ├── fonts                   -- **Fonts**
 ├── game                    -- **Game code**
 │   ├── client              -- **Client game interface**
@@ -41,5 +38,5 @@ Project Structure
 ├── shaders                 -- **Shaders**
 └── sounds                  -- **Sounds**
 
-37 directories
+34 directories
 ```
