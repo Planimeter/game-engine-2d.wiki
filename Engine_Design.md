@@ -25,3 +25,8 @@ configuration file
 
 * Grid adds common game development classes with
 [common](https://github.com/Planimeter/common)
+
+Project Structure
+-----------------
+
+See [Project Structure](Project_Structure)
