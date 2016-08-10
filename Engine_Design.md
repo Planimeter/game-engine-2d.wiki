@@ -13,7 +13,7 @@ Dependencies
 ### LÖVE
 
 * Grid uses LÖVE as its framework
-* Grid overrides `require` with [love-require](love-require) to add live
+* Grid overrides `require` with [love-require](https://github.com/Planimeter/love-require) to add live
 reloading
 * Grid uses [love-conf](https://github.com/Planimeter/love-conf) as its
 configuration file
