@@ -18,8 +18,7 @@ reloading
 * Grid uses [love-conf](https://github.com/Planimeter/love-conf) as its
 configuration file
 * Grid overrides methods from and extends LÖVE's modules with
-[love-graphics](https://github.com/Planimeter/love-graphics) and
-[love-window](https://github.com/Planimeter/love-window)
+[love-graphics](https://github.com/Planimeter/love-graphics)
 
 ### Other
 
