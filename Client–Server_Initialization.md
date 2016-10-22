@@ -80,8 +80,3 @@ network procedures in-memory.
   * *Server*
     * > Received payload "clientInfo" from *peer*
 8. *Shared* [player:initialSpawn()](player.initialSpawn)
-
-See Also
---------
-
-* [Game Loop](Game_Loop)
