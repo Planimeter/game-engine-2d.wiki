@@ -1,7 +1,7 @@
 addon
 =====
 
-Addon interface
+Add-on interface
 
 Methods
 -------
