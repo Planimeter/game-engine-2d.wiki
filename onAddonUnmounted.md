@@ -1,7 +1,7 @@
 onAddonUnmounted() <small class="pull-right">*Shared*</small>
 ==================
 
-The **onAddonUnmounted** callback is ran when an addon is unmounted by using [`addon.unmount()`](addon.unmount).
+The **onAddonUnmounted** callback is ran when an add-on is unmounted by using [`addon.unmount()`](addon.unmount).
 
 Source
 ------
@@ -11,6 +11,6 @@ Source
 Parameters
 ----------
 
-| Name    | Type   | Description              |
-| ------- | ------ | ------------------------ |
-| `addon` | string | Addon that was unmounted |
+| Name    | Type   | Description               |
+| ------- | ------ | ------------------------- |
+| `addon` | string | Add-on that was unmounted |
