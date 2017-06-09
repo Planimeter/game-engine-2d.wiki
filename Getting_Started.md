@@ -8,8 +8,16 @@ Forking [`Planimeter/grid-sdk`](https://github.com/Planimeter/grid-sdk) on GitHu
 
 Sign in to GitHub, navigate to [`Planimeter/grid-sdk`](https://github.com/Planimeter/grid-sdk) and click **Fork**. Then, clone your fork.
 
+Setup
+-----
+
+![Edit environment variable](edit_environment_variable.png)
+![Edit environment variables for your account](edit_environment_variables_for_your_account.png)
+
 Run
 ---
+
+![Command Prompt](command_prompt.png)
 
 To run Grid in development mode, run `love . --debug --console`.
 
