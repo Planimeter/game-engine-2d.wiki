@@ -11,16 +11,16 @@ Sign in to GitHub, navigate to [`Planimeter/grid-sdk`](https://github.com/Planim
 Setup
 -----
 
-Edit `PATH`
+Edit `PATH`  
 ![Edit environment variables for your account](edit_environment_variables_for_your_account.png)
 
-Add LÖVE
+Add LÖVE  
 ![Edit environment variable](edit_environment_variable.png)
 
 Run
 ---
 
-To run Grid in development mode, run `love . --debug --console`.
+To run Grid in development mode, run `love . --debug --console`.  
 ![Command Prompt](command_prompt.png)
 
 Start a Multiplayer Game
