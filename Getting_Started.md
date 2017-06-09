@@ -11,8 +11,8 @@ Sign in to GitHub, navigate to [`Planimeter/grid-sdk`](https://github.com/Planim
 Setup
 -----
 
-![Edit environment variable](edit_environment_variable.png)
 ![Edit environment variables for your account](edit_environment_variables_for_your_account.png)
+![Edit environment variable](edit_environment_variable.png)
 
 Run
 ---
