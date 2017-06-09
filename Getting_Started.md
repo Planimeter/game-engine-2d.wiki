@@ -13,8 +13,8 @@ Setup
 
 Edit `PATH`.
 
-![Edit environment variables for your account](edit_environment_variables_for_your_account.png)
-![Environment variables](environment_variables.png)
+![Edit environment variables for your account](https://raw.githubusercontent.com/wiki/Planimeter/grid-sdk/edit_environment_variables_for_your_account.png)
+![Environment variables](https://raw.githubusercontent.com/wiki/Planimeter/grid-sdk/environment_variables.png)
 
 Add LÖVE.
 
