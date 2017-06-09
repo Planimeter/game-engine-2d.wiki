@@ -51,21 +51,16 @@
 * [debugoverlay](debugoverlay)
 * [engine](engine)
 * [entities](entities)
-* [filesystem](filesystem)
 * [gui](gui)
 * [hook](hook)
-* [http](http)
-* [https](https)
 * [input](input)
 * [math](math)
 * [network](network)
 * [os](os)
 * [path](path)
-* [physics](physics)
 * [profile](profile)
 * [string](string)
 * [table](table)
-* [thread](thread)
 
 **Panels**
 
