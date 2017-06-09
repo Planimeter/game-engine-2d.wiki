@@ -18,14 +18,14 @@ Edit `PATH`.
 
 Add LÖVE.
 
-![Edit environment variable](edit_environment_variable.png)
+![Edit environment variable](https://raw.githubusercontent.com/wiki/Planimeter/grid-sdk/edit_environment_variable.png)
 
 Run
 ---
 
 To run Grid in development mode, run `love . --debug --console`.
 
-![Command Prompt](command_prompt.png)
+![Command Prompt](https://raw.githubusercontent.com/wiki/Planimeter/grid-sdk/command_prompt.png)
 
 Start a Multiplayer Game
 ------------------------
