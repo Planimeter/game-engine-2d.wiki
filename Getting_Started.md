@@ -11,7 +11,7 @@ Sign in to GitHub, navigate to [`Planimeter/grid-sdk`](https://github.com/Planim
 Run
 ---
 
-To run Grid in development mode, double click on `debug game.cmd` in Windows, or run `. debug game.sh` from Mac OS X or Ubuntu.
+To run Grid in development mode, run `love . --debug --console`.
 
 Start a Multiplayer Game
 ------------------------
