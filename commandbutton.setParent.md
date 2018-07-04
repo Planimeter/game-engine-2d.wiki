@@ -4,7 +4,7 @@ commandbutton:setParent()
 Source
 ------
 
-[`engine/client/gui/commandbutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/commandbutton.lua#L77)
+[`engine/client/gui/commandbutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/commandbutton.lua#L77)
 
 Usage
 -----

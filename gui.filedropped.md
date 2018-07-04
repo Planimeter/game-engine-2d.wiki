@@ -4,7 +4,7 @@ gui.filedropped()
 Source
 ------
 
-[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/init.lua#L126)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L126)
 
 Usage
 -----

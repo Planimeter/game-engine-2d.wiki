@@ -4,7 +4,7 @@ dropdownlist:onRemove()
 Source
 ------
 
-[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/dropdownlist.lua#L200)
+[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlist.lua#L200)
 
 Usage
 -----

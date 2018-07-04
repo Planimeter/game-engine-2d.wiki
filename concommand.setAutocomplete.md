@@ -4,7 +4,7 @@ concommand:setAutocomplete()
 Source
 ------
 
-[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/concommand.lua#L113)
+[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L113)
 
 Usage
 -----

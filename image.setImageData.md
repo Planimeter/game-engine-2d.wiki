@@ -4,7 +4,7 @@ image:setImageData()
 Source
 ------
 
-[`engine/client/image.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/image.lua#L99)
+[`engine/client/image.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/image.lua#L99)
 
 Usage
 -----

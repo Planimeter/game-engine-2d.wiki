@@ -4,7 +4,7 @@ math.noise()
 Source
 ------
 
-[`[string "wrap_Math.lua"]`](https://github.com/Planimeter/grid-sdk/blob/master/src/[string "wrap_Math.lua"]#L84)
+[`[string "wrap_Math.lua"]`](https://github.com/Planimeter/grid-sdk/blob/master/[string "wrap_Math.lua"]#L84)
 
 Usage
 -----

@@ -4,7 +4,7 @@ typelenvalues:set()
 Source
 ------
 
-[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/typelenvalues.lua#L279)
+[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/typelenvalues.lua#L279)
 
 Usage
 -----

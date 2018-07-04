@@ -4,7 +4,7 @@ string.utf8upper()
 Source
 ------
 
-[`public/utf8.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/public/utf8.lua#L268)
+[`public/utf8.lua`](https://github.com/Planimeter/grid-sdk/blob/master/public/utf8.lua#L268)
 
 Usage
 -----

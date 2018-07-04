@@ -4,7 +4,7 @@ passwordtextbox:doDelete()
 Source
 ------
 
-[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/passwordtextbox.lua#L45)
+[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/passwordtextbox.lua#L45)
 
 Usage
 -----

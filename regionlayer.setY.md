@@ -4,7 +4,7 @@ regionlayer:setY()
 Source
 ------
 
-[`engine/shared/region/layer.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/region/layer.lua#L235)
+[`engine/shared/region/layer.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/region/layer.lua#L235)
 
 Usage
 -----

@@ -4,7 +4,7 @@ vector.copy()
 Source
 ------
 
-[`common/vector.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/common/vector.lua#L9)
+[`common/vector.lua`](https://github.com/Planimeter/grid-sdk/blob/master/common/vector.lua#L9)
 
 Usage
 -----

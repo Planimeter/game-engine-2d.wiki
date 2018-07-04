@@ -4,7 +4,7 @@ camera.update()
 Source
 ------
 
-[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/camera.lua#L215)
+[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/camera.lua#L215)
 
 Usage
 -----

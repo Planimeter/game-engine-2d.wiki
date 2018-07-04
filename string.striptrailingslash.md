@@ -4,7 +4,7 @@ string.striptrailingslash()
 Source
 ------
 
-[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/strlib.lua#L98)
+[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/strlib.lua#L98)
 
 Usage
 -----

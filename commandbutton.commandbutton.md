@@ -4,7 +4,7 @@ gui.commandbutton()
 Source
 ------
 
-[`engine/client/gui/commandbutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/commandbutton.lua#L9)
+[`engine/client/gui/commandbutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/commandbutton.lua#L9)
 
 Usage
 -----

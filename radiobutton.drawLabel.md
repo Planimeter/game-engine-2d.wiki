@@ -4,7 +4,7 @@ radiobutton:drawLabel()
 Source
 ------
 
-[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/radiobutton.lua#L44)
+[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobutton.lua#L44)
 
 Usage
 -----

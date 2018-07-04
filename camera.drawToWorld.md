@@ -4,7 +4,7 @@ camera.drawToWorld()
 Source
 ------
 
-[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/camera.lua#L72)
+[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/camera.lua#L72)
 
 Usage
 -----

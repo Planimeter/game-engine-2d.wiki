@@ -4,7 +4,7 @@ addon.unload()
 Source
 ------
 
-[`engine/shared/addon.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/addon.lua#L42)
+[`engine/shared/addon.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/addon.lua#L42)
 
 Usage
 -----

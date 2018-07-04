@@ -4,7 +4,7 @@ entities.getClassMap()
 Source
 ------
 
-[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/init.lua#L104)
+[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/init.lua#L104)
 
 Usage
 -----

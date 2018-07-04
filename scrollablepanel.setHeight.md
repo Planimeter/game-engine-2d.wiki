@@ -4,7 +4,7 @@ scrollablepanel:setHeight()
 Source
 ------
 
-[`engine/client/gui/scrollablepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/scrollablepanel.lua#L62)
+[`engine/client/gui/scrollablepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollablepanel.lua#L62)
 
 Usage
 -----

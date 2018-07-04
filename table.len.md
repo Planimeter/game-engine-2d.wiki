@@ -4,7 +4,7 @@ table.len()
 Source
 ------
 
-[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/tablib.lua#L131)
+[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L131)
 
 Usage
 -----

@@ -4,7 +4,7 @@ string.stripfilename()
 Source
 ------
 
-[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/strlib.lua#L94)
+[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/strlib.lua#L94)
 
 Usage
 -----

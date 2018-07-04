@@ -4,7 +4,7 @@ shader:renderTo()
 Source
 ------
 
-[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/shaders/shader.lua#L23)
+[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/shaders/shader.lua#L23)
 
 Usage
 -----

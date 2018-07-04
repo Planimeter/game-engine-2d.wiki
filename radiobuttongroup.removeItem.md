@@ -4,7 +4,7 @@ radiobuttongroup:removeItem()
 Source
 ------
 
-[`engine/client/gui/radiobuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/radiobuttongroup.lua#L24)
+[`engine/client/gui/radiobuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobuttongroup.lua#L24)
 
 Usage
 -----

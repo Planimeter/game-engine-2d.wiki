@@ -4,7 +4,7 @@ gui.frametabgroup()
 Source
 ------
 
-[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/frametabgroup.lua#L9)
+[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabgroup.lua#L9)
 
 Usage
 -----

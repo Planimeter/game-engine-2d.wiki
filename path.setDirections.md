@@ -4,7 +4,7 @@ path.setDirections()
 Source
 ------
 
-[`engine/shared/path/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/path/init.lua#L208)
+[`engine/shared/path/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/path/init.lua#L208)
 
 Usage
 -----

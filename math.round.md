@@ -4,7 +4,7 @@ math.round()
 Source
 ------
 
-[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/mathlib.lua#L65)
+[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/mathlib.lua#L65)
 
 Usage
 -----

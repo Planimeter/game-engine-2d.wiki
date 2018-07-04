@@ -4,7 +4,7 @@ gui.scrollablepanel()
 Source
 ------
 
-[`engine/client/gui/scrollablepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/scrollablepanel.lua#L9)
+[`engine/client/gui/scrollablepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollablepanel.lua#L9)
 
 Usage
 -----

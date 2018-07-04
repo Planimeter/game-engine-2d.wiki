@@ -4,7 +4,7 @@ engine.load()
 Source
 ------
 
-[`engine/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/init.lua#L173)
+[`engine/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/init.lua#L173)
 
 Usage
 -----

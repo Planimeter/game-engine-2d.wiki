@@ -4,7 +4,7 @@ radiobutton:drawForeground()
 Source
 ------
 
-[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/radiobutton.lua#L29)
+[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobutton.lua#L29)
 
 Usage
 -----

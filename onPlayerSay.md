@@ -9,7 +9,7 @@ commands or profanity filters.
 Source
 ------
 
-[`game/server/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/server/init.lua#L33)
+[`game/server/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/server/init.lua#L33)
 
 Parameters
 ----------

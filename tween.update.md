@@ -4,7 +4,7 @@ tween:update()
 Source
 ------
 
-[`engine/shared/tween.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/tween.lua#L59)
+[`engine/shared/tween.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tween.lua#L59)
 
 Usage
 -----

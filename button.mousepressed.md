@@ -4,7 +4,7 @@ button:mousepressed()
 Source
 ------
 
-[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/button.lua#L116)
+[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/button.lua#L116)
 
 Usage
 -----

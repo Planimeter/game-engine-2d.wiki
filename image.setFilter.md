@@ -4,7 +4,7 @@ image:setFilter()
 Source
 ------
 
-[`engine/client/image.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/image.lua#L107)
+[`engine/client/image.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/image.lua#L107)
 
 Usage
 -----

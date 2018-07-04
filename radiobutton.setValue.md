@@ -4,7 +4,7 @@ radiobutton:setValue()
 Source
 ------
 
-[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/radiobutton.lua#L133)
+[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobutton.lua#L133)
 
 Usage
 -----

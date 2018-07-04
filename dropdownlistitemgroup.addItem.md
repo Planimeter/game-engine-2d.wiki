@@ -4,7 +4,7 @@ dropdownlistitemgroup:addItem()
 Source
 ------
 
-[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/dropdownlistitemgroup.lua#L16)
+[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitemgroup.lua#L16)
 
 Usage
 -----

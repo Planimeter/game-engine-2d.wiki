@@ -4,7 +4,7 @@ concommand:setFlags()
 Source
 ------
 
-[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/concommand.lua#L121)
+[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L121)
 
 Usage
 -----

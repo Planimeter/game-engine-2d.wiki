@@ -7,4 +7,4 @@ by pressing <kbd>esc</kbd> (by default).
 Source
 ------
 
-[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/client/init.lua#L60)
+[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/client/init.lua#L60)

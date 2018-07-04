@@ -4,7 +4,7 @@ input.setKeyTrap()
 Source
 ------
 
-[`engine/client/input.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/input.lua#L43)
+[`engine/client/input.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/input.lua#L43)
 
 Usage
 -----

@@ -4,7 +4,7 @@ node:setParent()
 Source
 ------
 
-[`engine/shared/path/node.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/path/node.lua#L21)
+[`engine/shared/path/node.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/path/node.lua#L21)
 
 Usage
 -----

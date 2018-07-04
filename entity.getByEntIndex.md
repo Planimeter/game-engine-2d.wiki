@@ -4,7 +4,7 @@ entity.getByEntIndex()
 Source
 ------
 
-[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/entity.lua#L176)
+[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L176)
 
 Usage
 -----

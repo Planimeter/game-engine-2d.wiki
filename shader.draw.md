@@ -4,7 +4,7 @@ shader:draw()
 Source
 ------
 
-[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/shaders/shader.lua#L26)
+[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/shaders/shader.lua#L26)
 
 Usage
 -----

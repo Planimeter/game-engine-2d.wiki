@@ -4,7 +4,7 @@ entities.createFromRegionData()
 Source
 ------
 
-[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/init.lua#L68)
+[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/init.lua#L68)
 
 Usage
 -----

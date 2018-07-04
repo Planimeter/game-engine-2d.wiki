@@ -4,7 +4,7 @@ textbox:update()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/textbox.lua#L785)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L785)
 
 Usage
 -----

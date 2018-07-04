@@ -6,7 +6,7 @@ The **onPlayerConnect** callback is ran when a player connects.
 Source
 ------
 
-[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/init.lua#L49)
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L49)
 
 Parameters
 ----------

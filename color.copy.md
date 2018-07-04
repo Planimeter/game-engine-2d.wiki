@@ -4,7 +4,7 @@ color.copy()
 Source
 ------
 
-[`common/color.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/common/color.lua#L9)
+[`common/color.lua`](https://github.com/Planimeter/grid-sdk/blob/master/common/color.lua#L9)
 
 Usage
 -----

@@ -4,7 +4,7 @@ path.setHeuristic()
 Source
 ------
 
-[`engine/shared/path/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/path/init.lua#L212)
+[`engine/shared/path/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/path/init.lua#L212)
 
 Usage
 -----

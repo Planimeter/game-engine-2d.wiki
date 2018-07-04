@@ -4,7 +4,7 @@ math.nearestmultiple()
 Source
 ------
 
-[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/mathlib.lua#L36)
+[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/mathlib.lua#L36)
 
 Usage
 -----

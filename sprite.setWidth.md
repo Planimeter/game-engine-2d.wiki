@@ -4,7 +4,7 @@ sprite:setWidth()
 Source
 ------
 
-[`engine/client/sprite.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/sprite.lua#L101)
+[`engine/client/sprite.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/sprite.lua#L101)
 
 Usage
 -----

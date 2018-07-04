@@ -4,7 +4,7 @@ textbox:mousepressed()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/textbox.lua#L606)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L606)
 
 Usage
 -----

@@ -4,7 +4,7 @@ input.isKeyDown()
 Source
 ------
 
-[`engine/client/input.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/input.lua#L25)
+[`engine/client/input.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/input.lua#L25)
 
 Usage
 -----

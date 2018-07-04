@@ -4,7 +4,7 @@ heap:remove()
 Source
 ------
 
-[`engine/shared/heaplib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/heaplib.lua#L62)
+[`engine/shared/heaplib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/heaplib.lua#L62)
 
 Usage
 -----

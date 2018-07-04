@@ -7,7 +7,7 @@ been modified and live reloaded.
 Source
 ------
 
-[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/game/client/init.lua#L70)
+[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/client/init.lua#L70)
 
 Parameters
 ----------

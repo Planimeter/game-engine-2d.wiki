@@ -4,7 +4,7 @@ gui.initialize()
 Source
 ------
 
-[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/init.lua#L76)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L76)
 
 Usage
 -----

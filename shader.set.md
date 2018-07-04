@@ -4,7 +4,7 @@ shader:set()
 Source
 ------
 
-[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/shaders/shader.lua#L29)
+[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/shaders/shader.lua#L29)
 
 Usage
 -----

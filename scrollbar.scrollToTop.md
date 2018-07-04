@@ -4,7 +4,7 @@ scrollbar:scrollToTop()
 Source
 ------
 
-[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/scrollbar.lua#L138)
+[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L138)
 
 Usage
 -----

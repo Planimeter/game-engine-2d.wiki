@@ -4,7 +4,7 @@ convar:getDefault()
 Source
 ------
 
-[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/convar.lua#L84)
+[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/convar.lua#L84)
 
 Usage
 -----

@@ -4,7 +4,7 @@ character:update()
 Source
 ------
 
-[`engine/shared/entities/character.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/entities/character.lua#L154)
+[`engine/shared/entities/character.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/character.lua#L154)
 
 Usage
 -----

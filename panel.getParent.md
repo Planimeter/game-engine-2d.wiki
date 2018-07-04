@@ -4,7 +4,7 @@ panel:getParent()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/client/gui/panel.lua#L214)
+[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L214)
 
 Usage
 -----

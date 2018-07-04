@@ -4,7 +4,7 @@ network.update()
 Source
 ------
 
-[`engine/server/network/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/server/network/init.lua#L96)
+[`engine/server/network/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/init.lua#L96)
 
 Usage
 -----

@@ -4,7 +4,7 @@ physics.newFixture()
 Source
 ------
 
-[`engine/shared/physics.lua`](https://github.com/Planimeter/grid-sdk/blob/master/src/engine/shared/physics.lua#L17)
+[`engine/shared/physics.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/physics.lua#L17)
 
 Usage
 -----
