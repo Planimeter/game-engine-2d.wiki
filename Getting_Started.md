@@ -30,4 +30,4 @@ To run Grid in development mode, run `love . --debug --console`.
 Start a Multiplayer Game
 ------------------------
 
-In the console, type `region ` (with a space at the end) and select a region to start a game in.
+In the console, type `map ` (with a space at the end) and select a region to start a game in.
