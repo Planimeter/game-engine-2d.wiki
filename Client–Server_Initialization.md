@@ -33,11 +33,11 @@ Connecting to Listen Servers
 
 Since Grid was written for Vertex Adventure, an MMORPG, and no server browser
 exists yet, connecting to a listen server is typically only done for debugging
-purposes by using the `region` console command.
+purposes by using the `map` console command.
 
-`engine.shared.region`
+`engine.shared.map`
 ```lua
-concommand( "region", "Loads the specified region",
+concommand( "map", "Loads the specified map",
 	function( _, _, _, _, argT )
 		-- ...
 
@@ -64,7 +64,7 @@ network procedures in-memory.
 1. Connect to server in:
   * *Client* `game.client.gui.mainmenu`
   or
-  * *Client* `engine.shared.region`
+  * *Client* `engine.shared.map`
 2. *Client* [engine.connect()](engine.connect) or
 [engine.connectToListenServer()](engine.connectToListenServer)
   * > Connecting to *address:port*...
