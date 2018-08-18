@@ -1,4 +1,4 @@
-onMainMenuClose() <small class="pull-right">*Client*</small>
+onMainMenuClose() *Client*
 =================
 
 The **onMainMenuClose** callback is invoked when the main menu is closed

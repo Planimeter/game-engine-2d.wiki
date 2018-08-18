@@ -1,4 +1,4 @@
-onReloadImage() <small class="pull-right">*Client*</small>
+onReloadImage() *Client*
 ===============
 
 The **onReloadImage** callback is ran only in debug mode after an image has

@@ -1,4 +1,4 @@
-onMainMenuActivate() <small class="pull-right">*Client*</small>
+onMainMenuActivate() *Client*
 ====================
 
 The **onMainMenuActivate** callback is invoked when the main menu is activated

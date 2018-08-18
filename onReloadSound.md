@@ -1,4 +1,4 @@
-onReloadSound() <small class="pull-right">*Client*</small>
+onReloadSound() *Client*
 ===============
 
 The **onReloadScript** callback is ran only in debug mode after a sound has
