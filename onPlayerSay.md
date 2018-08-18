@@ -1,4 +1,4 @@
-onPlayerSay() <small class="pull-right">*Server*</small>
+onPlayerSay() *Server*
 =============
 
 The **onPlayerSay** callback is ran on the server when a player says something, either with
