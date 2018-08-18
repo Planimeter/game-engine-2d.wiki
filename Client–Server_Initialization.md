@@ -17,7 +17,6 @@ Connecting to Dedicated Servers
 In Grid, the engine connects to the server from the main menu.
 
 `game.client.gui.mainmenu`
-
 ```lua
 if ( not engine.isConnected() ) then
 	if ( _DEBUG ) then
