@@ -1,4 +1,4 @@
-onAddonUnmounted() <small class="pull-right">*Shared*</small>
+onAddonUnmounted() *Shared*
 ==================
 
 The **onAddonUnmounted** callback is ran when an add-on is unmounted by using [`addon.unmount()`](addon.unmount).

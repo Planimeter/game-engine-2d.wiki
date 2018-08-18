@@ -1,4 +1,4 @@
-onPlayerSpawn() <small class="pull-right">*Shared*</small>
+onPlayerSpawn() *Shared*
 ===============
 
 The **onPlayerSpawn** callback is ran when a player spawns.

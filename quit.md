@@ -1,4 +1,4 @@
-quit() <small class="pull-right">*Shared*</small>
+quit() *Shared*
 ======
 
 Source

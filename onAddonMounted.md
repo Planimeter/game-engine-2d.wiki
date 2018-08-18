@@ -1,4 +1,4 @@
-onAddonMounted() <small class="pull-right">*Shared*</small>
+onAddonMounted() *Shared*
 ================
 
 The **onAddonMounted** callback is ran when an add-on is mounted during engine

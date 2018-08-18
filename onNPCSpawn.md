@@ -1,4 +1,4 @@
-onNPCSpawn() <small class="pull-right">*Shared*</small>
+onNPCSpawn() *Shared*
 ============
 
 The **onNPCSpawn** callback is ran when an NPC spawns.

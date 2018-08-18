@@ -1,4 +1,4 @@
-onReloadScript() <small class="pull-right">*Shared*</small>
+onReloadScript() *Shared*
 ================
 
 The **onReloadScript** callback is ran only in debug mode after a script has

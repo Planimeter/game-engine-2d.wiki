@@ -1,4 +1,4 @@
-onPlayerDisconnect() <small class="pull-right">*Shared*</small>
+onPlayerDisconnect() *Shared*
 ====================
 
 The **onPlayerDisconnect** callback is ran when a player disconnects.

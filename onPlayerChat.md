@@ -1,4 +1,4 @@
-onPlayerChat() <small class="pull-right">*Shared*</small>
+onPlayerChat() *Shared*
 ==============
 
 The **onPlayerChat** callback is ran when a player says something, either with

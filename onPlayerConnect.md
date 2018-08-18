@@ -1,4 +1,4 @@
-onPlayerConnect() <small class="pull-right">*Shared*</small>
+onPlayerConnect() *Shared*
 =================
 
 The **onPlayerConnect** callback is ran when a player connects.

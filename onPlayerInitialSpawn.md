@@ -1,4 +1,4 @@
-onPlayerInitialSpawn() <small class="pull-right">*Shared*</small>
+onPlayerInitialSpawn() *Shared*
 ======================
 
 The **onPlayerInitialSpawn** callback is ran when a player spawns for the first
