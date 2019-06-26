@@ -14,8 +14,8 @@ Game Loop
   <li>*Shared* [love.update()](https://love2d.org/wiki/love.update)</li>
   <ul>
     <li>*Shared* [entity:update()](entity.update)</li>
+    <li>*Client* [engine.client.update()](engine.client.update)</li>
     <li>*Server* [engine.server.update()](engine.server.update)</li>
-    <li>*Server* [engine.client.update()](engine.client.update)</li>
     <li>*Client* [gui.update()](gui.update)</li>
   </ul>
 </ul>
