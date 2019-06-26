@@ -7,17 +7,17 @@ Client
 1. `engine`
   * *Client* [engine.client.update()](engine.client.update)
     1. `game.client.handlers`
-      * *Client* [game.client.update()](game.client.update)
+        * *Client* [game.client.update()](game.client.update)
     2. `engine.shared.entities.entity`
-      * *Shared* [entity:update()](entity.update)
+        * *Shared* [entity:update()](entity.update)
     3. `engine.shared.map`
-      * *Shared* [map.update()](map.update)
+        * *Shared* [map.update()](map.update)
     4. `engine.client.network`
-      * *Client* [network.update()](network.update)
-        1. `engine.shared.entities.entity`
-          * *Client* [entity:onTick()](entity.onTick)
-2. *Client* `engine`
-  * *Client* [gui.update()](gui.update)
+        * *Client* [network.update()](network.update)
+            1. `engine.shared.entities.entity`
+                * *Client* [entity:onTick()](entity.onTick)
+2. `engine`
+    * *Client* [gui.update()](gui.update)
 
 Server
 ------
