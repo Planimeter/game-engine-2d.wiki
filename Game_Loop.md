@@ -7,9 +7,13 @@ Game Loop
   suited for engine modders rather than game developers.
 </div>
 
-`engine`
-* *Shared* `love.update( dt )`
-    * *Shared* `entity:update( timestep )`
-    * *Server* `engine.server.update( timestep )`
-    * *Server* `engine.client.update( timestep )`
-    * *Client* `gui.update( dt )`
+`engine/init.lua`
+<ul>
+  <li>*Shared* [love.update()](https://love2d.org/wiki/love.update)</li>
+  <ul>
+    <li>*Shared* `entity:update( timestep )`</li>
+    <li>*Server* `engine.server.update( timestep )`</li>
+    <li>*Server* `engine.client.update( timestep )`</li>
+    <li>*Client* `gui.update( dt )`</li>
+  </ul>
+</ul>
