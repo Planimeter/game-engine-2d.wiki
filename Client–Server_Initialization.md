@@ -3,7 +3,7 @@ Client–Server Initialization
 
 <div class="alert alert-info" role="alert">
   <h4 class="alert-heading">HC SVNT DRACONES</h4>
-  <p>
+  <p class="mb-0">
     This article outlines engine-level behavior. The following information is
     best suited for engine modders rather than game developers.
   </p>
