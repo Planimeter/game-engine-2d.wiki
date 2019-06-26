@@ -1,10 +1,12 @@
 Client–Server Initialization
 ============================
 
-<div class="alert alert-info">
-  **HC SVNT DRACONES**  
-  This article outlines engine-level behavior. The following information is best
-  suited for engine modders rather than game developers.
+<div class="alert alert-info" role="alert">
+  <h4 class="alert-heading">HC SVNT DRACONES</h4>
+  <p>
+    This article outlines engine-level behavior. The following information is
+    best suited for engine modders rather than game developers.
+  </p>
 </div>
 
 **Client–Server initialization** occurs in one or two Lua states depending on
