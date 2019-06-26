@@ -10,12 +10,7 @@ Game Loop
 </div>
 
 `engine/init.lua`
-<ul>
-  <li>*Shared* [love.update()](https://love2d.org/wiki/love.update)</li>
-  <ul>
-    <li>*Shared* [entity:update()](entity.update)</li>
-    <li>*Client* [engine.client.update()](engine.client.update)</li>
-    <li>*Server* [engine.server.update()](engine.server.update)</li>
-    <li>*Client* [gui.update()](gui.update)</li>
-  </ul>
-</ul>
+1. *Shared* [entity:update()](entity.update)
+2. *Client* [engine.client.update()](engine.client.update)
+3. *Server* [engine.server.update()](engine.server.update)
+4. *Client* [gui.update()](gui.update)
