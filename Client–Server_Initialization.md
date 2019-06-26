@@ -11,22 +11,6 @@ Client–Server Initialization
 whether or not initialization takes place in a listen server context or in a
 dedicated server context, respectively.
 
-Connecting to Dedicated Servers
--------------------------------
-
-In Grid, the engine connects to the server from the main menu.
-
-`game.client.gui.mainmenu`
-```lua
-if ( not engine.isConnected() ) then
-	if ( _DEBUG ) then
-		engine.connect( "localhost" )
-	end
-else
-	engine.disconnect()
-end
-```
-
 Connecting to Listen Servers
 ----------------------------
 
@@ -43,6 +27,22 @@ concommand( "map", "Loads the specified map",
 		engine.connectToListenServer()
 	end
 )
+```
+
+Connecting to Dedicated Servers
+-------------------------------
+
+In Grid, the engine connects to the server from the main menu.
+
+`game.client.gui.mainmenu`
+```lua
+if ( not engine.isConnected() ) then
+	if ( _DEBUG ) then
+		engine.connect( "localhost" )
+	end
+else
+	engine.disconnect()
+end
 ```
 
 Establishing a Connection
