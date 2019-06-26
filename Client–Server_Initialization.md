@@ -7,9 +7,9 @@ Client–Server Initialization
   suited for engine modders rather than game developers.
 </div>
 
-**Client–Server initialization** occurs in two or one Lua states depending on
-whether or not initialization takes place in a dedicated server context or in a
-listen server context, respectively.
+**Client–Server initialization** occurs in one or two Lua states depending on
+whether or not initialization takes place in a listen server context or in a
+dedicated server context, respectively.
 
 Connecting to Dedicated Servers
 -------------------------------
