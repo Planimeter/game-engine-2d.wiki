@@ -11,9 +11,9 @@ Game Loop
 <ul>
   <li>*Shared* [love.update()](https://love2d.org/wiki/love.update)</li>
   <ul>
-    <li>*Shared* `entity:update( timestep )`</li>
-    <li>*Server* `engine.server.update( timestep )`</li>
-    <li>*Server* `engine.client.update( timestep )`</li>
-    <li>*Client* `gui.update( dt )`</li>
+    <li>*Shared* [entity:update()](entity.update)</li>
+    <li>*Server* [engine.server.update()](engine.server.update)</li>
+    <li>*Server* [engine.client.update()](engine.client.update)</li>
+    <li>*Client* [gui.update()](gui.update)</li>
   </ul>
 </ul>
