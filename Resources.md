@@ -18,6 +18,4 @@ Sound
 
 Engine alternatives
 -------------------
-[Defold](https://www.defold.com)
-
 See [List of game engines](List_of_game_engines) for more information.
