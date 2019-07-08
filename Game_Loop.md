@@ -37,6 +37,8 @@ Client
 └── `engine.update`
     ├── `game.update`                 -- Update game rules
     ├── `( entity ) => entity.update` -- Update entities
+    ├── `game.onTick`                 -- Tick game rules
+    ├── `( entity ) => entity.onTick` -- Tick entities
     ├── `map.update`                  -- Update world
     └── `network.update`              -- Update network
 ```
@@ -45,7 +47,5 @@ Client
 ```
 .
 └── `network.update`
-    ├── `game.onTick`                 -- Tick game rules
-    ├── `( entity ) => entity.onTick` -- Tick entities
     └── `pollEvents`                  -- Poll network events
 ```
