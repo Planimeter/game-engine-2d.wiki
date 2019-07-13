@@ -15,7 +15,7 @@ to the players. Additionally, if clients were to theoretically run at higher
 tick rates than the server, they could be calculating game states that don't
 actually occur.
 
-| Tick rate | Download speed per player | Total download speed |
+| Tick rate | Download speed per player | `host_maxplayers 16` |
 | --------- | ------------------------- | -------------------- |
 | 20        | 160 B/s                   | 2.56 KB/s            |
 | 60        | 480 B/s                   | 7.68 KB/s            |
