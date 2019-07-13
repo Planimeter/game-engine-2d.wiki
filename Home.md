@@ -11,6 +11,7 @@ published here.
 * [Project Structure](Project_Structure)
 * [Client–Server Initialization](Client–Server_Initialization)
 * [Game Loop](Game_Loop)
+* [Tick rate and bandwidth](Tick_rate_and_bandwidth)
 * [List of console commands](List_of_console_commands)
 * [List of console variables](List_of_console_variables)
 * [List of payloads](List_of_payloads)
