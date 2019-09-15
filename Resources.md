@@ -16,6 +16,8 @@ Sound
 -----
 [sxfr](http://drpetter.se/project_sfxr.html)
 
+<!--
 Engine alternatives
 -------------------
 See [List of game engines](List_of_game_engines) for more information.
+-->
