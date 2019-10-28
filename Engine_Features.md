@@ -1,23 +1,5 @@
 # Engine Features
 
-## Console variables
-*This section is a stub. You can help Planimeter by expanding it.*
-
-## Console commands
-*This section is a stub. You can help Planimeter by expanding it.*
-
-## Client-server architecture
-*This section is a stub. You can help Planimeter by expanding it.*
-
-## Maps
-*This section is a stub. You can help Planimeter by expanding it.*
-
-## Entities
-*This section is a stub. You can help Planimeter by expanding it.*
-
-## Network variables
-*This section is a stub. You can help Planimeter by expanding it.*
-
-## Physics
+Grid engine's features are designed to be quickly understandable, so you can jump in the engine and modify and create content in just minutes without any prior experience with the codebase.
 
 *This article is a stub. You can help Planimeter by expanding it.*
