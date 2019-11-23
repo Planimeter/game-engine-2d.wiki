@@ -14,8 +14,8 @@ clientInfo
 
 | Name | Type |
 | ---- | ---- |
-| `viewportWidth` | `number` |
-| `viewportHeight` | `number` |
+| `graphicsWidth` | `float` |
+| `graphicsHeight` | `float` |
 
 concommand
 ----------
@@ -45,7 +45,7 @@ entitySpawned
 | Name | Type |
 | ---- | ---- |
 | `classname` | `string` |
-| `entIndex` | `number` |
+| `entIndex` | `float` |
 | `networkVars` | `typelenvalues` |
 
 kick
@@ -69,7 +69,7 @@ playerInitialized
 | Name | Type |
 | ---- | ---- |
 | `player` | `entity` |
-| `id` | `number` |
+| `id` | `float` |
 
 playerMove
 ----------
@@ -77,6 +77,14 @@ playerMove
 | Name | Type |
 | ---- | ---- |
 | `position` | `vector` |
+
+playerUse
+---------
+
+| Name | Type |
+| ---- | ---- |
+| `entity` | `entity` |
+| `value` | `string` |
 
 sayText
 -------
@@ -90,7 +98,7 @@ serverInfo
 
 | Name | Type |
 | ---- | ---- |
-| `region` | `string` |
+| `map` | `string` |
 
 upload
 ------
@@ -99,3 +107,19 @@ upload
 | ---- | ---- |
 | `filename` | `string` |
 | `file` | `string` |
+
+usercmd
+-------
+
+| Name | Type |
+| ---- | ---- |
+| `commandNumber` | `float` |
+| `move` | `vector` |
+| `buttons` | `float` |
+
+voice
+-----
+
+| Name | Type |
+| ---- | ---- |
+| `data` | `string` |
