@@ -4,7 +4,7 @@ dropdownlist:isChildMousedOver()
 Source
 ------
 
-[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlist.lua#L141)
+[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlist.lua#L125)
 
 Usage
 -----

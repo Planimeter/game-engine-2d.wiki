@@ -4,7 +4,7 @@ host:flush()
 Source
 ------
 
-[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L45)
+[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L51)
 
 Usage
 -----

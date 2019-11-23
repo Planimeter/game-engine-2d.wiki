@@ -4,7 +4,7 @@ camera.setMinZoom()
 Source
 ------
 
-[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/camera.lua#L187)
+[`engine/client/camera.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/camera.lua#L166)
 
 Usage
 -----

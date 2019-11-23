@@ -4,7 +4,7 @@ scrollbar:getValue()
 Source
 ------
 
-[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L72)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L18)
 
 Usage
 -----

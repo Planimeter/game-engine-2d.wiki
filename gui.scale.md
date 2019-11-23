@@ -4,7 +4,7 @@ gui.scale()
 Source
 ------
 
-[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L163)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L53)
 
 Usage
 -----

@@ -4,7 +4,7 @@ panel:setY()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L583)
+[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L674)
 
 Usage
 -----

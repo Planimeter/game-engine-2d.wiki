@@ -4,7 +4,7 @@ gui.viewport()
 Source
 ------
 
-[`engine/client/gui/viewport.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/viewport.lua#L9)
+[`engine/client/gui/viewport.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/viewport.lua#L11)
 
 Usage
 -----

@@ -4,7 +4,7 @@ dropdownlist:draw()
 Source
 ------
 
-[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlist.lua#L20)
+[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlist.lua#L24)
 
 Usage
 -----

@@ -4,7 +4,7 @@ table.irandom()
 Source
 ------
 
-[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L193)
+[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L196)
 
 Usage
 -----

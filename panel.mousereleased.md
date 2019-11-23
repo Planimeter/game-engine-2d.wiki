@@ -4,7 +4,7 @@ panel:mousereleased()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L367)
+[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L435)
 
 Usage
 -----

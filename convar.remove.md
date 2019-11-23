@@ -4,7 +4,7 @@ convar:remove()
 Source
 ------
 
-[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/convar.lua#L119)
+[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/convar.lua#L138)
 
 Usage
 -----

@@ -4,7 +4,7 @@ entity:initializePhysics()
 Source
 ------
 
-[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L273)
+[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L480)
 
 Usage
 -----

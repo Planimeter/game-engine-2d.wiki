@@ -4,7 +4,7 @@ gui.textedited()
 Source
 ------
 
-[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L204)
+[`engine/client/gui/handlers.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/handlers.lua#L144)
 
 Usage
 -----

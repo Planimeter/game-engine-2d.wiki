@@ -4,7 +4,7 @@ panel:getOpacity()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L210)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L32)
 
 Usage
 -----

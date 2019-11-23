@@ -4,7 +4,7 @@ host:compress_with_range_coder()
 Source
 ------
 
-[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L41)
+[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L47)
 
 Usage
 -----

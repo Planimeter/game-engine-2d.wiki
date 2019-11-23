@@ -4,7 +4,7 @@ dropdownlist:getValue()
 Source
 ------
 
-[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlist.lua#L116)
+[`engine/client/gui/dropdownlist.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlist.lua#L102)
 
 Usage
 -----

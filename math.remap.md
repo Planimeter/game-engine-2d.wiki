@@ -4,7 +4,7 @@ math.remap()
 Source
 ------
 
-[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/mathlib.lua#L59)
+[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/mathlib.lua#L92)
 
 Usage
 -----

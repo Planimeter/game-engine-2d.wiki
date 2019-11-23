@@ -4,7 +4,7 @@ concommand.getConcommand()
 Source
 ------
 
-[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L73)
+[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L77)
 
 Usage
 -----

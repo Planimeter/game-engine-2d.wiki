@@ -4,13 +4,13 @@ scrollbar:setDisabled()
 Source
 ------
 
-[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L142)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L27)
 
 Usage
 -----
 
 ```lua
-scrollbar:setDisabled( disabled )
+scrollbar:setDisabled( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `disabled` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

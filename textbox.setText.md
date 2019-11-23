@@ -4,7 +4,7 @@ textbox:setText()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L737)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L745)
 
 Usage
 -----

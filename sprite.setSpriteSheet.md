@@ -4,13 +4,13 @@ sprite:setSpriteSheet()
 Source
 ------
 
-[`engine/client/sprite.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/sprite.lua#L97)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L14)
 
 Usage
 -----
 
 ```lua
-sprite:setSpriteSheet( spriteSheet )
+sprite:setSpriteSheet( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `spriteSheet` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

@@ -4,7 +4,7 @@ button:isDisabled()
 Source
 ------
 
-[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/button.lua#L100)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L32)
 
 Usage
 -----

@@ -4,7 +4,7 @@ textbox:onEnter()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L671)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L678)
 
 Usage
 -----

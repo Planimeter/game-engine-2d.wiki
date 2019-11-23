@@ -4,7 +4,7 @@ bind.mousereleased()
 Source
 ------
 
-[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/bind.lua#L135)
+[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/bind.lua#L138)
 
 Usage
 -----

@@ -4,7 +4,7 @@ typelenvalues:getDefinitions()
 Source
 ------
 
-[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/typelenvalues.lua#L111)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L18)
 
 Usage
 -----

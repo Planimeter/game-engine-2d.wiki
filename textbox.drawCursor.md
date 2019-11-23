@@ -4,7 +4,7 @@ textbox:drawCursor()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L92)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L94)
 
 Usage
 -----

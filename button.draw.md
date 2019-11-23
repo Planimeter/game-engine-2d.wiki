@@ -4,7 +4,7 @@ button:draw()
 Source
 ------
 
-[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/button.lua#L21)
+[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/button.lua#L26)
 
 Usage
 -----

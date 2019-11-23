@@ -1,0 +1,16 @@
+map.drawWorld()
+===============
+
+Source
+------
+
+[`engine/shared/map/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/map/init.lua#L29)
+
+Usage
+-----
+
+```lua
+map.drawWorld()
+```
+
+*This article is a stub. You can help Planimeter by expanding it.*

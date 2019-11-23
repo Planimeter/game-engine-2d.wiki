@@ -4,7 +4,7 @@ gui.mousepressed()
 Source
 ------
 
-[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L146)
+[`engine/client/gui/handlers.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/handlers.lua#L132)
 
 Usage
 -----

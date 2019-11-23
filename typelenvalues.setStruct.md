@@ -4,13 +4,13 @@ typelenvalues:setStruct()
 Source
 ------
 
-[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/typelenvalues.lua#L287)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L14)
 
 Usage
 -----
 
 ```lua
-typelenvalues:setStruct( struct )
+typelenvalues:setStruct( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `struct` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

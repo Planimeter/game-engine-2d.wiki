@@ -4,7 +4,7 @@ textboxautocompleteitemgroup:mousepressed()
 Source
 ------
 
-[`engine/client/gui/textboxautocompleteitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textboxautocompleteitemgroup.lua#L61)
+[`engine/client/gui/textboxautocompleteitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textboxautocompleteitemgroup.lua#L43)
 
 Usage
 -----

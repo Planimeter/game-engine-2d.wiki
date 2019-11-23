@@ -4,13 +4,13 @@ radiobuttongroup:setDisabled()
 Source
 ------
 
-[`engine/client/gui/radiobuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobuttongroup.lua#L63)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L14)
 
 Usage
 -----
 
 ```lua
-radiobuttongroup:setDisabled( disabled )
+radiobuttongroup:setDisabled( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `disabled` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

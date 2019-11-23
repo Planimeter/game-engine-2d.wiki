@@ -4,7 +4,7 @@ host:total_received_data()
 Source
 ------
 
-[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L68)
+[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L74)
 
 Usage
 -----

@@ -4,7 +4,7 @@ player:sendText()
 Source
 ------
 
-[`engine/shared/entities/player.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/player.lua#L288)
+[`engine/shared/entities/player.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/player.lua#L626)
 
 Usage
 -----

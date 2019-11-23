@@ -4,7 +4,7 @@ radiobuttongroup:setSelectedId()
 Source
 ------
 
-[`engine/client/gui/radiobuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobuttongroup.lua#L67)
+[`engine/client/gui/radiobuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobuttongroup.lua#L62)
 
 Usage
 -----

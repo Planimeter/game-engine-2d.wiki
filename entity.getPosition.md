@@ -4,7 +4,7 @@ entity:getPosition()
 Source
 ------
 
-[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L244)
+[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L451)
 
 Usage
 -----

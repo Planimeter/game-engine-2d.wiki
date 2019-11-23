@@ -4,7 +4,7 @@ scrollbar:setRange()
 Source
 ------
 
-[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L174)
+[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L163)
 
 Usage
 -----

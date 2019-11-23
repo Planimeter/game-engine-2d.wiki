@@ -4,7 +4,7 @@ frametabpanel:invalidateLayout()
 Source
 ------
 
-[`engine/client/gui/frametabpanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabpanel.lua#L19)
+[`engine/client/gui/frametabpanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabpanel.lua#L22)
 
 Usage
 -----

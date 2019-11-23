@@ -4,7 +4,7 @@ panel:invalidateParent()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L303)
+[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L356)
 
 Usage
 -----

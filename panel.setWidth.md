@@ -4,7 +4,7 @@ panel:setWidth()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L561)
+[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L652)
 
 Usage
 -----

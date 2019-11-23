@@ -4,7 +4,7 @@ textbox:invalidateLayout()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L392)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L399)
 
 Usage
 -----

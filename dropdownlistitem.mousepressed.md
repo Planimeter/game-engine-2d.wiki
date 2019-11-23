@@ -4,7 +4,7 @@ dropdownlistitem:mousepressed()
 Source
 ------
 
-[`engine/client/gui/dropdownlistitem.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitem.lua#L95)
+[`engine/client/gui/dropdownlistitem.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitem.lua#L73)
 
 Usage
 -----

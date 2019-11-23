@@ -4,7 +4,7 @@ math.nearestpow2()
 Source
 ------
 
-[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/mathlib.lua#L44)
+[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/mathlib.lua#L55)
 
 Usage
 -----

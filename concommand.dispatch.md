@@ -4,7 +4,7 @@ concommand.dispatch()
 Source
 ------
 
-[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L17)
+[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L14)
 
 Usage
 -----

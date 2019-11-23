@@ -4,7 +4,7 @@ convar.readConfig()
 Source
 ------
 
-[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/convar.lua#L36)
+[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/convar.lua#L32)
 
 Usage
 -----

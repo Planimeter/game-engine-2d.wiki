@@ -4,7 +4,7 @@ frametab:mousereleased()
 Source
 ------
 
-[`engine/client/gui/frametab.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametab.lua#L105)
+[`engine/client/gui/frametab.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametab.lua#L96)
 
 Usage
 -----

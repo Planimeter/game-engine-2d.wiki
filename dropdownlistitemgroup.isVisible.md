@@ -4,7 +4,7 @@ dropdownlistitemgroup:isVisible()
 Source
 ------
 
-[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitemgroup.lua#L72)
+[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitemgroup.lua#L51)
 
 Usage
 -----

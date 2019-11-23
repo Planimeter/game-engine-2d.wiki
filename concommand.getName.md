@@ -4,7 +4,7 @@ concommand:getName()
 Source
 ------
 
-[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L105)
+[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L109)
 
 Usage
 -----

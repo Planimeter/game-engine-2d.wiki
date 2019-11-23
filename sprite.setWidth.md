@@ -4,13 +4,13 @@ sprite:setWidth()
 Source
 ------
 
-[`engine/client/sprite.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/sprite.lua#L101)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L14)
 
 Usage
 -----
 
 ```lua
-sprite:setWidth( width )
+sprite:setWidth( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `width` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

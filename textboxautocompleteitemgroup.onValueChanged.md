@@ -4,7 +4,7 @@ textboxautocompleteitemgroup:onValueChanged()
 Source
 ------
 
-[`engine/client/gui/textboxautocompleteitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textboxautocompleteitemgroup.lua#L75)
+[`engine/client/gui/textboxautocompleteitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textboxautocompleteitemgroup.lua#L57)
 
 Usage
 -----

@@ -4,7 +4,7 @@ passwordtextbox:doCopy()
 Source
 ------
 
-[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/passwordtextbox.lua#L68)
+[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/passwordtextbox.lua#L64)
 
 Usage
 -----

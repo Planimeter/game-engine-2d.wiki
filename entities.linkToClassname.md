@@ -4,7 +4,7 @@ entities.linkToClassname()
 Source
 ------
 
-[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/init.lua#L108)
+[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/init.lua#L133)
 
 Usage
 -----

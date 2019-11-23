@@ -4,7 +4,7 @@ imagepanel:setImage()
 Source
 ------
 
-[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/imagepanel.lua#L74)
+[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/imagepanel.lua#L52)
 
 Usage
 -----

@@ -4,7 +4,7 @@ concommand:setHelpString()
 Source
 ------
 
-[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L125)
+[`engine/shared/concommand.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/concommand.lua#L129)
 
 Usage
 -----

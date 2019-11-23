@@ -4,7 +4,7 @@ scheme.isLoaded()
 Source
 ------
 
-[`engine/client/gui/scheme.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scheme.lua#L46)
+[`engine/client/gui/scheme.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scheme.lua#L43)
 
 Usage
 -----

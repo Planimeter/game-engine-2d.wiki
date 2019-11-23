@@ -4,7 +4,7 @@ viewport:invalidateLayout()
 Source
 ------
 
-[`engine/client/gui/viewport.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/viewport.lua#L17)
+[`engine/client/gui/viewport.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/viewport.lua#L19)
 
 Usage
 -----

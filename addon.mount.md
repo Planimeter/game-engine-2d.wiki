@@ -4,7 +4,7 @@ addon.mount()
 Source
 ------
 
-[`engine/shared/addon.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/addon.lua#L45)
+[`engine/shared/addon.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/addon.lua#L39)
 
 Usage
 -----

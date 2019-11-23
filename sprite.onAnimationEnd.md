@@ -4,7 +4,7 @@ sprite:onAnimationEnd()
 Source
 ------
 
-[`engine/client/sprite.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/sprite.lua#L72)
+[`engine/client/sprite.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/sprite.lua#L59)
 
 Usage
 -----

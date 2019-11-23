@@ -4,13 +4,13 @@ entities.initialize()
 Source
 ------
 
-[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/init.lua#L28)
+[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/init.lua#L24)
 
 Usage
 -----
 
 ```lua
-entities.initialize( region, regionEntities )
+entities.initialize( map, mapEntities )
 ```
 
 Parameters
@@ -18,7 +18,7 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `region` | ??? | ??? |
-| `regionEntities` | ??? | ??? |
+| `map` | ??? | ??? |
+| `mapEntities` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

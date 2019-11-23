@@ -4,13 +4,13 @@ progressbar:setMin()
 Source
 ------
 
-[`engine/client/gui/progressbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/progressbar.lua#L59)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L27)
 
 Usage
 -----
 
 ```lua
-progressbar:setMin( min )
+progressbar:setMin( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `min` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

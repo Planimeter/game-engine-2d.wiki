@@ -4,7 +4,7 @@ throbber:update()
 Source
 ------
 
-[`engine/client/gui/throbber.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/throbber.lua#L54)
+[`engine/client/gui/throbber.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/throbber.lua#L57)
 
 Usage
 -----

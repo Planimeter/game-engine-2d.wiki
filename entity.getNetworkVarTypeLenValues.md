@@ -4,7 +4,7 @@ entity:getNetworkVarTypeLenValues()
 Source
 ------
 
-[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L409)
+[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L663)
 
 Usage
 -----

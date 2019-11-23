@@ -4,7 +4,7 @@ player:kick()
 Source
 ------
 
-[`engine/shared/entities/player.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/player.lua#L137)
+[`engine/shared/entities/player.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/player.lua#L314)
 
 Usage
 -----

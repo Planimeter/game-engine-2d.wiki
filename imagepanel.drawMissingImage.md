@@ -4,7 +4,7 @@ imagepanel:drawMissingImage()
 Source
 ------
 
-[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/imagepanel.lua#L42)
+[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/imagepanel.lua#L35)
 
 Usage
 -----

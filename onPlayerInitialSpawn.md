@@ -7,7 +7,7 @@ time.
 Source
 ------
 
-[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L60)
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L77)
 
 Parameters
 ----------

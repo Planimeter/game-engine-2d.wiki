@@ -4,7 +4,7 @@ player:onAnimationEvent()
 Source
 ------
 
-[`engine/shared/entities/player.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/player.lua#L213)
+[`engine/shared/entities/player.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/player.lua#L366)
 
 Usage
 -----

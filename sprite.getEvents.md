@@ -4,7 +4,7 @@ sprite:getEvents()
 Source
 ------
 
-[`engine/client/sprite.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/sprite.lua#L40)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L18)
 
 Usage
 -----

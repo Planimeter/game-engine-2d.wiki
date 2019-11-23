@@ -4,7 +4,7 @@ vector:toAngle()
 Source
 ------
 
-[`common/vector.lua`](https://github.com/Planimeter/grid-sdk/blob/master/common/vector.lua#L43)
+[`common/vector.lua`](https://github.com/Planimeter/grid-sdk/blob/master/common/vector.lua#L53)
 
 Usage
 -----

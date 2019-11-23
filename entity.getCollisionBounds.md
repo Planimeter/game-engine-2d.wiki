@@ -4,7 +4,7 @@ entity:getCollisionBounds()
 Source
 ------
 
-[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L212)
+[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L421)
 
 Usage
 -----

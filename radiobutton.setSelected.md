@@ -4,13 +4,13 @@ radiobutton:setSelected()
 Source
 ------
 
-[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobutton.lua#L128)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L27)
 
 Usage
 -----
 
 ```lua
-radiobutton:setSelected( selected )
+radiobutton:setSelected( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `selected` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

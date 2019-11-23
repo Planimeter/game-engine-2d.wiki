@@ -4,7 +4,7 @@ progressbar:getMax()
 Source
 ------
 
-[`engine/client/gui/progressbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/progressbar.lua#L51)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L32)
 
 Usage
 -----

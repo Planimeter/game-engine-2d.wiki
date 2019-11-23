@@ -4,7 +4,7 @@ slider:draw()
 Source
 ------
 
-[`engine/client/gui/slider.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/slider.lua#L18)
+[`engine/client/gui/slider.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/slider.lua#L20)
 
 Usage
 -----

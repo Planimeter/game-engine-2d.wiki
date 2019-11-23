@@ -4,7 +4,7 @@ bind.getKeyForBind()
 Source
 ------
 
-[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/bind.lua#L30)
+[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/bind.lua#L27)
 
 Usage
 -----

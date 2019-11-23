@@ -4,13 +4,13 @@ label:setFont()
 Source
 ------
 
-[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/label.lua#L55)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L27)
 
 Usage
 -----
 
 ```lua
-label:setFont( font )
+label:setFont( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `font` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

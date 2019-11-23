@@ -4,7 +4,7 @@ frame:setFocusedFrame()
 Source
 ------
 
-[`engine/client/gui/frame.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frame.lua#L431)
+[`engine/client/gui/frame.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frame.lua#L419)
 
 Usage
 -----

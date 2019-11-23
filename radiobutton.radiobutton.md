@@ -4,7 +4,7 @@ gui.radiobutton()
 Source
 ------
 
-[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobutton.lua#L9)
+[`engine/client/gui/radiobutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/radiobutton.lua#L11)
 
 Usage
 -----

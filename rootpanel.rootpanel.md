@@ -4,7 +4,7 @@ gui.rootpanel()
 Source
 ------
 
-[`engine/client/gui/rootpanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/rootpanel.lua#L9)
+[`engine/client/gui/rootpanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/rootpanel.lua#L13)
 
 Usage
 -----

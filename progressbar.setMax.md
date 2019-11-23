@@ -4,13 +4,13 @@ progressbar:setMax()
 Source
 ------
 
-[`engine/client/gui/progressbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/progressbar.lua#L64)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L27)
 
 Usage
 -----
 
 ```lua
-progressbar:setMax( max )
+progressbar:setMax( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `max` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

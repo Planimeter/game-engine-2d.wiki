@@ -4,7 +4,7 @@ slider:getThumbPos()
 Source
 ------
 
-[`engine/client/gui/slider.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/slider.lua#L86)
+[`engine/client/gui/slider.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/slider.lua#L85)
 
 Usage
 -----

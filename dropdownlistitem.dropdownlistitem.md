@@ -4,13 +4,13 @@ gui.dropdownlistitem()
 Source
 ------
 
-[`engine/client/gui/dropdownlistitem.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitem.lua#L9)
+[`engine/client/gui/dropdownlistitem.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitem.lua#L11)
 
 Usage
 -----
 
 ```lua
-gui.dropdownlistitem( name, text )
+gui.dropdownlistitem( parent, name, text )
 ```
 
 Parameters
@@ -18,6 +18,7 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
+| `parent` | ??? | ??? |
 | `name` | ??? | ??? |
 | `text` | ??? | ??? |
 

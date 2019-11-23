@@ -4,7 +4,7 @@ scrollbar:draw()
 Source
 ------
 
-[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L23)
+[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L26)
 
 Usage
 -----

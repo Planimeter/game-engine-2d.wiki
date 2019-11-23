@@ -4,7 +4,7 @@ frametabgroup:draw()
 Source
 ------
 
-[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabgroup.lua#L31)
+[`engine/client/gui/frametabgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabgroup.lua#L33)
 
 Usage
 -----

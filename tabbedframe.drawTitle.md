@@ -4,7 +4,7 @@ tabbedframe:drawTitle()
 Source
 ------
 
-[`engine/client/gui/tabbedframe.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/tabbedframe.lua#L114)
+[`engine/client/gui/tabbedframe.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/tabbedframe.lua#L115)
 
 Usage
 -----

@@ -4,13 +4,13 @@ label:setText()
 Source
 ------
 
-[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/label.lua#L59)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L27)
 
 Usage
 -----
 
 ```lua
-label:setText( text )
+label:setText( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `text` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

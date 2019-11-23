@@ -4,7 +4,7 @@ gui.frametabpanels()
 Source
 ------
 
-[`engine/client/gui/frametabpanels.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabpanels.lua#L9)
+[`engine/client/gui/frametabpanels.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabpanels.lua#L11)
 
 Usage
 -----

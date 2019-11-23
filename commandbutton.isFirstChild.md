@@ -4,7 +4,7 @@ commandbutton:isFirstChild()
 Source
 ------
 
-[`engine/client/gui/commandbutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/commandbutton.lua#L67)
+[`engine/client/gui/commandbutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/commandbutton.lua#L74)
 
 Usage
 -----

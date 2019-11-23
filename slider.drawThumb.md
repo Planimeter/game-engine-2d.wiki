@@ -4,7 +4,7 @@ slider:drawThumb()
 Source
 ------
 
-[`engine/client/gui/slider.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/slider.lua#L45)
+[`engine/client/gui/slider.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/slider.lua#L47)
 
 Usage
 -----

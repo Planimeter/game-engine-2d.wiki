@@ -4,7 +4,7 @@ gui.label()
 Source
 ------
 
-[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/label.lua#L9)
+[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/label.lua#L11)
 
 Usage
 -----

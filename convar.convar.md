@@ -4,7 +4,7 @@ convar()
 Source
 ------
 
-[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/convar.lua#L65)
+[`engine/shared/convar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/convar.lua#L64)
 
 Usage
 -----

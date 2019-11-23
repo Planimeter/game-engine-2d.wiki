@@ -4,13 +4,13 @@ slider:setMaxLabel()
 Source
 ------
 
-[`engine/client/gui/slider.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/slider.lua#L100)
+[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L27)
 
 Usage
 -----
 
 ```lua
-slider:setMaxLabel( maxLabel )
+slider:setMaxLabel( value )
 ```
 
 Parameters
@@ -18,6 +18,6 @@ Parameters
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `maxLabel` | ??? | ??? |
+| `value` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

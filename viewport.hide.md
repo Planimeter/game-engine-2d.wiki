@@ -4,7 +4,7 @@ viewport:hide()
 Source
 ------
 
-[`engine/client/gui/viewport.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/viewport.lua#L25)
+[`engine/client/gui/viewport.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/viewport.lua#L27)
 
 Usage
 -----

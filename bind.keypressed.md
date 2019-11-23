@@ -4,7 +4,7 @@ bind.keypressed()
 Source
 ------
 
-[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/bind.lua#L109)
+[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/bind.lua#L112)
 
 Usage
 -----

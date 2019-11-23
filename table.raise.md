@@ -4,7 +4,7 @@ table.raise()
 Source
 ------
 
-[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L176)
+[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L181)
 
 Usage
 -----

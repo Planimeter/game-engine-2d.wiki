@@ -4,7 +4,7 @@ frametab:mousepressed()
 Source
 ------
 
-[`engine/client/gui/frametab.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametab.lua#L89)
+[`engine/client/gui/frametab.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametab.lua#L80)
 
 Usage
 -----

@@ -4,7 +4,7 @@ frametab:drawBackground()
 Source
 ------
 
-[`engine/client/gui/frametab.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametab.lua#L24)
+[`engine/client/gui/frametab.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametab.lua#L26)
 
 Usage
 -----

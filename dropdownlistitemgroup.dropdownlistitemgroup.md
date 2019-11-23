@@ -4,7 +4,7 @@ gui.dropdownlistitemgroup()
 Source
 ------
 
-[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitemgroup.lua#L9)
+[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitemgroup.lua#L11)
 
 Usage
 -----

@@ -4,7 +4,7 @@ table.equal()
 Source
 ------
 
-[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L82)
+[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L71)
 
 Usage
 -----

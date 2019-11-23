@@ -4,7 +4,7 @@ gui.textinput()
 Source
 ------
 
-[`engine/client/gui/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/init.lua#L200)
+[`engine/client/gui/handlers.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/handlers.lua#L140)
 
 Usage
 -----

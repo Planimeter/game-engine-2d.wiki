@@ -4,13 +4,13 @@ shader.getShader()
 Source
 ------
 
-[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/shaders/shader.lua#L14)
+[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/shaders/shader.lua#L11)
 
 Usage
 -----
 
 ```lua
-shader.getShader( name )
+shader.getShader( name, width, height )
 ```
 
 Parameters
@@ -19,5 +19,7 @@ Parameters
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `name` | ??? | ??? |
+| `width` | ??? | ??? |
+| `height` | ??? | ??? |
 
 *This article is a stub. You can help Planimeter by expanding it.*

@@ -4,7 +4,7 @@ tabbedframe:getTabPanels()
 Source
 ------
 
-[`engine/client/gui/tabbedframe.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/tabbedframe.lua#L132)
+[`engine/shared/baselib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/baselib.lua#L18)
 
 Usage
 -----

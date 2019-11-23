@@ -4,7 +4,7 @@ character:addTask()
 Source
 ------
 
-[`engine/shared/entities/character.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/character.lua#L16)
+[`engine/shared/entities/character.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/character.lua#L15)
 
 Usage
 -----

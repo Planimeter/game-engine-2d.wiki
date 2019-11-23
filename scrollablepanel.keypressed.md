@@ -4,7 +4,7 @@ scrollablepanel:keypressed()
 Source
 ------
 
-[`engine/client/gui/scrollablepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollablepanel.lua#L47)
+[`engine/client/gui/scrollablepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollablepanel.lua#L43)
 
 Usage
 -----

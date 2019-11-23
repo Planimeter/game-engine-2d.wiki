@@ -4,7 +4,7 @@ gui.passwordtextbox()
 Source
 ------
 
-[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/passwordtextbox.lua#L13)
+[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/passwordtextbox.lua#L15)
 
 Usage
 -----

@@ -4,7 +4,7 @@ closebutton:onClick()
 Source
 ------
 
-[`engine/client/gui/closebutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/closebutton.lua#L38)
+[`engine/client/gui/closebutton.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/closebutton.lua#L42)
 
 Usage
 -----

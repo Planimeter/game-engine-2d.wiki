@@ -6,7 +6,7 @@ The **onAddonUnmounted** callback is ran when an add-on is unmounted by using [`
 Source
 ------
 
-[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L43)
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L48)
 
 Parameters
 ----------
