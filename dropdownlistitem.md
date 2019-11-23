@@ -13,8 +13,8 @@ Methods
 
 * [`dropdownlistitem:draw()`](dropdownlistitem.draw)
 * [`dropdownlistitem:drawBackground()`](dropdownlistitem.drawBackground)
-* [`dropdownlistitem:drawBorders()`](dropdownlistitem.drawBorders)
 * [`dropdownlistitem:drawText()`](dropdownlistitem.drawText)
+* [`dropdownlistitem:invalidateLayout()`](dropdownlistitem.invalidateLayout)
 
 Callbacks
 ---------

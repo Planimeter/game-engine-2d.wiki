@@ -1,4 +1,4 @@
-label <small>_Inherits from [`panel`](panel)_</small>
+label <small>_Inherits from [`box`](box)_</small>
 =====
 
 Label class

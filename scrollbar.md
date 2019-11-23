@@ -1,4 +1,4 @@
-scrollbar <small>_Inherits from [`panel`](panel)_</small>
+scrollbar <small>_Inherits from [`box`](box)_</small>
 =========
 
 Scrollbar class

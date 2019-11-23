@@ -13,6 +13,7 @@ Methods
 
 * [`networkvar:getName()`](networkvar.getName)
 * [`networkvar:getValue()`](networkvar.getValue)
+* [`networkvar:setName()`](networkvar.setName)
 * [`networkvar:setValue()`](networkvar.setValue)
 
 Callbacks

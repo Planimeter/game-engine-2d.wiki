@@ -17,7 +17,9 @@ Constructor
 Methods
 -------
 
+* [`payload:broadcast()`](payload.broadcast)
 * [`payload:dispatchToHandler()`](payload.dispatchToHandler)
 * [`payload:getPeer()`](payload.getPeer)
 * [`payload:getPlayer()`](payload.getPlayer)
+* [`payload:sendToServer()`](payload.sendToServer)
 * [`payload:setPeer()`](payload.setPeer)

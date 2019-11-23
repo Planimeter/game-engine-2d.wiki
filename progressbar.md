@@ -1,4 +1,4 @@
-progressbar <small>_Inherits from [`panel`](panel)_</small>
+progressbar <small>_Inherits from [`box`](box)_</small>
 ===========
 
 Progress Bar class
@@ -12,8 +12,7 @@ Methods
 -------
 
 * [`progressbar:draw()`](progressbar.draw)
-* [`progressbar:drawBackground()`](progressbar.drawBackground)
-* [`progressbar:drawForeground()`](progressbar.drawForeground)
+* [`progressbar:drawBar()`](progressbar.drawBar)
 * [`progressbar:getMax()`](progressbar.getMax)
 * [`progressbar:getMin()`](progressbar.getMin)
 * [`progressbar:getValue()`](progressbar.getValue)

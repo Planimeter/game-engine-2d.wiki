@@ -12,10 +12,9 @@ Methods
 -------
 
 * [`textboxautocompleteitemgroup:addItem()`](textboxautocompleteitemgroup.addItem)
-* [`textboxautocompleteitemgroup:getTextBox()`](textboxautocompleteitemgroup.getTextBox)
-* [`textboxautocompleteitemgroup:invalidateLayout()`](textboxautocompleteitemgroup.invalidateLayout)
+* [`textboxautocompleteitemgroup:getTextbox()`](textboxautocompleteitemgroup.getTextbox)
 * [`textboxautocompleteitemgroup:isVisible()`](textboxautocompleteitemgroup.isVisible)
-* [`textboxautocompleteitemgroup:updatePos()`](textboxautocompleteitemgroup.updatePos)
+* [`textboxautocompleteitemgroup:setTextbox()`](textboxautocompleteitemgroup.setTextbox)
 
 Callbacks
 ---------

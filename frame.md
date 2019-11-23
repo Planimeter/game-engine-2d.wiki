@@ -1,4 +1,4 @@
-frame <small>_Inherits from [`panel`](panel)_</small>
+frame <small>_Inherits from [`box`](box)_</small>
 =====
 
 Frame class
@@ -15,8 +15,6 @@ Methods
 * [`frame:close()`](frame.close)
 * [`frame:doModal()`](frame.doModal)
 * [`frame:draw()`](frame.draw)
-* [`frame:drawBackground()`](frame.drawBackground)
-* [`frame:drawForeground()`](frame.drawForeground)
 * [`frame:drawTitle()`](frame.drawTitle)
 * [`frame:getMinHeight()`](frame.getMinHeight)
 * [`frame:getMinSize()`](frame.getMinSize)
@@ -36,6 +34,7 @@ Methods
 * [`frame:setMovable()`](frame.setMovable)
 * [`frame:setRemoveOnClose()`](frame.setRemoveOnClose)
 * [`frame:setResizable()`](frame.setResizable)
+* [`frame:setResizing()`](frame.setResizing)
 * [`frame:setTitle()`](frame.setTitle)
 * [`frame:setWidth()`](frame.setWidth)
 * [`frame:shouldRemoveOnClose()`](frame.shouldRemoveOnClose)

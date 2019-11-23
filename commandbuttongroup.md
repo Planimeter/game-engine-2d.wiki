@@ -1,4 +1,4 @@
-commandbuttongroup <small>_Inherits from [`panel`](panel)_</small>
+commandbuttongroup <small>_Inherits from [`box`](box)_</small>
 ==================
 
 Command Button Group class

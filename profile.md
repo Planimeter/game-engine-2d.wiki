@@ -6,5 +6,5 @@ Profiling interface
 Methods
 -------
 
-* [`profile.start()`](profile.start)
-* [`profile.stop()`](profile.stop)
+* [`profile.pop()`](profile.pop)
+* [`profile.push()`](profile.push)

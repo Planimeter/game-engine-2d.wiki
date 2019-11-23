@@ -14,7 +14,7 @@ Methods
 * [`dropdownlist:addItem()`](dropdownlist.addItem)
 * [`dropdownlist:draw()`](dropdownlist.draw)
 * [`dropdownlist:drawBackground()`](dropdownlist.drawBackground)
-* [`dropdownlist:drawForeground()`](dropdownlist.drawForeground)
+* [`dropdownlist:drawBorder()`](dropdownlist.drawBorder)
 * [`dropdownlist:drawIcon()`](dropdownlist.drawIcon)
 * [`dropdownlist:drawText()`](dropdownlist.drawText)
 * [`dropdownlist:getListItemGroup()`](dropdownlist.getListItemGroup)
@@ -24,6 +24,8 @@ Methods
 * [`dropdownlist:isActive()`](dropdownlist.isActive)
 * [`dropdownlist:isChildMousedOver()`](dropdownlist.isChildMousedOver)
 * [`dropdownlist:setActive()`](dropdownlist.setActive)
+* [`dropdownlist:setListItemGroup()`](dropdownlist.setListItemGroup)
+* [`dropdownlist:setValue()`](dropdownlist.setValue)
 
 Callbacks
 ---------

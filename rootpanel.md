@@ -1,4 +1,4 @@
-rootpanel <small>_Inherits from [`panel`](panel)_</small>
+rootpanel <small>_Inherits from [`box`](box)_</small>
 =========
 
 Root Panel class

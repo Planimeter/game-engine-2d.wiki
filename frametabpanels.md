@@ -1,4 +1,4 @@
-frametabpanels <small>_Inherits from [`panel`](panel)_</small>
+frametabpanels <small>_Inherits from [`box`](box)_</small>
 ==============
 
 Frame Tab Panels class

@@ -6,9 +6,11 @@ Entities interface
 Methods
 -------
 
-* [`entities.createFromRegionData()`](entities.createFromRegionData)
+* [`entities.createFromMapData()`](entities.createFromMapData)
+* [`entities.getAll()`](entities.getAll)
 * [`entities.getClassMap()`](entities.getClassMap)
 * [`entities.initialize()`](entities.initialize)
 * [`entities.linkToClassname()`](entities.linkToClassname)
-* [`entities.requireEntity()`](entities.requireEntity)
+* [`entities.require()`](entities.require)
 * [`entities.shutdown()`](entities.shutdown)
+* [`entities.unrequire()`](entities.unrequire)

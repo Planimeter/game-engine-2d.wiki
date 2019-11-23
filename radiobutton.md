@@ -12,8 +12,8 @@ Methods
 -------
 
 * [`radiobutton:draw()`](radiobutton.draw)
-* [`radiobutton:drawForeground()`](radiobutton.drawForeground)
 * [`radiobutton:drawLabel()`](radiobutton.drawLabel)
+* [`radiobutton:drawOutline()`](radiobutton.drawOutline)
 * [`radiobutton:drawSelectionDot()`](radiobutton.drawSelectionDot)
 * [`radiobutton:getGroup()`](radiobutton.getGroup)
 * [`radiobutton:getValue()`](radiobutton.getValue)
@@ -21,6 +21,7 @@ Methods
 * [`radiobutton:isSelected()`](radiobutton.isSelected)
 * [`radiobutton:remove()`](radiobutton.remove)
 * [`radiobutton:setDefault()`](radiobutton.setDefault)
+* [`radiobutton:setGroup()`](radiobutton.setGroup)
 * [`radiobutton:setSelected()`](radiobutton.setSelected)
 * [`radiobutton:setValue()`](radiobutton.setValue)
 

@@ -29,6 +29,7 @@ Methods
 * [`convar:getName()`](convar.getName)
 * [`convar:getNumber()`](convar.getNumber)
 * [`convar:getValue()`](convar.getValue)
+* [`convar:isFlagSet()`](convar.isFlagSet)
 * [`convar:remove()`](convar.remove)
 * [`convar:setDefault()`](convar.setDefault)
 * [`convar:setFlags()`](convar.setFlags)

@@ -12,7 +12,7 @@ Methods
 -------
 
 * [`commandbutton:drawBackground()`](commandbutton.drawBackground)
-* [`commandbutton:drawForeground()`](commandbutton.drawForeground)
+* [`commandbutton:drawBorder()`](commandbutton.drawBorder)
 * [`commandbutton:isFirstChild()`](commandbutton.isFirstChild)
 * [`commandbutton:isLastChild()`](commandbutton.isLastChild)
 * [`commandbutton:setParent()`](commandbutton.setParent)

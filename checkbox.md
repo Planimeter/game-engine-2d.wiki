@@ -12,8 +12,8 @@ Methods
 -------
 
 * [`checkbox:draw()`](checkbox.draw)
+* [`checkbox:drawBorder()`](checkbox.drawBorder)
 * [`checkbox:drawCheck()`](checkbox.drawCheck)
-* [`checkbox:drawForeground()`](checkbox.drawForeground)
 * [`checkbox:drawLabel()`](checkbox.drawLabel)
 * [`checkbox:isChecked()`](checkbox.isChecked)
 * [`checkbox:setChecked()`](checkbox.setChecked)

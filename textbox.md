@@ -1,4 +1,4 @@
-textbox <small>_Inherits from [`panel`](panel)_</small>
+textbox <small>_Inherits from [`box`](box)_</small>
 =======
 
 Text Box class
@@ -21,11 +21,12 @@ Methods
 * [`textbox:doCut()`](textbox.doCut)
 * [`textbox:doDelete()`](textbox.doDelete)
 * [`textbox:draw()`](textbox.draw)
+* [`textbox:drawBorder()`](textbox.drawBorder)
 * [`textbox:drawCursor()`](textbox.drawCursor)
-* [`textbox:drawForeground()`](textbox.drawForeground)
 * [`textbox:drawText()`](textbox.drawText)
 * [`textbox:getAutocomplete()`](textbox.getAutocomplete)
 * [`textbox:getDefocusOnEnter()`](textbox.getDefocusOnEnter)
+* [`textbox:getMaxLength()`](textbox.getMaxLength)
 * [`textbox:getPlaceholder()`](textbox.getPlaceholder)
 * [`textbox:getText()`](textbox.getText)
 * [`textbox:insertText()`](textbox.insertText)
@@ -39,10 +40,12 @@ Methods
 * [`textbox:setDisabled()`](textbox.setDisabled)
 * [`textbox:setEditable()`](textbox.setEditable)
 * [`textbox:setHeight()`](textbox.setHeight)
+* [`textbox:setMaxLength()`](textbox.setMaxLength)
 * [`textbox:setMultiline()`](textbox.setMultiline)
 * [`textbox:setPlaceholder()`](textbox.setPlaceholder)
 * [`textbox:setText()`](textbox.setText)
 * [`textbox:setWidth()`](textbox.setWidth)
+* [`textbox:updateCursor()`](textbox.updateCursor)
 
 Callbacks
 ---------

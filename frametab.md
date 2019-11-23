@@ -13,7 +13,6 @@ Methods
 
 * [`frametab:draw()`](frametab.draw)
 * [`frametab:drawBackground()`](frametab.drawBackground)
-* [`frametab:drawText()`](frametab.drawText)
 
 Callbacks
 ---------

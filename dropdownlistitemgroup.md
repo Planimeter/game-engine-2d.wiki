@@ -13,10 +13,10 @@ Methods
 
 * [`dropdownlistitemgroup:addItem()`](dropdownlistitemgroup.addItem)
 * [`dropdownlistitemgroup:draw()`](dropdownlistitemgroup.draw)
-* [`dropdownlistitemgroup:drawBorders()`](dropdownlistitemgroup.drawBorders)
 * [`dropdownlistitemgroup:getDropDownList()`](dropdownlistitemgroup.getDropDownList)
 * [`dropdownlistitemgroup:invalidateLayout()`](dropdownlistitemgroup.invalidateLayout)
 * [`dropdownlistitemgroup:isVisible()`](dropdownlistitemgroup.isVisible)
+* [`dropdownlistitemgroup:setDropDownList()`](dropdownlistitemgroup.setDropDownList)
 * [`dropdownlistitemgroup:updatePos()`](dropdownlistitemgroup.updatePos)
 
 Callbacks

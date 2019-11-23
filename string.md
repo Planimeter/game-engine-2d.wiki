@@ -13,6 +13,7 @@ Methods
 * [`string.parseargs()`](string.parseargs)
 * [`string.readingtime()`](string.readingtime)
 * [`string.split()`](string.split)
+* [`string.stripdotdir()`](string.stripdotdir)
 * [`string.stripfilename()`](string.stripfilename)
 * [`string.striptrailingslash()`](string.striptrailingslash)
 * [`string.trim()`](string.trim)

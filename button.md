@@ -1,4 +1,4 @@
-button <small>_Inherits from [`panel`](panel)_</small>
+button <small>_Inherits from [`box`](box)_</small>
 ======
 
 Button class
@@ -12,8 +12,7 @@ Methods
 -------
 
 * [`button:draw()`](button.draw)
-* [`button:drawBackground()`](button.drawBackground)
-* [`button:drawForeground()`](button.drawForeground)
+* [`button:drawBorder()`](button.drawBorder)
 * [`button:drawText()`](button.drawText)
 * [`button:getText()`](button.getText)
 * [`button:isDisabled()`](button.isDisabled)

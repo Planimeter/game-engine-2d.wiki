@@ -1,4 +1,4 @@
-scrollablepanel <small>_Inherits from [`panel`](panel)_</small>
+scrollablepanel <small>_Inherits from [`box`](box)_</small>
 ===============
 
 Scrollable Panel class
@@ -17,6 +17,8 @@ Methods
 * [`scrollablepanel:invalidateLayout()`](scrollablepanel.invalidateLayout)
 * [`scrollablepanel:setHeight()`](scrollablepanel.setHeight)
 * [`scrollablepanel:setInnerHeight()`](scrollablepanel.setInnerHeight)
+* [`scrollablepanel:setInnerPanel()`](scrollablepanel.setInnerPanel)
+* [`scrollablepanel:setScrollbar()`](scrollablepanel.setScrollbar)
 * [`scrollablepanel:setWidth()`](scrollablepanel.setWidth)
 
 Callbacks

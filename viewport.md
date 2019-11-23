@@ -1,4 +1,4 @@
-viewport <small>_Inherits from [`panel`](panel)_</small>
+viewport <small>_Inherits from [`box`](box)_</small>
 ========
 
 Viewport Panel class

@@ -1,4 +1,4 @@
-radiobuttongroup <small>_Inherits from [`panel`](panel)_</small>
+radiobuttongroup <small>_Inherits from [`box`](box)_</small>
 ================
 
 Radio Button Group class
@@ -19,7 +19,9 @@ Methods
 * [`radiobuttongroup:isDisabled()`](radiobuttongroup.isDisabled)
 * [`radiobuttongroup:removeItem()`](radiobuttongroup.removeItem)
 * [`radiobuttongroup:setDisabled()`](radiobuttongroup.setDisabled)
+* [`radiobuttongroup:setItems()`](radiobuttongroup.setItems)
 * [`radiobuttongroup:setSelectedId()`](radiobuttongroup.setSelectedId)
+* [`radiobuttongroup:setValue()`](radiobuttongroup.setValue)
 
 Callbacks
 ---------

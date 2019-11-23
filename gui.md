@@ -6,21 +6,19 @@ GUI interface
 Methods
 -------
 
+* [`gui.accessor()`](gui.accessor)
+* [`gui.createElement()`](gui.createElement)
 * [`gui.draw()`](gui.draw)
-* [`gui.initialize()`](gui.initialize)
 * [`gui.invalidateTree()`](gui.invalidateTree)
+* [`gui.load()`](gui.load)
 * [`gui.preDrawWorld()`](gui.preDrawWorld)
-* [`gui.register()`](gui.register)
 * [`gui.scale()`](gui.scale)
 * [`gui.setFocusedPanel()`](gui.setFocusedPanel)
-* [`gui.updateMouseOver()`](gui.updateMouseOver)
 
 Callbacks
 ---------
 
 * [`gui.filedropped()`](gui.filedropped)
-* [`gui.joystickpressed()`](gui.joystickpressed)
-* [`gui.joystickreleased()`](gui.joystickreleased)
 * [`gui.keypressed()`](gui.keypressed)
 * [`gui.keyreleased()`](gui.keyreleased)
 * [`gui.mousepressed()`](gui.mousepressed)
