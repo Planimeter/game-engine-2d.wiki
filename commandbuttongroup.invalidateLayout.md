@@ -4,7 +4,7 @@ commandbuttongroup:invalidateLayout()
 Source
 ------
 
-[`engine/client/gui/commandbuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/commandbuttongroup.lua#L38)
+[`engine/client/gui/commandbuttongroup.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/commandbuttongroup.lua#L38)
 
 Usage
 -----

@@ -4,7 +4,7 @@ button:keypressed()
 Source
 ------
 
-[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/button.lua#L65)
+[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/button.lua#L65)
 
 Usage
 -----

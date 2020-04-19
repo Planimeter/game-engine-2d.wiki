@@ -4,7 +4,7 @@ button:mousereleased()
 Source
 ------
 
-[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/button.lua#L85)
+[`engine/client/gui/button.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/button.lua#L85)
 
 Usage
 -----

@@ -4,7 +4,7 @@ gui.imagepanel()
 Source
 ------
 
-[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/imagepanel.lua#L11)
+[`engine/client/gui/imagepanel.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/imagepanel.lua#L11)
 
 Usage
 -----

@@ -7,7 +7,7 @@ initialization or by using [`addon.mount()`](addon.mount).
 Source
 ------
 
-[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L45)
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/init.lua#L45)
 
 Parameters
 ----------

@@ -4,7 +4,7 @@ math.pointonlinesegment()
 Source
 ------
 
-[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/mathlib.lua#L74)
+[`engine/shared/mathlib.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/mathlib.lua#L74)
 
 Usage
 -----

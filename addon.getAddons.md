@@ -4,7 +4,7 @@ addon.getAddons()
 Source
 ------
 
-[`engine/shared/addon.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/addon.lua#L35)
+[`engine/shared/addon.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/addon.lua#L35)
 
 Usage
 -----

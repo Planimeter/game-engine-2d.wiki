@@ -4,7 +4,7 @@ conf()
 Source
 ------
 
-[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L25)
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/init.lua#L25)
 
 Parameters
 ----------

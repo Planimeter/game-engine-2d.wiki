@@ -4,7 +4,7 @@ frame:getMinSize()
 Source
 ------
 
-[`engine/client/gui/frame.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frame.lua#L131)
+[`engine/client/gui/frame.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/frame.lua#L131)
 
 Usage
 -----

@@ -4,7 +4,7 @@ bind.setBind()
 Source
 ------
 
-[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/bind.lua#L35)
+[`engine/client/bind.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/bind.lua#L35)
 
 Usage
 -----

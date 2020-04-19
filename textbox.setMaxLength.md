@@ -4,7 +4,7 @@ textbox:setMaxLength()
 Source
 ------
 
-[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textbox.lua#L724)
+[`engine/client/gui/textbox.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/textbox.lua#L724)
 
 Usage
 -----

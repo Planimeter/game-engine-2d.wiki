@@ -6,7 +6,7 @@ The **onPlayerSpawn** callback is ran when a player spawns.
 Source
 ------
 
-[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/init.lua#L88)
+[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/init.lua#L88)
 
 Parameters
 ----------

@@ -4,7 +4,7 @@ shader.getShader()
 Source
 ------
 
-[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/master/shaders/shader.lua#L11)
+[`shaders/shader.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/shaders/shader.lua#L11)
 
 Usage
 -----

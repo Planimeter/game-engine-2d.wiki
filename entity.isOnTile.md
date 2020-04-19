@@ -4,7 +4,7 @@ entity:isOnTile()
 Source
 ------
 
-[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/entity.lua#L562)
+[`engine/shared/entities/entity.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/entities/entity.lua#L562)
 
 Usage
 -----

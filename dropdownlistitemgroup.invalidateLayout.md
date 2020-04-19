@@ -4,7 +4,7 @@ dropdownlistitemgroup:invalidateLayout()
 Source
 ------
 
-[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/dropdownlistitemgroup.lua#L45)
+[`engine/client/gui/dropdownlistitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/dropdownlistitemgroup.lua#L45)
 
 Usage
 -----

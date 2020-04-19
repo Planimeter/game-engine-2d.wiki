@@ -4,7 +4,7 @@ textboxautocompleteitemgroup:isVisible()
 Source
 ------
 
-[`engine/client/gui/textboxautocompleteitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/textboxautocompleteitemgroup.lua#L36)
+[`engine/client/gui/textboxautocompleteitemgroup.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/textboxautocompleteitemgroup.lua#L36)
 
 Usage
 -----

@@ -4,7 +4,7 @@ scheme.load()
 Source
 ------
 
-[`engine/client/gui/scheme.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scheme.lua#L47)
+[`engine/client/gui/scheme.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/scheme.lua#L47)
 
 Usage
 -----

@@ -4,7 +4,7 @@ hook.remove()
 Source
 ------
 
-[`engine/shared/hook.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/hook.lua#L45)
+[`engine/shared/hook.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/hook.lua#L45)
 
 Usage
 -----

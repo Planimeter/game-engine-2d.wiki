@@ -4,7 +4,7 @@ vector:length()
 Source
 ------
 
-[`common/vector.lua`](https://github.com/Planimeter/grid-sdk/blob/master/common/vector.lua#L30)
+[`common/vector.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/common/vector.lua#L30)
 
 Usage
 -----

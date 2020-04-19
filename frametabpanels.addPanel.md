@@ -4,7 +4,7 @@ frametabpanels:addPanel()
 Source
 ------
 
-[`engine/client/gui/frametabpanels.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/frametabpanels.lua#L19)
+[`engine/client/gui/frametabpanels.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/frametabpanels.lua#L19)
 
 Usage
 -----

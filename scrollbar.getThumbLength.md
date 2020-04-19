@@ -4,7 +4,7 @@ scrollbar:getThumbLength()
 Source
 ------
 
-[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/scrollbar.lua#L55)
+[`engine/client/gui/scrollbar.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/scrollbar.lua#L55)
 
 Usage
 -----

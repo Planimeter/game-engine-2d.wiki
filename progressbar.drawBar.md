@@ -4,7 +4,7 @@ progressbar:drawBar()
 Source
 ------
 
-[`engine/client/gui/progressbar.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/progressbar.lua#L26)
+[`engine/client/gui/progressbar.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/progressbar.lua#L26)
 
 Usage
 -----

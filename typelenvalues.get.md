@@ -4,7 +4,7 @@ typelenvalues:get()
 Source
 ------
 
-[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/typelenvalues.lua#L174)
+[`engine/shared/typelenvalues.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/typelenvalues.lua#L174)
 
 Usage
 -----

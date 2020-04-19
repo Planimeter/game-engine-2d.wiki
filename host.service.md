@@ -4,7 +4,7 @@ host:service()
 Source
 ------
 
-[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L35)
+[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/server/network/host.lua#L35)
 
 Usage
 -----

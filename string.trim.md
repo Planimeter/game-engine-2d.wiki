@@ -4,7 +4,7 @@ string.trim()
 Source
 ------
 
-[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/strlib.lua#L127)
+[`engine/shared/strlib.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/strlib.lua#L127)
 
 Usage
 -----

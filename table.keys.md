@@ -4,7 +4,7 @@ table.keys()
 Source
 ------
 
-[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/tablib.lua#L120)
+[`engine/shared/tablib.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/tablib.lua#L120)
 
 Usage
 -----

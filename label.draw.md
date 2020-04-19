@@ -4,7 +4,7 @@ label:draw()
 Source
 ------
 
-[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/label.lua#L21)
+[`engine/client/gui/label.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/label.lua#L21)
 
 Usage
 -----

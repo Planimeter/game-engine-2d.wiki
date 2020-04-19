@@ -4,7 +4,7 @@ entities.require()
 Source
 ------
 
-[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/shared/entities/init.lua#L46)
+[`engine/shared/entities/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/shared/entities/init.lua#L46)
 
 Usage
 -----

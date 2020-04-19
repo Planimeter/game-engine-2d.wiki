@@ -4,7 +4,7 @@ host:bandwidth_limit()
 Source
 ------
 
-[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/server/network/host.lua#L66)
+[`engine/server/network/host.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/server/network/host.lua#L66)
 
 Usage
 -----

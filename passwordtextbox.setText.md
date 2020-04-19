@@ -4,7 +4,7 @@ passwordtextbox:setText()
 Source
 ------
 
-[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/passwordtextbox.lua#L96)
+[`engine/client/gui/passwordtextbox.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/passwordtextbox.lua#L96)
 
 Usage
 -----

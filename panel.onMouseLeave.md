@@ -4,7 +4,7 @@ panel:onMouseLeave()
 Source
 ------
 
-[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/gui/panel.lua#L506)
+[`engine/client/gui/panel.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/gui/panel.lua#L506)
 
 Usage
 -----

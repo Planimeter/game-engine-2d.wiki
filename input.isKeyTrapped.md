@@ -4,7 +4,7 @@ input.isKeyTrapped()
 Source
 ------
 
-[`engine/client/input.lua`](https://github.com/Planimeter/grid-sdk/blob/master/engine/client/input.lua#L22)
+[`engine/client/input.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/engine/client/input.lua#L22)
 
 Usage
 -----
