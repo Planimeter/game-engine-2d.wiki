@@ -8,7 +8,6 @@ published here.
 
 ## Engine Documentation Index
 
-* [Project Structure](Project_Structure)
 * [Client–Server Initialization](Client–Server_Initialization)
 * [Game Loop](Game_Loop)
 * [Tick rate and bandwidth](Tick_rate_and_bandwidth)
