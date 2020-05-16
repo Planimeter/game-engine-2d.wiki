@@ -14,6 +14,7 @@ See https://en.wikipedia.org/wiki/Pixel_art#Software for more information.
 
 Sound
 -----
+[Garageband for Mac](https://www.apple.com/mac/garageband/)
 [sxfr](http://drpetter.se/project_sfxr.html)
 
 <!--
