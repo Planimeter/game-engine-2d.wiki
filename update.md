@@ -4,8 +4,8 @@ update() *Shared*
 Source
 ------
 
-[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/client/init.lua#L85)  
-[`game/server/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/server/init.lua#L44)
+[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/client/init.lua#L100)  
+[`game/server/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/server/init.lua#L67)
 
 Parameters
 ----------
