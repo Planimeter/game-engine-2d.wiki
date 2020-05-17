@@ -7,7 +7,7 @@ the <kbd>say</kbd> console command, or in the chat HUD element.
 Source
 ------
 
-[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/master/game/client/init.lua#L63)
+[`game/client/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/client/init.lua#L78)
 
 Parameters
 ----------
