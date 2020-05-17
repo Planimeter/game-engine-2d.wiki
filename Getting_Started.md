@@ -8,6 +8,11 @@ Forking [`Planimeter/grid-sdk`](https://github.com/Planimeter/grid-sdk) on GitHu
 
 Sign in to GitHub, navigate to [`Planimeter/grid-sdk`](https://github.com/Planimeter/grid-sdk) and click **Fork**. Then, clone your fork.
 
+Duplicate the repository
+------------------------
+
+Public forks can’t be made private. To make a private project, you can duplicate the repository by using https://github.com/new/import.
+
 Setup
 -----
 
