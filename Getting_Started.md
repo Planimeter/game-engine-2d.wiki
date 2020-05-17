@@ -21,7 +21,7 @@ Edit `Path`.
 ![Edit environment variables for your account](https://raw.githubusercontent.com/wiki/Planimeter/grid-sdk/edit_environment_variables_for_your_account.png)  
 ![Environment variables](https://raw.githubusercontent.com/wiki/Planimeter/grid-sdk/environment_variables.png)
 
-Add LÖVE.
+Add [LÖVE](https://love2d.org/).
 
 ![Edit environment variable](https://raw.githubusercontent.com/wiki/Planimeter/grid-sdk/edit_environment_variable.png)
 
