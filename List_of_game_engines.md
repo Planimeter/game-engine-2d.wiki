@@ -12,6 +12,6 @@ level loading, entity creation, and multiplayer.
 | Software    | Type      | Multiplayer support         |
 | ----------- | --------- | --------------------------- |
 | Grid engine | engine    | yes                         |
-| Defold      | engine    | roll your own, w/ LuaSocket |
-| Polycode    | engine    | currently C++ only          |
-| LÖVE        | framework | roll your own, w/ LuaSocket |
+| Defold      | engine    | no                          |
+| Polycode    | engine    | no                          |
+| LÖVE        | framework | no                          |
