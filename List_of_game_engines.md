@@ -14,4 +14,5 @@ level loading, entity creation, and multiplayer.
 | Grid engine | engine    | yes                         |
 | Defold      | engine    | no                          |
 | Polycode    | engine    | no                          |
+| Solar2D     | framework | no                          |
 | LÖVE        | framework | no                          |
