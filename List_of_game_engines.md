@@ -9,10 +9,10 @@ update, and draw callbacks, alongside a collection of included libraries and
 wrappers, and *game engines* which provide higher-level abstractions such as
 level loading, entity creation, and multiplayer.
 
-| Software    | Type      | Multiplayer support         |
-| ----------- | --------- | --------------------------- |
-| Grid engine | engine    | yes                         |
-| Defold      | engine    | no                          |
-| Polycode    | engine    | no                          |
-| Solar2D     | framework | no                          |
-| LÖVE        | framework | no                          |
+| Software    | Type      | Multiplayer support |
+| ----------- | --------- | ------------------- |
+| Grid engine | engine    | yes                 |
+| Defold      | engine    | no                  |
+| Polycode    | engine    | no                  |
+| Solar2D     | framework | no                  |
+| LÖVE        | framework | no                  |
