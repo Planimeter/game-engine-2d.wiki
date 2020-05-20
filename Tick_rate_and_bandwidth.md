@@ -15,13 +15,19 @@ to the players. Additionally, if clients were to theoretically run at higher
 tick rates than the server, they could be calculating game states that don't
 actually occur.
 
+Methodology
+-----------
+
+The calculations below assume each player is actively moving and transmitting a
+`usercmd` payload, at a minimum of 18 bytes per frame per player.
+
 | Tick rate | Download speed per player | `host_maxplayers 16` |
 | --------- | ------------------------- | -------------------- |
-| 20        | 160 B/s                   | 2.56 KB/s            |
-| 60        | 480 B/s                   | 7.68 KB/s            |
-| 75        | 600 B/s                   | 9.6 KB/s             |
-| 144       | 1.152 KB/s                | 18.432 KB/s          |
-| 240       | 1.920 KB/s                | 30.72 KB/s           |
+| 20        | 360 B/s                   | 5.76 KB/s            |
+| 60        | 1.08 KB/s                 | 17.28 KB/s           |
+| 75        | 1.35 KB/s                 | 21.6 KB/s            |
+| 144       | 2.592 KB/s                | 41.472 KB/s          |
+| 240       | 4.32 KB/s                 | 69.12 KB/s           |
 
 See also
 --------
