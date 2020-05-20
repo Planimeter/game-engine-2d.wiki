@@ -1,7 +1,8 @@
 onPlayerUse() *Server*
 =============
 
-The **onPlayerUse** callback is ran when a player uses an entity.
+The **onPlayerUse** callback is ran when a player uses an entity. Returning
+`false` from this callback prevents the player from using the entity.
 
 Source
 ------
