@@ -6,7 +6,7 @@ The **onPlayerUse** callback is ran when a player uses an entity.
 Source
 ------
 
-[`game/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/server/init.lua#L40)
+[`game/server/init.lua`](https://github.com/Planimeter/grid-sdk/blob/v9.0.1/game/server/init.lua#L40)
 
 Parameters
 ----------
