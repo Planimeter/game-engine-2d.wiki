@@ -19,7 +19,12 @@ Methodology
 -----------
 
 The calculations below assume each player is actively moving and transmitting a
-`usercmd` payload, at a minimum of 18 bytes per frame per player.
+`usercmd` payload, at a minimum of 18 bytes per frame per player. Keep in mind
+that in real-world conditions, you should expect bandwidth requirements to be
+higher than the table below.
+
+You should expect to be able to host a server with less than 16 players on a
+dial-up connection at 20-tick.
 
 | Tick rate | Download speed per player | `host_maxplayers 16` |
 | --------- | ------------------------- | -------------------- |
