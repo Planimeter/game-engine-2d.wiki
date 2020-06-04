@@ -3,6 +3,6 @@
 * [Getting Started](Getting_Started)
 * [Resources](Resources)
 
-**Personal**
+<!-- **Personal**
 
-* [Long-term projects](Long-term_projects)
+* [Long-term projects](Long-term_projects) -->
