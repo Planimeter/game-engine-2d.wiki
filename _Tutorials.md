@@ -6,3 +6,7 @@
 <!-- **Personal**
 
 * [Long-term projects](Long-term_projects) -->
+
+<!-- **Professional**
+
+* [Pricing](Pricing) -->
