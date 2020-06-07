@@ -16,9 +16,7 @@ dedicated server context, respectively.
 Connecting to Listen Servers
 ----------------------------
 
-Since Grid was written for Vertex Adventure, an MMORPG, and no server browser
-exists yet, connecting to a listen server is typically only done for debugging
-purposes by using the `map` console command.
+Connecting to a listen server works by running the `map` console command.
 
 `engine.shared.map`
 ```lua
