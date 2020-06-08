@@ -3,8 +3,10 @@ networkvar
 
 Network Variable class
 
-Network variables are not created directly, but instead created by
-[`entities`](entity) through the usage of `networkvar` methods.
+**networkvars** are the primary mechanism through which Grid replicates
+[`entity`](entity) state across ENet. Network variables are not created
+directly, but instead created by entities through the usage of networkvar
+methods.
 
 Entity methods
 --------------
