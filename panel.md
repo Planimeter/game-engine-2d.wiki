@@ -3,6 +3,9 @@ panel
 
 Panel class
 
+All of Grid's graphical user interface derives from this class. For views based
+on the W3C box model, see [`gui.box`](box).
+
 Class Methods
 -------------
 
