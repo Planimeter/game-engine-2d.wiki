@@ -3,6 +3,29 @@ networkvar
 
 Network Variable class
 
+Network variables are not created directly, but instead created by
+[`entities`](entity) through the usage of `networkvar` methods.
+
+Entity methods
+--------------
+
+**Constructors**
+
+* [`entity:networkBoolean()`](entity.networkBoolean)
+* [`entity:networkNumber()`](entity.networkNumber)
+* [`entity:networkString()`](entity.networkString)
+* [`entity:networkVector()`](entity.networkVector)
+* [`entity:networkEntity()`](entity.networkEntity)
+
+**Accessors**
+
+* [`entity:setNetworkVar()`](entity.setNetworkVar)
+* [`entity:getNetworkVar()`](entity.getNetworkVar)
+
+**Callbacks**
+* [`entity:onNetworkVarChanged()`](entity.onNetworkVarChanged)
+* [`entity:onNetworkVarReceived()`](entity.onNetworkVarReceived)
+
 Constructor
 -----------
 
