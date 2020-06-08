@@ -11,6 +11,8 @@ Entity methods
 
 **Constructors**
 
+*Note: For usage in entity constructors only.*
+
 * [`entity:networkBoolean()`](entity.networkBoolean)
 * [`entity:networkNumber()`](entity.networkNumber)
 * [`entity:networkString()`](entity.networkString)
