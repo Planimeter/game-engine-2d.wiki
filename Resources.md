@@ -18,6 +18,7 @@ Sound
 * [Garageband for Mac](https://www.apple.com/mac/garageband/)  
 * [sxfr](http://drpetter.se/project_sfxr.html)  
 
-<!-- Engine alternatives
+<!--
+Engine alternatives
 -------------------
 See [List of game engines](List_of_game_engines) for more information. -->
