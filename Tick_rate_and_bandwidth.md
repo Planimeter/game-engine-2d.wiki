@@ -26,13 +26,13 @@ higher than the table below.
 You should expect to be able to host a server with less than 16 players on a
 dial-up connection at 20-tick.
 
-| Tick rate | Download speed per player | `host_maxplayers 16` |
-| --------- | ------------------------- | -------------------- |
-| 20        | 360 B/s                   | 5.76 KB/s            |
-| 60        | 1.08 KB/s                 | 17.28 KB/s           |
-| 75        | 1.35 KB/s                 | 21.6 KB/s            |
-| 144       | 2.592 KB/s                | 41.472 KB/s          |
-| 240       | 4.32 KB/s                 | 69.12 KB/s           |
+| Tick rate | Download speed per player | `host_maxplayers 16` | `host_maxplayers 1000` |
+| --------- | ------------------------- | -------------------- | ---------------------- |
+| 20        | 360 B/s                   | 5.76 KB/s            | 360 KB/s               |
+| 60        | 1.08 KB/s                 | 17.28 KB/s           | 1.08 MB/s              |
+| 75        | 1.35 KB/s                 | 21.6 KB/s            | 1.35 MB/s              |
+| 144       | 2.592 KB/s                | 41.472 KB/s          | 2.592 MB/s             |
+| 240       | 4.32 KB/s                 | 69.12 KB/s           | 4.32 MB/s              |
 
 See also
 --------
