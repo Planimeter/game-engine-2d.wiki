@@ -17,7 +17,7 @@ Sound
 * [Logic Pro](https://www.apple.com/logic-pro/)  
 * [Garageband for Mac](https://www.apple.com/mac/garageband/)  
 * [sxfr](http://drpetter.se/project_sfxr.html)  
-* [Sound Effects Wiki](https://soundeffects.fandom.com/wiki/Sound_Effects_Wiki)  
+* [Sound Effects Wiki](https://soundeffects.fandom.com/wiki/Soundeffects_Wiki:Community_Portal)  
 
 <!--
 Engine alternatives
