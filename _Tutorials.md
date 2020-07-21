@@ -1,6 +1,6 @@
 **General**
 
-* [Getting Started](Getting_Started)
+* [Getting Started](Getting_Started)<!-- * [Create an entity](Create_an_entity) -->
 * [Resources](Resources)
 
 <!-- **Personal**
