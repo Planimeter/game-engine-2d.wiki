@@ -9,7 +9,6 @@ published here.
 ## Engine Documentation Index
 
 * [Target audience](Target_audience)
-* [Understanding the UI visual formatting model](Understanding_the_UI_visual_formatting_model)
 * [Client–Server Initialization](Client–Server_Initialization)
 * [Game Loop](Game_Loop)
 * [Tick rate and bandwidth](Tick_rate_and_bandwidth)
